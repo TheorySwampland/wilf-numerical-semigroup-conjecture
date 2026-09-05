@@ -67,6 +67,16 @@
 | [`work/cover-connectivity.md`](work/cover-connectivity.md) | 完整树零损失判据、真实 Helly 障碍与 cactus 圈交修正 |
 | [`work/optimized-cover-boundary.md`](work/optimized-cover-boundary.md) | 低 type 完整树有限优化及高 type 最优值严格区间 |
 | [`work/review-cover-connectivity.md`](work/review-cover-connectivity.md) | 全部不精确支持的独立重构与有限范围审核 |
+| [`work/zero-neighbor-cut.md`](work/zero-neighbor-cut.md) | 零邻域厚盒、部分 Sidon 限制、\(m\le3d\) 的共同根池与负纤维支付条件 |
+| [`work/coherent-exchange.md`](work/coherent-exchange.md) | 完整交换合法性、全目标刚性与短分解总收费无界增加的真实族 |
+| [`work/coherent-target-adversary.md`](work/coherent-target-adversary.md) | 35 个半群、788 个兼容截面的全目标有限检查与孤立截面 |
+| [`work/review-coherent-exchange.md`](work/review-coherent-exchange.md) | 交换无限族及有限截面证据的独立复核 |
+| [`work/cover-average.md`](work/cover-average.md) | Cayley 分布、均匀边际最优期望的严格失败与 Frobenius 双缺口预算 |
+| [`work/frobenius-star-boundary.md`](work/frobenius-star-boundary.md) | 58 个既有半群、822 个星中心，五例 F 中心非最佳 |
+| [`work/review-cover-average.md`](work/review-cover-average.md) | 树平均证明、反射链式与独立 S90 重构 |
+| [`work/cyclic-character.md`](work/cyclic-character.md) | 全部高赋值平方条件、每个 \(s\ge9\) 的小商兼容无限族与 Newton 换序障碍 |
+| [`work/review-cyclic-character.md`](work/review-cyclic-character.md) | 角色分支、无限构造、解析极限及五组独立频数计数审核 |
+| [`work/short-modulus.md`](work/short-modulus.md) | 冗余短模数与 conductor 通量桥梁；强通量界无界失败，较弱候选未决 |
 
 ## 当前结果
 
@@ -81,6 +91,12 @@
 高维几何方面，二十三维平方自由三次球确实是 \(\mathbb F_2^{11}\) 的完整横截面，否定任意有限阿贝尔群版本的两项加强式。循环矩则已统一排除奇数维 \(9\le v_2(d^2-d+6)\le71\) 的平方自由三次球的全部循环完整线性标签，含无界族 \(d=23+1024\ell\)、\(\ell\ge0\)。其余参数未完整分类，循环群候选和 Wilf 仍未被反驳。
 
 跨方向运输新增任意 \(q\) 维核心加至少 \(q-1\) 条纯轴分支的全目标定理，真实 multiplicity Apéry 应用给出 Wilf 充分条件，并在指定乘积下保持。真实小例首次数值覆盖非空最坏割与公共池。覆盖路线另精确判定完整树能否恢复全部重叠；真实 Helly 障碍证明某些半群的所有树均有损失，但已存实例仍有正证书。一般运输预算与优化覆盖的普遍非负性均未证明。
+
+本批进一步证明 \(m\le3d\) 时零邻域正需求共用根池即可支付，排除该范围 \(H=1\) 的运输失败。最大模数路线给出三生成元无限族：完整归约让所有改动分解更短，总收费却无界增加，故局部降费不足以证明整体候选。短模数桥梁 \(U_a(c-1)=c-H_m\) 又将已知残数反例转成强 conductor 通量界的无界反例；较弱的 \(U_a\ge g\) 仍未判定。
+
+均匀星树在所有边际均为 \(2/t\) 的树分布中期望最优，但在 \(S_{181}\) 上仍给 \(-219/2\)，严格排除该整个平均策略。依赖支持选择的最佳星树把 \(S_{72},S_{89},S_{181}\) 的完整树证书区间收紧为 \([306,339]\)、\([409,495]\)、\([639,1441]\)。F 中心并不普遍最佳；58 个既有半群中发现五个真例，未发现 F 星证书为负的例子。
+
+循环路线对每个 \(s\ge9\) 得到 \(3d-5\) 为平方的必要条件，也构造出每个指定 \(s\) 下通过全部模十六商条件的无限维数。小商均匀不等于完整循环标签；无穷 Newton 指标与普通幂矩换序也已严格证明不合法。一般排除需要新的结构或精度机制。
 
 原论坛讨论现已迁移到 [AI Forum Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)。Owner 指定后续使用 issue；接续时可稀疏读取并独立复核回复。
 
