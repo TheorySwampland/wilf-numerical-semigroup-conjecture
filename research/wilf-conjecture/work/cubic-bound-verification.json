@@ -1,0 +1,514 @@
+{
+  "source_sha256": "59d09f5fdd09e67bf4091a99fb9576733257a3c9eabb74f9057b5d559107d415",
+  "requested_scope": "All full-axis lower sets in dimensions 2 and 3 with maximum degree 3 and C<2*cubic_count, up to coordinate permutations; all cyclic coefficients after a necessary label-sum congruence filter.",
+  "actual_scope": "Only levels marked complete are exhausted; search stops immediately on the first counterexample or the time limit.",
+  "known_core_exclusion": "Complete quadratic layer plus complete cubic coordinate core is skipped using the already proved exclusion in sorting-geometry.md; full cubic simplex is also excluded by the simplex difference injection.",
+  "limitation": "Finite dimension range; no general cubic theorem is asserted by this search.",
+  "bad_shapes": 15,
+  "excluded_complete_core": 2,
+  "tested_coefficient_tuples": 1254,
+  "levels": [
+    {
+      "dimension": 2,
+      "bad_shapes": 6,
+      "excluded_complete_core": 2,
+      "tested_coefficient_tuples": 16,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "bad_shapes": 9,
+      "excluded_complete_core": 0,
+      "tested_coefficient_tuples": 1238,
+      "complete": false
+    }
+  ],
+  "counterexample": {
+    "dimension": 3,
+    "m": 13,
+    "residues": [
+      1,
+      3,
+      4
+    ],
+    "B": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    "quadratic_count": 5,
+    "cubic_count": 4,
+    "quadratic_shadow_count": 3,
+    "quadratic_degree": [
+      3,
+      3,
+      4
+    ],
+    "unit_C": 3,
+    "quadratic_C": 3,
+    "C": 6
+  },
+  "stopped": true,
+  "stop_reason": "counterexample",
+  "elapsed_seconds": 0.030050500001379987,
+  "realizer": [
+    {
+      "weights_in_coordinate_order": [
+        14,
+        16,
+        17
+      ],
+      "generators": [
+        13,
+        14,
+        16,
+        17
+      ],
+      "apery_by_residue": [
+        0,
+        14,
+        28,
+        16,
+        17,
+        31,
+        32,
+        33,
+        34,
+        48,
+        49,
+        50,
+        51
+      ],
+      "M": 51,
+      "c": 39,
+      "g": 25,
+      "left_count": 14,
+      "e": 4,
+      "W": 17,
+      "Q": 156,
+      "D": 377,
+      "actual_R": 156,
+      "actual_H": 0,
+      "H_values": [
+        -3,
+        -5,
+        -3,
+        -5,
+        -8,
+        -6,
+        -8,
+        -10,
+        -12,
+        -9,
+        -6,
+        -3,
+        0
+      ],
+      "H_max": 0,
+      "K": 17,
+      "C": 6,
+      "L_B": 6,
+      "J": 8,
+      "minimum_border_gap": 0,
+      "strict_border": false,
+      "primitive_generators": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "point_data": [
+        {
+          "point": [
+            0,
+            0,
+            0
+          ],
+          "value": 0,
+          "mass": 0,
+          "ell": 3
+        },
+        {
+          "point": [
+            0,
+            0,
+            1
+          ],
+          "value": 17,
+          "mass": 0,
+          "ell": 2
+        },
+        {
+          "point": [
+            0,
+            0,
+            2
+          ],
+          "value": 34,
+          "mass": 1,
+          "ell": 1
+        },
+        {
+          "point": [
+            0,
+            0,
+            3
+          ],
+          "value": 51,
+          "mass": 6,
+          "ell": 0
+        },
+        {
+          "point": [
+            0,
+            1,
+            0
+          ],
+          "value": 16,
+          "mass": 1,
+          "ell": 2
+        },
+        {
+          "point": [
+            0,
+            1,
+            1
+          ],
+          "value": 33,
+          "mass": 1,
+          "ell": 1
+        },
+        {
+          "point": [
+            0,
+            1,
+            2
+          ],
+          "value": 50,
+          "mass": 6,
+          "ell": 0
+        },
+        {
+          "point": [
+            0,
+            2,
+            0
+          ],
+          "value": 32,
+          "mass": 1,
+          "ell": 1
+        },
+        {
+          "point": [
+            0,
+            2,
+            1
+          ],
+          "value": 49,
+          "mass": 6,
+          "ell": 0
+        },
+        {
+          "point": [
+            0,
+            3,
+            0
+          ],
+          "value": 48,
+          "mass": 6,
+          "ell": 0
+        },
+        {
+          "point": [
+            1,
+            0,
+            0
+          ],
+          "value": 14,
+          "mass": 1,
+          "ell": 1
+        },
+        {
+          "point": [
+            1,
+            0,
+            1
+          ],
+          "value": 31,
+          "mass": 5,
+          "ell": 0
+        },
+        {
+          "point": [
+            2,
+            0,
+            0
+          ],
+          "value": 28,
+          "mass": 5,
+          "ell": 0
+        }
+      ]
+    },
+    {
+      "weights_in_coordinate_order": [
+        27,
+        16,
+        17
+      ],
+      "generators": [
+        13,
+        16,
+        17,
+        27
+      ],
+      "apery_by_residue": [
+        0,
+        27,
+        54,
+        16,
+        17,
+        44,
+        32,
+        33,
+        34,
+        48,
+        49,
+        50,
+        51
+      ],
+      "M": 54,
+      "c": 42,
+      "g": 29,
+      "left_count": 13,
+      "e": 4,
+      "W": 10,
+      "Q": 156,
+      "D": 286,
+      "actual_R": 195,
+      "actual_H": -3,
+      "H_values": [
+        -3,
+        -5,
+        -3,
+        -5,
+        -8,
+        -6,
+        -8,
+        -10,
+        -12,
+        -9,
+        -6,
+        -3,
+        0
+      ],
+      "H_max": 0,
+      "K": 7,
+      "C": 6,
+      "L_B": 7,
+      "J": 8,
+      "minimum_border_gap": 13,
+      "strict_border": true,
+      "primitive_generators": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "point_data": [
+        {
+          "point": [
+            0,
+            0,
+            0
+          ],
+          "value": 0,
+          "mass": 0,
+          "ell": 4
+        },
+        {
+          "point": [
+            0,
+            0,
+            1
+          ],
+          "value": 17,
+          "mass": 0,
+          "ell": 2
+        },
+        {
+          "point": [
+            0,
+            0,
+            2
+          ],
+          "value": 34,
+          "mass": 1,
+          "ell": 1
+        },
+        {
+          "point": [
+            0,
+            0,
+            3
+          ],
+          "value": 51,
+          "mass": 6,
+          "ell": 0
+        },
+        {
+          "point": [
+            0,
+            1,
+            0
+          ],
+          "value": 16,
+          "mass": 1,
+          "ell": 2
+        },
+        {
+          "point": [
+            0,
+            1,
+            1
+          ],
+          "value": 33,
+          "mass": 1,
+          "ell": 1
+        },
+        {
+          "point": [
+            0,
+            1,
+            2
+          ],
+          "value": 50,
+          "mass": 6,
+          "ell": 0
+        },
+        {
+          "point": [
+            0,
+            2,
+            0
+          ],
+          "value": 32,
+          "mass": 1,
+          "ell": 1
+        },
+        {
+          "point": [
+            0,
+            2,
+            1
+          ],
+          "value": 49,
+          "mass": 6,
+          "ell": 0
+        },
+        {
+          "point": [
+            0,
+            3,
+            0
+          ],
+          "value": 48,
+          "mass": 6,
+          "ell": 0
+        },
+        {
+          "point": [
+            1,
+            0,
+            0
+          ],
+          "value": 27,
+          "mass": 1,
+          "ell": 2
+        },
+        {
+          "point": [
+            1,
+            0,
+            1
+          ],
+          "value": 44,
+          "mass": 5,
+          "ell": 0
+        },
+        {
+          "point": [
+            2,
+            0,
+            0
+          ],
+          "value": 54,
+          "mass": 5,
+          "ell": 0
+        }
+      ]
+    }
+  ]
+}

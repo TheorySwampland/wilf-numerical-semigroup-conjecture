@@ -1,0 +1,1141 @@
+{
+  "scope": "All unordered d-subsets of nonzero cyclic residues within completed levels, with costs 2m+u and ascending-residue lexicographic order",
+  "limitation": "This chooses one cost lift and one canonical factorization order per two-sum basis; it does not exhaust all quadratic Apery weight chambers.",
+  "max_dimension_requested": 6,
+  "seconds_limit": 45.0,
+  "elapsed_seconds": 6.888103375000355,
+  "stop_reason": "completed_requested_range",
+  "tested_residue_sets": 1241532,
+  "two_sum_bases": 14704,
+  "level": [
+    {
+      "dimension": 2,
+      "m": 6,
+      "tested_sets": 10,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "m": 5,
+      "tested_sets": 6,
+      "two_sum_bases": 6,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "m": 4,
+      "tested_sets": 3,
+      "two_sum_bases": 3,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "m": 10,
+      "tested_sets": 84,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "m": 9,
+      "tested_sets": 56,
+      "two_sum_bases": 12,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "m": 8,
+      "tested_sets": 35,
+      "two_sum_bases": 8,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "m": 7,
+      "tested_sets": 20,
+      "two_sum_bases": 20,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "m": 6,
+      "tested_sets": 10,
+      "two_sum_bases": 10,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "m": 5,
+      "tested_sets": 4,
+      "two_sum_bases": 4,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 4,
+      "m": 15,
+      "tested_sets": 1001,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 4,
+      "m": 14,
+      "tested_sets": 715,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 4,
+      "m": 13,
+      "tested_sets": 495,
+      "two_sum_bases": 15,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 4,
+      "m": 12,
+      "tested_sets": 330,
+      "two_sum_bases": 5,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 4,
+      "m": 11,
+      "tested_sets": 210,
+      "two_sum_bases": 75,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 4,
+      "m": 10,
+      "tested_sets": 126,
+      "two_sum_bases": 50,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 4,
+      "m": 9,
+      "tested_sets": 70,
+      "two_sum_bases": 70,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 4,
+      "m": 8,
+      "tested_sets": 35,
+      "two_sum_bases": 35,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 4,
+      "m": 7,
+      "tested_sets": 15,
+      "two_sum_bases": 15,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 4,
+      "m": 6,
+      "tested_sets": 5,
+      "two_sum_bases": 5,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 21,
+      "tested_sets": 15504,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 20,
+      "tested_sets": 11628,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 19,
+      "tested_sets": 8568,
+      "two_sum_bases": 18,
+      "raw_failure_count": 18,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 18,
+      "tested_sets": 6188,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 17,
+      "tested_sets": 4368,
+      "two_sum_bases": 48,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 16,
+      "tested_sets": 3003,
+      "two_sum_bases": 36,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 15,
+      "tested_sets": 2002,
+      "two_sum_bases": 330,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 14,
+      "tested_sets": 1287,
+      "two_sum_bases": 216,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 13,
+      "tested_sets": 792,
+      "two_sum_bases": 444,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 12,
+      "tested_sets": 462,
+      "two_sum_bases": 288,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 11,
+      "tested_sets": 252,
+      "two_sum_bases": 252,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 10,
+      "tested_sets": 126,
+      "two_sum_bases": 126,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 9,
+      "tested_sets": 56,
+      "two_sum_bases": 56,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 8,
+      "tested_sets": 21,
+      "two_sum_bases": 21,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 5,
+      "m": 7,
+      "tested_sets": 6,
+      "two_sum_bases": 6,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 28,
+      "tested_sets": 296010,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 27,
+      "tested_sets": 230230,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 26,
+      "tested_sets": 177100,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 25,
+      "tested_sets": 134596,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 24,
+      "tested_sets": 100947,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 23,
+      "tested_sets": 74613,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 22,
+      "tested_sets": 54264,
+      "two_sum_bases": 0,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 21,
+      "tested_sets": 38760,
+      "two_sum_bases": 273,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 20,
+      "tested_sets": 27132,
+      "two_sum_bases": 217,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 19,
+      "tested_sets": 18564,
+      "two_sum_bases": 1491,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 18,
+      "tested_sets": 12376,
+      "two_sum_bases": 945,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 17,
+      "tested_sets": 8008,
+      "two_sum_bases": 2576,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 16,
+      "tested_sets": 5005,
+      "two_sum_bases": 1848,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 15,
+      "tested_sets": 3003,
+      "two_sum_bases": 2191,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 14,
+      "tested_sets": 1716,
+      "two_sum_bases": 1274,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 13,
+      "tested_sets": 924,
+      "two_sum_bases": 924,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 12,
+      "tested_sets": 462,
+      "two_sum_bases": 462,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 11,
+      "tested_sets": 210,
+      "two_sum_bases": 210,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 10,
+      "tested_sets": 84,
+      "two_sum_bases": 84,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 9,
+      "tested_sets": 28,
+      "two_sum_bases": 28,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    },
+    {
+      "dimension": 6,
+      "m": 8,
+      "tested_sets": 7,
+      "two_sum_bases": 7,
+      "raw_failure_count": 0,
+      "rounded_failure_count": 0,
+      "actual_C_failure_count": 0,
+      "all_target_C_failure_count": 0,
+      "complete": true
+    }
+  ],
+  "best_raw": {
+    "m": 19,
+    "dimension": 5,
+    "residues": [
+      1,
+      3,
+      12,
+      14,
+      15
+    ],
+    "weights": [
+      39,
+      41,
+      50,
+      52,
+      53
+    ],
+    "quadratic_count": 13,
+    "quadratic_degree": [
+      5,
+      5,
+      5,
+      5,
+      6
+    ],
+    "C": 4,
+    "Q": 684,
+    "R_sort": 604,
+    "raw_sorting_margin": -4,
+    "rounded_sorting_margin": 0,
+    "M": 106,
+    "R_actual": 703,
+    "H_actual": -1,
+    "H_max": -1,
+    "K": 31,
+    "W": 32,
+    "actual_carry_margin": 5,
+    "all_target_carry_margin": 5,
+    "B": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "best_rounded": {
+    "m": 19,
+    "dimension": 5,
+    "residues": [
+      1,
+      3,
+      12,
+      14,
+      15
+    ],
+    "weights": [
+      39,
+      41,
+      50,
+      52,
+      53
+    ],
+    "quadratic_count": 13,
+    "quadratic_degree": [
+      5,
+      5,
+      5,
+      5,
+      6
+    ],
+    "C": 4,
+    "Q": 684,
+    "R_sort": 604,
+    "raw_sorting_margin": -4,
+    "rounded_sorting_margin": 0,
+    "M": 106,
+    "R_actual": 703,
+    "H_actual": -1,
+    "H_max": -1,
+    "K": 31,
+    "W": 32,
+    "actual_carry_margin": 5,
+    "all_target_carry_margin": 5,
+    "B": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "first_raw_failure": {
+    "m": 19,
+    "dimension": 5,
+    "residues": [
+      1,
+      3,
+      12,
+      14,
+      15
+    ],
+    "weights": [
+      39,
+      41,
+      50,
+      52,
+      53
+    ],
+    "quadratic_count": 13,
+    "quadratic_degree": [
+      5,
+      5,
+      5,
+      5,
+      6
+    ],
+    "C": 4,
+    "Q": 684,
+    "R_sort": 604,
+    "raw_sorting_margin": -4,
+    "rounded_sorting_margin": 0,
+    "M": 106,
+    "R_actual": 703,
+    "H_actual": -1,
+    "H_max": -1,
+    "K": 31,
+    "W": 32,
+    "actual_carry_margin": 5,
+    "all_target_carry_margin": 5,
+    "B": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "first_rounded_failure": null,
+  "script_sha256": "4490251df776b7540d99196b15b523b987319cce5e66a874b9e699e6f411dca9"
+}

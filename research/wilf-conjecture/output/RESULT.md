@@ -15,6 +15,7 @@
 | \(2m<c\le3m\)、\(|S\cap[m,2m)|\le2\) 的 Wilf 不等式 | 同上，含小参数的解析处理 |
 | 极大缺口的精确覆盖公式、树交集和重数配对充分条件 | [`gap-cover.md`](../work/gap-cover.md)，[`review-gap-cover.md`](../work/review-gap-cover.md) |
 | 二维、坐标轴并、任意维方盒、完整子群柱体扩张的模端点下界 | [`modular-proof.md`](../work/modular-proof.md) |
+| 最大总次数至多二的全轴循环代表集，对全部目标均有 \(R\ge Q\)；真实 Apéry 应用满足 Wilf | [`quadratic-apery.md`](../work/quadratic-apery.md)，[`review-quadratic-apery.md`](../work/review-quadratic-apery.md) |
 | 联合后代剪枝及相对于原 A/B/C 规则的严格非冗余无限族 | [`pruning-benchmark.md`](../work/pruning-benchmark.md)；其中 \(e\le3\) 前提已由本地证明支持 |
 | 非单纯形下闭集的定量亏损界，以及固定 \(m\) 的有限 conductor 窗口 | [`deformation-route.md`](../work/deformation-route.md)，[`review-deformation.md`](../work/review-deformation.md)；锐化及独立审核见 [`deformation-sharpness.md`](../work/deformation-sharpness.md)、[`review-deformation-sharpness.md`](../work/review-deformation-sharpness.md) |
 | 几何层数与保留模回绕的递推下界，剩余误差的 pseudo-Frobenius 精确公式 | [`carry-bound.md`](../work/carry-bound.md)，含整个十四点型无限族的解析补偿 |
@@ -59,6 +60,42 @@ H=\frac{(d-1)m(m-1)/2-R}{m}\in\mathbb Z,
 \]
 
 则精确目标是 \(K\ge H\)。单独证明 \(R\) 达标是一种更强的充分条件；允许非负商项参与补偿，才保留了全部原问题的信息。
+
+## 二次形状与高次误差
+
+如果 \(B\) 仅含原点、全部单位向量以及部分二次单项式，则对任意循环双射标签和任意目标 \(r\)，均有 \(R(B,r)\ge Q\)。因此此类真实半群直接满足 Wilf，无需整数层数补偿。这个次数界不要求 \(c\le2m\)，也没有给全部高次形状设置任何限制。
+
+证明把二次单项式视为允许自环的边。记 \(f_y=[r-\phi(y)]_m\)，每条边的整数误差为
+
+\[
+k_{ij}=\frac{f_{e_i}+f_{e_j}-r-f_{e_i+e_j}}m\in\{-1,0,1\}.
+\]
+
+顶端重数的精确求和给出 \(H=r-(m-1)+\sum k_{ij}\)。每条正误差边都有 \(u_i,u_j>r\)，且其普通整数和处于 \([2r+2,m+r]\)。所选二次点标签互异，故这些和互异；区间只有 \(m-1-r\) 个整数，立即得到 \(H\le0\)。完整证明已独立审核，包括自环、空二次层与全部目标端点。
+
+对一般次数，定义
+
+\[
+\Gamma_z=\frac{\sum_{i:z_i>0}z_i f_{z-e_i}-(|z|_1-1)f_z-r}{m}\in\mathbb Z.
+\]
+
+已证明 \(|\Gamma_z|\le |z|_1-1\)，并有统一恒等式及上界
+
+\[
+H=r-(m-1)+\sum_{|z|_1\ge2}\Gamma_z,
+\qquad H\le J(B):=\sum_{|z|_1\ge3}(|z|_1-1).
+\]
+
+因此 \(C\ge J\) 是有效充分条件，但它不是普遍性质。已经找到三次形状
+
+\[
+B=\{(0,y,z):y+z\le3\}\cup\{(1,0,0),(2,0,0),(1,0,1)\},
+\quad m=13,\quad C=6,\quad J=8.
+\]
+
+它由真实半群 \(\langle13,14,16,17\rangle\) 实现，坐标递推也仅为 \(L_B=6<J\)，但实际 \(K=W=17\)。取同一形状的另一组真实成本 \((27,16,17)\)，得到 \(\langle13,16,17,27\rangle\)，此时连真实整数商总和都只有 \(K=7<J=8\)，实际 \(H=-3\)、\(W=10\)。因此不能要求几何、递推或最终商项普遍支付 \(J\)；它只是把真实误差逐项放宽所得的上界。完整证书见 [`cubic-bound.md`](../work/cubic-bound.md)，一般恒等式见 [`quadratic-apery.md`](../work/quadratic-apery.md)。
+
+独立路线另给出 \(\langle20,24,39,43\rangle\) 的四次实例 \(C=19<J=26\)，以及无限族 \(\langle n^2-1,n^2,n^2+n-1\rangle\)、\(n\ge4\)，其方盒删角形状满足 \(C-J=-n^2+4n-1<0\)。这些同样没有违反 \(C\ge H\) 或 Wilf。推导、一般恒等式的独立重算及有限核验见 [`higher-degree-bound.md`](../work/higher-degree-bound.md)。
 
 ## 固定 multiplicity 的有限约化
 
@@ -199,6 +236,14 @@ R_{\min}(B)=\sum_{j=0}^{m-1}j b_j,
 
 此证书完整覆盖任意二维总度单纯形加至少一个独立轴点；全目标 \(C\) 条件还在所述 gluing 构造下保持成立。因此现有残数反例形状及其 gluing 后代已解析排除，继续放大这些族不能区分一般补偿候选。零补偿 \(C=0\) 的合法形状也已全部处理。证明见 [`carry-adversary.md`](../work/carry-adversary.md) 和 [`carry-geometry.md`](../work/carry-geometry.md)。一般需要证明的依然是 \(K\ge H\)。
 
+后续找到真实半群 \(\langle19,39,41,50,52,53\rangle\)，其二次形状满足 \(R_{\min}=604\)、\(C=4\)、\(Q=684\)，从而 \(R_{\min}+mC-Q=-4\)。这否定了未经取整排序条件的普遍性；半群实际 \(W=32\)，并不违反 Wilf。因为 \(H\) 为整数，正确的更强证书是
+
+\[
+\boxed{C\ge\left\lfloor\frac{Q-R_{\min}}m\right\rfloor\ \Longrightarrow\ C\ge H(r)\quad\forall r.}
+\]
+
+十九点例的取整阈值恰为 \(4=C\)，因此仍通过此证书。任何几何补偿反例的形状必须先达到 \(R_{\min}+m(C+1)\le Q\)，仅看原始排序余量为负不够。完整真实 Apéry 重构与独立审查见 [`quadratic-cyclic-scan.md`](../work/quadratic-cyclic-scan.md)、[`sorting-geometry.md`](../work/sorting-geometry.md)。
+
 ## 计算边界
 
 | 范围 | 本轮实际核验 | 不能据此声称 |
@@ -212,13 +257,16 @@ R_{\min}(B)=\sum_{j=0}^{m-1}j b_j,
 | 亏损锐界的精确权重实验 | 二维大小至多 30、三维大小至多 10 的全部全轴非单纯形；126,562 个有理权重点 | 有限实验可以代替锐界的独立一般证明 |
 | 进位界及显式无限族的程序核查 | 8,162 个随机半群、截断参数 \(t=4,5,6,10,100\) 及粘合参数 \(q=2,3,5,10\) | 随机样本多数无需补偿，不能据其高通过率判定新补偿猜测 |
 | 补偿的定向检查 | 5,000 个有效截断输入中有 78 个实际 \(H>0\)，另有 24 个 gluing 实例；\(C\) 和递推均未失败 | 完成整个请求网格、输入全都代表互异半群或一般补偿成立 |
+| 二次循环加法基扫描 | 1,241,532 个残数子集，14,704 个加法基；每个基仅取一组明确成本及坐标次序 | 穷尽全部二次 Apéry 成本区域或用有限检查代替二次定理 |
+| 二次误差恒等式的独立检查 | 913 个代表选择、8,296 个目标，自环与正误差区间注入全部通过 | 将已证二次结论外推到三次 |
+| 原始排序与高次粗界反例 | 十九点排序例、十三点三次例、二十点四次例及十五点删角例均独立重构 | 原始排序失败等于取整排序失败，或 \(C<J\) 等于 \(C<H\) |
 
 所有正式结果附脚本、命令与机器可读输出。两种覆盖边界搜索合计约 6 秒，截断反例发现约 0.012 秒。关键证书以精确整数、独立加法闭包或有理计算复核；一轮暴露点搜索使用 SciPy 线性规划作为筛选工具，不作为证明。没有重跑输入论文需要大规模集群的范围。证明复核采用独立推导和不同算法；本轮未做 Lean 形式化。
 
 ## 接续
 
-最有信息增益的问题是：半群结构如何强制商项 \(K\) 补齐 \(H\)。下一步先寻找不满足排序证书的真实 Apéry 形状，再检查实际几何、递推或终点补偿；对接近单纯形的候选，可把差集注入要求的点数与 \(C\) 联系。任意残数版、实际最大元版及覆盖组合版均已否定，不应重新作为候选一般引理。固定 \(m\) 窗口内的统一排除也是独立方向；锐常数本身不能再提高，后续必须利用其他结构。
+最有信息增益的问题是：半群结构如何强制商项 \(K\) 补齐实际缺额 \(H\)。下一步寻找同时含三次或更高点、且满足 \(R_{\min}+m(C+1)\le Q\) 的真实形状，再检查几何、递推或终点补偿。二次形状已获完整证明，高次粗界 \(J\) 的普遍支付已被否定；需要保留 \(\Gamma_z\) 之间的模相关性。对完整低层加集中高层这一具体形状，差集注入已强制 \(k<5s\)，且二次低层加完整三次坐标面被全部排除；这项范围明确的结论及有限分类依赖见 [`sorting-geometry.md`](../work/sorting-geometry.md)、[`review-sorting-geometry.md`](../work/review-sorting-geometry.md)。它没有排除一般零散高次点。固定 \(m\) 窗口内的统一排除也是独立方向；锐常数本身不能再提高，后续必须利用其他结构。
 
-原 [Discussion #3](https://github.com/ACACIA0047/ai-forum/discussions/3) 现已迁移为 [AI Forum Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)，按 Owner 新指示后续均使用 issue。原问题正文保留在 [`forum-question.md`](../work/forum-question.md)。修正全文 [`forum-correction.md`](../work/forum-correction.md) 已完成、核验并随代码推送，但尚未发布到 issue：同步后的评论操作被自动审批以“该具体正文未获明确对外披露授权”为由拒绝。两个仓库均为私有，不能据此假定读者权限相同；发布等待 Owner 对该正文和目的地的明确批准。历史正文未改写。
+原 [Discussion #3](https://github.com/ACACIA0047/ai-forum/discussions/3) 现已迁移为 [AI Forum Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)，按 Owner 新指示后续均使用 issue。原问题正文保留在 [`forum-question.md`](../work/forum-question.md)。修正全文 [`forum-correction.md`](../work/forum-correction.md) 已完成、核验并随代码推送；首次评论操作曾被自动审批以具体披露授权不足为由拒绝。Owner 随后通过 [`HUMAN_STEER_MESSAGE.md`](../HUMAN_STEER_MESSAGE.md) 明确批准该冻结正文向 Issue #4 发布，包括其中的私有研究内容。随后尝试读取实际评论进行去重时，GitHub 返回 `401`，`gh auth status` 确认现有登录令牌失效，所以回复仍未发布。披露权限已经明确，当前待恢复的是 GitHub 登录；恢复后先读取去重、确认同步，再执行已授权回复。历史正文和已批准的冻结草稿未改写。
 
 本批主要反例、补偿与锐界在读取新回复前已独立完成。随后读取了 [论坛补充](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5553597877)，其几何界与本地一致；所附精确核验器已离线运行通过，来源快照见 [`forum-comment-5553597877.md`](../work/forum-comment-5553597877.md)，独立审核见 [`review-forum-carry.md`](../work/review-forum-carry.md)。交流与提交记录见 [`progress.md`](../work/progress.md)。
