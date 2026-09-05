@@ -1,0 +1,482 @@
+{
+  "scope": {
+    "max_genus": 20,
+    "total_semigroups": 93142,
+    "independent_gap_subset_crosscheck_max_genus": 8,
+    "independent_gap_subset_crosscheck_count": 156
+  },
+  "method": "exact integer gap-bitmask semigroup tree; all nodes checked",
+  "checks": [
+    "direct additive closure",
+    "L=c-g",
+    "m<=g+1",
+    "c<=2g",
+    "1<=e<=m",
+    "g=sum(Kunz)",
+    "Apery genus sum",
+    "c=max(Apery)-m+1",
+    "all Kunz inequalities",
+    "eL-c>=0",
+    "independent gap-subset enumeration agrees exactly",
+    "Dijkstra reconstruction from generators on crosscheck range"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O"
+  },
+  "elapsed_seconds": 1.475,
+  "by_genus": [
+    {
+      "genus": 0,
+      "count": 1,
+      "equality_count": 1,
+      "min_wilf": 0,
+      "max_wilf": 0,
+      "min_positive_wilf": null,
+      "max_conductor": 0
+    },
+    {
+      "genus": 1,
+      "count": 1,
+      "equality_count": 1,
+      "min_wilf": 0,
+      "max_wilf": 0,
+      "min_positive_wilf": null,
+      "max_conductor": 2
+    },
+    {
+      "genus": 2,
+      "count": 2,
+      "equality_count": 2,
+      "min_wilf": 0,
+      "max_wilf": 0,
+      "min_positive_wilf": null,
+      "max_conductor": 4
+    },
+    {
+      "genus": 3,
+      "count": 4,
+      "equality_count": 3,
+      "min_wilf": 0,
+      "max_wilf": 1,
+      "min_positive_wilf": 1,
+      "max_conductor": 6
+    },
+    {
+      "genus": 4,
+      "count": 7,
+      "equality_count": 4,
+      "min_wilf": 0,
+      "max_wilf": 4,
+      "min_positive_wilf": 2,
+      "max_conductor": 8
+    },
+    {
+      "genus": 5,
+      "count": 12,
+      "equality_count": 2,
+      "min_wilf": 0,
+      "max_wilf": 10,
+      "min_positive_wilf": 1,
+      "max_conductor": 10
+    },
+    {
+      "genus": 6,
+      "count": 23,
+      "equality_count": 6,
+      "min_wilf": 0,
+      "max_wilf": 18,
+      "min_positive_wilf": 2,
+      "max_conductor": 12
+    },
+    {
+      "genus": 7,
+      "count": 39,
+      "equality_count": 3,
+      "min_wilf": 0,
+      "max_wilf": 28,
+      "min_positive_wilf": 1,
+      "max_conductor": 14
+    },
+    {
+      "genus": 8,
+      "count": 67,
+      "equality_count": 4,
+      "min_wilf": 0,
+      "max_wilf": 40,
+      "min_positive_wilf": 1,
+      "max_conductor": 16
+    },
+    {
+      "genus": 9,
+      "count": 118,
+      "equality_count": 5,
+      "min_wilf": 0,
+      "max_wilf": 54,
+      "min_positive_wilf": 1,
+      "max_conductor": 18
+    },
+    {
+      "genus": 10,
+      "count": 204,
+      "equality_count": 6,
+      "min_wilf": 0,
+      "max_wilf": 70,
+      "min_positive_wilf": 2,
+      "max_conductor": 20
+    },
+    {
+      "genus": 11,
+      "count": 343,
+      "equality_count": 2,
+      "min_wilf": 0,
+      "max_wilf": 88,
+      "min_positive_wilf": 1,
+      "max_conductor": 22
+    },
+    {
+      "genus": 12,
+      "count": 592,
+      "equality_count": 9,
+      "min_wilf": 0,
+      "max_wilf": 108,
+      "min_positive_wilf": 2,
+      "max_conductor": 24
+    },
+    {
+      "genus": 13,
+      "count": 1001,
+      "equality_count": 3,
+      "min_wilf": 0,
+      "max_wilf": 130,
+      "min_positive_wilf": 1,
+      "max_conductor": 26
+    },
+    {
+      "genus": 14,
+      "count": 1693,
+      "equality_count": 5,
+      "min_wilf": 0,
+      "max_wilf": 154,
+      "min_positive_wilf": 1,
+      "max_conductor": 28
+    },
+    {
+      "genus": 15,
+      "count": 2857,
+      "equality_count": 7,
+      "min_wilf": 0,
+      "max_wilf": 180,
+      "min_positive_wilf": 1,
+      "max_conductor": 30
+    },
+    {
+      "genus": 16,
+      "count": 4806,
+      "equality_count": 7,
+      "min_wilf": 0,
+      "max_wilf": 208,
+      "min_positive_wilf": 2,
+      "max_conductor": 32
+    },
+    {
+      "genus": 17,
+      "count": 8045,
+      "equality_count": 2,
+      "min_wilf": 0,
+      "max_wilf": 238,
+      "min_positive_wilf": 1,
+      "max_conductor": 34
+    },
+    {
+      "genus": 18,
+      "count": 13467,
+      "equality_count": 8,
+      "min_wilf": 0,
+      "max_wilf": 270,
+      "min_positive_wilf": 2,
+      "max_conductor": 36
+    },
+    {
+      "genus": 19,
+      "count": 22464,
+      "equality_count": 3,
+      "min_wilf": 0,
+      "max_wilf": 304,
+      "min_positive_wilf": 1,
+      "max_conductor": 38
+    },
+    {
+      "genus": 20,
+      "count": 37396,
+      "equality_count": 7,
+      "min_wilf": 0,
+      "max_wilf": 340,
+      "min_positive_wilf": 1,
+      "max_conductor": 40
+    }
+  ],
+  "equality_pattern_count": {
+    "N": 1,
+    "embedding_dimension_2": 43,
+    "multiples_only_below_conductor": 46
+  },
+  "equality_outside_observed_patterns": [],
+  "type_greater_than_e_minus_one": {
+    "search_max_genus": 10,
+    "first_genus": 10,
+    "all_examples_at_first_genus": [
+      {
+        "gaps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          9,
+          11,
+          12,
+          13
+        ],
+        "generators": [
+          7,
+          8,
+          10,
+          19
+        ],
+        "m": 7,
+        "e": 4,
+        "c": 14,
+        "g": 10,
+        "L": 4,
+        "apery": [
+          0,
+          8,
+          16,
+          10,
+          18,
+          19,
+          20
+        ],
+        "kunz": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "wilf": 2,
+        "PF": [
+          9,
+          11,
+          12,
+          13
+        ],
+        "type": 4
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          11,
+          12,
+          13
+        ],
+        "generators": [
+          7,
+          9,
+          10,
+          15
+        ],
+        "m": 7,
+        "e": 4,
+        "c": 14,
+        "g": 10,
+        "L": 4,
+        "apery": [
+          0,
+          15,
+          9,
+          10,
+          18,
+          19,
+          20
+        ],
+        "kunz": [
+          2,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "wilf": 2,
+        "PF": [
+          8,
+          11,
+          12,
+          13
+        ],
+        "type": 4
+      }
+    ]
+  },
+  "sample": {
+    "equality_N": {
+      "gaps": [],
+      "generators": [
+        1
+      ],
+      "m": 1,
+      "e": 1,
+      "c": 0,
+      "g": 0,
+      "L": 0,
+      "apery": [
+        0
+      ],
+      "kunz": [],
+      "wilf": 0
+    },
+    "equality_embedding_dimension_2": {
+      "gaps": [
+        1
+      ],
+      "generators": [
+        2,
+        3
+      ],
+      "m": 2,
+      "e": 2,
+      "c": 2,
+      "g": 1,
+      "L": 1,
+      "apery": [
+        0,
+        3
+      ],
+      "kunz": [
+        1
+      ],
+      "wilf": 0
+    },
+    "equality_multiples_only_below_conductor": {
+      "gaps": [
+        1,
+        2
+      ],
+      "generators": [
+        3,
+        4,
+        5
+      ],
+      "m": 3,
+      "e": 3,
+      "c": 3,
+      "g": 2,
+      "L": 1,
+      "apery": [
+        0,
+        4,
+        5
+      ],
+      "kunz": [
+        1,
+        1
+      ],
+      "wilf": 0
+    },
+    "wilf_1": {
+      "gaps": [
+        1,
+        2,
+        4
+      ],
+      "generators": [
+        3,
+        5,
+        7
+      ],
+      "m": 3,
+      "e": 3,
+      "c": 5,
+      "g": 3,
+      "L": 2,
+      "apery": [
+        0,
+        7,
+        5
+      ],
+      "kunz": [
+        2,
+        1
+      ],
+      "wilf": 1
+    },
+    "equality_e_gt_2_c_gt_m": {
+      "gaps": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "generators": [
+        3,
+        7,
+        8
+      ],
+      "m": 3,
+      "e": 3,
+      "c": 6,
+      "g": 4,
+      "L": 2,
+      "apery": [
+        0,
+        7,
+        8
+      ],
+      "kunz": [
+        2,
+        2
+      ],
+      "wilf": 0
+    },
+    "max_conductor_e_gt_2": {
+      "gaps": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "generators": [
+        4,
+        5,
+        6
+      ],
+      "m": 4,
+      "e": 3,
+      "c": 8,
+      "g": 4,
+      "L": 4,
+      "apery": [
+        0,
+        5,
+        6,
+        11
+      ],
+      "kunz": [
+        1,
+        1,
+        2
+      ],
+      "wilf": 4
+    }
+  }
+}
