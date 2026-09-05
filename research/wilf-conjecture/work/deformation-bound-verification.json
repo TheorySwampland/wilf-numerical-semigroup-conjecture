@@ -1,0 +1,317 @@
+{
+  "source_sha256": "38d5f09f61e327e1d686bff7996d2063079179773847ce6d0bf0aaee2792abff",
+  "scope": "Every lower set in dimensions 2 and 3 up to max_cardinality, with every coordinate present and complete simplices excluded; every ordered weight tuple from the stated finite alphabet.",
+  "limitation": "Finite verification only; not an unbounded proof or a Wilf proof.",
+  "dimensions": [
+    2,
+    3
+  ],
+  "max_cardinality": 8,
+  "weight_alphabet": [
+    1,
+    2,
+    5,
+    11,
+    37,
+    100
+  ],
+  "checked_weight_cases": 37404,
+  "assertions": [
+    "h <= m-d",
+    "D = sum over directional fiber tops of (M - weight(top))",
+    "D*(h+1) >= max(weights)",
+    "D*h*(h+1) >= M",
+    "D*(m-d)*(m-d+1) >= M"
+  ],
+  "shape_counts": [
+    {
+      "dimension": 2,
+      "cardinality": 1,
+      "all_lower_sets": 1,
+      "all_coordinates_active": 0,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 0,
+      "weight_cases": 0
+    },
+    {
+      "dimension": 2,
+      "cardinality": 2,
+      "all_lower_sets": 2,
+      "all_coordinates_active": 0,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 0,
+      "weight_cases": 0
+    },
+    {
+      "dimension": 2,
+      "cardinality": 3,
+      "all_lower_sets": 3,
+      "all_coordinates_active": 1,
+      "excluded_complete_simplices": 1,
+      "checked_shapes": 0,
+      "weight_cases": 0
+    },
+    {
+      "dimension": 2,
+      "cardinality": 4,
+      "all_lower_sets": 5,
+      "all_coordinates_active": 3,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 3,
+      "weight_cases": 108
+    },
+    {
+      "dimension": 2,
+      "cardinality": 5,
+      "all_lower_sets": 7,
+      "all_coordinates_active": 5,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 5,
+      "weight_cases": 180
+    },
+    {
+      "dimension": 2,
+      "cardinality": 6,
+      "all_lower_sets": 11,
+      "all_coordinates_active": 9,
+      "excluded_complete_simplices": 1,
+      "checked_shapes": 8,
+      "weight_cases": 288
+    },
+    {
+      "dimension": 2,
+      "cardinality": 7,
+      "all_lower_sets": 15,
+      "all_coordinates_active": 13,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 13,
+      "weight_cases": 468
+    },
+    {
+      "dimension": 2,
+      "cardinality": 8,
+      "all_lower_sets": 22,
+      "all_coordinates_active": 20,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 20,
+      "weight_cases": 720
+    },
+    {
+      "dimension": 3,
+      "cardinality": 1,
+      "all_lower_sets": 1,
+      "all_coordinates_active": 0,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 0,
+      "weight_cases": 0
+    },
+    {
+      "dimension": 3,
+      "cardinality": 2,
+      "all_lower_sets": 3,
+      "all_coordinates_active": 0,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 0,
+      "weight_cases": 0
+    },
+    {
+      "dimension": 3,
+      "cardinality": 3,
+      "all_lower_sets": 6,
+      "all_coordinates_active": 0,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 0,
+      "weight_cases": 0
+    },
+    {
+      "dimension": 3,
+      "cardinality": 4,
+      "all_lower_sets": 13,
+      "all_coordinates_active": 1,
+      "excluded_complete_simplices": 1,
+      "checked_shapes": 0,
+      "weight_cases": 0
+    },
+    {
+      "dimension": 3,
+      "cardinality": 5,
+      "all_lower_sets": 24,
+      "all_coordinates_active": 6,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 6,
+      "weight_cases": 1296
+    },
+    {
+      "dimension": 3,
+      "cardinality": 6,
+      "all_lower_sets": 48,
+      "all_coordinates_active": 18,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 18,
+      "weight_cases": 3888
+    },
+    {
+      "dimension": 3,
+      "cardinality": 7,
+      "all_lower_sets": 86,
+      "all_coordinates_active": 44,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 44,
+      "weight_cases": 9504
+    },
+    {
+      "dimension": 3,
+      "cardinality": 8,
+      "all_lower_sets": 160,
+      "all_coordinates_active": 97,
+      "excluded_complete_simplices": 0,
+      "checked_shapes": 97,
+      "weight_cases": 20952
+    }
+  ],
+  "minimum_observed_deficit_to_maximum_generator_weight": {
+    "ratio": "1/2",
+    "dimension": 2,
+    "cardinality": 4,
+    "height": 2,
+    "weights": [
+      2,
+      1
+    ],
+    "deficit": 1,
+    "maximum_weight": 2,
+    "lower_set": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "simplex_cardinality_checks": [
+    {
+      "dimension": 1,
+      "radius": 1,
+      "simplex_cardinality": 2,
+      "difference_set_cardinality": 2,
+      "excess": 0
+    },
+    {
+      "dimension": 1,
+      "radius": 2,
+      "simplex_cardinality": 3,
+      "difference_set_cardinality": 3,
+      "excess": 0
+    },
+    {
+      "dimension": 1,
+      "radius": 3,
+      "simplex_cardinality": 4,
+      "difference_set_cardinality": 4,
+      "excess": 0
+    },
+    {
+      "dimension": 1,
+      "radius": 4,
+      "simplex_cardinality": 5,
+      "difference_set_cardinality": 5,
+      "excess": 0
+    },
+    {
+      "dimension": 2,
+      "radius": 1,
+      "simplex_cardinality": 3,
+      "difference_set_cardinality": 3,
+      "excess": 0
+    },
+    {
+      "dimension": 2,
+      "radius": 2,
+      "simplex_cardinality": 6,
+      "difference_set_cardinality": 7,
+      "excess": 1
+    },
+    {
+      "dimension": 2,
+      "radius": 3,
+      "simplex_cardinality": 10,
+      "difference_set_cardinality": 12,
+      "excess": 2
+    },
+    {
+      "dimension": 2,
+      "radius": 4,
+      "simplex_cardinality": 15,
+      "difference_set_cardinality": 18,
+      "excess": 3
+    },
+    {
+      "dimension": 3,
+      "radius": 1,
+      "simplex_cardinality": 4,
+      "difference_set_cardinality": 4,
+      "excess": 0
+    },
+    {
+      "dimension": 3,
+      "radius": 2,
+      "simplex_cardinality": 10,
+      "difference_set_cardinality": 13,
+      "excess": 3
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "simplex_cardinality": 20,
+      "difference_set_cardinality": 28,
+      "excess": 8
+    },
+    {
+      "dimension": 3,
+      "radius": 4,
+      "simplex_cardinality": 35,
+      "difference_set_cardinality": 50,
+      "excess": 15
+    },
+    {
+      "dimension": 4,
+      "radius": 1,
+      "simplex_cardinality": 5,
+      "difference_set_cardinality": 5,
+      "excess": 0
+    },
+    {
+      "dimension": 4,
+      "radius": 2,
+      "simplex_cardinality": 15,
+      "difference_set_cardinality": 21,
+      "excess": 6
+    },
+    {
+      "dimension": 4,
+      "radius": 3,
+      "simplex_cardinality": 35,
+      "difference_set_cardinality": 55,
+      "excess": 20
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "simplex_cardinality": 70,
+      "difference_set_cardinality": 115,
+      "excess": 45
+    }
+  ],
+  "status": "passed"
+}

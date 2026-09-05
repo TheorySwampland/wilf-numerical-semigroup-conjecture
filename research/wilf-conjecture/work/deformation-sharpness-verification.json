@@ -1,0 +1,264 @@
+{
+  "source_sha256": "6f54df1d84a11029f4fa295cffc5892772570f64ef2e5dd6915446aaf491f30b",
+  "scope": "Exact piecewise-linear minimization over all positive weights, normalized first weight=1 and other weights in [0,1], on all labeled nonsimplex lower sets with every axis active in completed levels.",
+  "limitation": "Finite shape range; does not prove a dimension- or cardinality-uniform half-gap bound.",
+  "levels": [
+    {
+      "dimension": 2,
+      "cardinality": 4,
+      "shapes": 3,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 5,
+      "shapes": 5,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 6,
+      "shapes": 8,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 7,
+      "shapes": 13,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 8,
+      "shapes": 20,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 9,
+      "shapes": 28,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 10,
+      "shapes": 39,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 11,
+      "shapes": 54,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 12,
+      "shapes": 75,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 13,
+      "shapes": 99,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 14,
+      "shapes": 133,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 15,
+      "shapes": 173,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 16,
+      "shapes": 229,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 17,
+      "shapes": 295,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 18,
+      "shapes": 383,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 19,
+      "shapes": 488,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 20,
+      "shapes": 625,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 21,
+      "shapes": 789,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 22,
+      "shapes": 1000,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 23,
+      "shapes": 1253,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 24,
+      "shapes": 1573,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 25,
+      "shapes": 1956,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 26,
+      "shapes": 2434,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 27,
+      "shapes": 3008,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 28,
+      "shapes": 3715,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 29,
+      "shapes": 4563,
+      "complete": true
+    },
+    {
+      "dimension": 2,
+      "cardinality": 30,
+      "shapes": 5602,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "cardinality": 1,
+      "shapes": 0,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "cardinality": 2,
+      "shapes": 0,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "cardinality": 3,
+      "shapes": 0,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "cardinality": 4,
+      "shapes": 0,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "cardinality": 5,
+      "shapes": 6,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "cardinality": 6,
+      "shapes": 18,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "cardinality": 7,
+      "shapes": 44,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "cardinality": 8,
+      "shapes": 97,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "cardinality": 9,
+      "shapes": 195,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "cardinality": 10,
+      "shapes": 376,
+      "complete": true
+    }
+  ],
+  "candidate_weight_cases": 126562,
+  "minimum_ratio": "1/2",
+  "witness": {
+    "dimension": 2,
+    "cardinality": 4,
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "weights": [
+      2,
+      1
+    ],
+    "deficit": 1,
+    "maximum_weight": 2,
+    "ratio": "1/2",
+    "positive_weights": true
+  },
+  "counterexample_to_half_gap": null,
+  "timed_out": false,
+  "elapsed_seconds": 1.3867177089996403
+}

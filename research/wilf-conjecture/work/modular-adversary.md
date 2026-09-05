@@ -114,4 +114,4 @@ UV_CACHE_DIR=/private/tmp/wilf-modular-uv-cache uv run --no-project python resea
 
 ## 尚未解决的问题
 
-此证书明确否定了“所有残数都成立”的模加强版。它没有决定以下两个问题：只对实际正权最大点残数要求同一模界是否成立，以及在该较弱模界也失效时，真实亏损中的 \(m\) 的整数倍部分能否总补足差额。一般 Wilf 猜想仍未解决。
+此证书明确否定了“所有残数都成立”的模加强版。该证书本身没有决定实际最大点版本；后续批次已用十四点真实 Apéry 集否定了这个版本，并构造固定 \(e=8\)、\(m\to\infty\) 的失败族，见 [maximal-residue-search.md](maximal-residue-search.md)。剩余问题是实际亏损中的整数层数能否总补足残数差额，进展见 [carry-bound.md](carry-bound.md)。一般 Wilf 猜想仍未解决。

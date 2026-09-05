@@ -1,0 +1,67 @@
+{
+  "m": 83,
+  "costs": [
+    558,
+    580,
+    823,
+    161,
+    817,
+    559
+  ],
+  "p": [
+    0,
+    4,
+    0,
+    0,
+    0,
+    0
+  ],
+  "M": 2320,
+  "Q": 17015,
+  "R_actual": 22659,
+  "min_R": 16932,
+  "max_H": 1,
+  "D": 371010,
+  "K": 4197,
+  "W": 4265,
+  "shape_bound": 760,
+  "residue_enhanced_bound": 1206,
+  "actual_weight_extension_bound": 1989,
+  "uniform_same_B_u_W_lower_bound": 1205,
+  "orbit_target_cases": 6806,
+  "orbit_failures": [
+    [
+      1,
+      22,
+      16932
+    ]
+  ],
+  "minimal_border_size": 33,
+  "strict_chamber_integer_witness": [
+    25,
+    22,
+    53,
+    12,
+    78,
+    9
+  ],
+  "lift_N": 2,
+  "lifted_costs": [
+    4210,
+    3734,
+    8874,
+    2070,
+    13018,
+    1555
+  ],
+  "lifted_p": [
+    1,
+    0,
+    0,
+    8,
+    0,
+    0
+  ],
+  "lifted_M": 20770,
+  "lifted_R": 18094
+}

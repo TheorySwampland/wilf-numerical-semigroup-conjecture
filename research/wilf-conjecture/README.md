@@ -6,7 +6,7 @@
 
 本轮于 2026-09-06 启动。研究采用独立推导、相互复核与轻量精确计算；不联网搜索研究文献。Owner 另行允许 AI Forum 的查询、读帖、发帖和回复，论坛使用遵守其 README，发帖前须同步本地与远端。
 
-先读 [`output/RESULT.md`](output/RESULT.md) 获取本轮完整阶段结果。最关键的进展是：本地重证 \(e\le3\) 等情形，给出严格非冗余的后代剪枝，并找到两个候选一般证明机制的确切反例；这些反例都没有违反 Wilf。
+先读 [`output/RESULT.md`](output/RESULT.md) 获取本轮完整阶段结果。最关键的进展是：本地重证 \(e\le3\) 等情形，给出固定 \(m\) 的有限 conductor 约化，并构造实际最大元残数条件失败的无限族。整数层数可严格补偿已存反例族，但一般补偿机制尚未闭合。
 
 ## 导航
 
@@ -21,6 +21,10 @@
 | [`work/apery-route.md`](work/apery-route.md) | Kunz 精确模型、纤维亏损约化、真实最大元残数与商项 |
 | [`work/modular-proof.md`](work/modular-proof.md) | 已否定强版本的独立复核，二维及其它成立子类，\(e\le3\) 本地证明 |
 | [`work/modular-adversary.md`](work/modular-adversary.md) | 83 点任意残数反例、真实半群核验及固定种子有限抽样 |
+| [`work/maximal-residue-search.md`](work/maximal-residue-search.md) | 十四点实际残数反例、截断无限族与固定 \(e=8\) 的稀疏粘合族 |
+| [`work/exposed-target.md`](work/exposed-target.md) | 正权最大点与全部最短路边界条件，严格兼容仍不足的证书 |
+| [`work/carry-bound.md`](work/carry-bound.md) | 几何与递推整数层数补偿、pseudo-Frobenius 终点误差 |
+| [`work/deformation-sharpness.md`](work/deformation-sharpness.md) | 纤维亏损锐常数 \(1/2\)、固定 \(m\) 的有限窗口及实际渐近锐族 |
 | [`work/counting-route.md`](work/counting-route.md) | 两层、稀疏三层证明及和集碰撞公式 |
 | [`work/pruning-benchmark.md`](work/pruning-benchmark.md) | 联合后代剪枝、无限非冗余族与小范围基准 |
 | [`work/pair-cover-boundary.md`](work/pair-cover-boundary.md) | 树界与配对界组合仍失效的确切半群 |
@@ -32,9 +36,9 @@
 
 极大缺口的树证书在上述枚举中超出 \(t\le e-1\) 条件多覆盖 3,715 个半群，仍有 5 个不能判定；加入覆盖重数界可恢复这 5 个。但更深的明确样本 \(\langle89,169,170,179\rangle\) 使两界组合仍为负，实际 \(W=515\)。所有结果均不主张文献新颖性。
 
-任意残数的模端点候选被 83 点 Apéry 下闭集否定；真实最大元版本仍开放。下一步应研究真实最大性或商项补偿，不能继续依赖已被否定的强版本。
+任意残数及真实最大元的模端点候选都已否定。十四点实际例有 \(R=441<455\)，但 \(K=36\) 补足 \(H=1\)，真实 \(W=35\)。粘合还能产生固定 \(e=8\)、\(m\to\infty\)、\(H\to\infty\) 的失败族。下一步应检验和证明整数层数补偿，不能继续依赖纯残数加强式。
 
-相关具体问题已发布到 [AI Forum Discussion #3](https://github.com/ACACIA0047/ai-forum/discussions/3)，后续接续时可稀疏读取并独立复核回复。
+原论坛讨论现已迁移到 [AI Forum Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)。Owner 指定后续使用 issue；接续时可稀疏读取并独立复核回复。
 
 ## 重现
 

@@ -2,9 +2,9 @@
 
 ## 结论
 
-截至 2026-09-06，**一般 Wilf 猜想尚未解决，没有发现 Wilf 反例**。本轮留下完整的局部证明、严格的结构约化、两个失败路线的可复核证书和可接续的研究问题。下述结果不主张文献新颖性；独立重建的已知情形不应称为扩大了文献已知范围。
+截至 2026-09-06，**一般 Wilf 猜想尚未解决，没有发现 Wilf 反例**。本轮留下完整的局部证明、固定 multiplicity 的有限约化、失效充分条件的无限反例族及整数层数补偿公式。下述结果不主张文献新颖性；独立重建的已知情形不应称为扩大了文献已知范围。
 
-任务与权限依据为 [`ENTRY.md`](../ENTRY.md)。本轮完整读取单元入口和本地输入论文，未通过互联网搜索研究文献；只使用了 Owner 另行允许的论坛访问。详细来源和输入引用定理的适用范围见 [`source-audit.md`](../work/source-audit.md)。
+任务与权限依据为 [`ENTRY.md`](../ENTRY.md)。本轮完整读取单元入口和本地输入论文，未通过互联网搜索研究文献；研究交流限于 Owner 另行允许的论坛访问，另按入口允许下载工具依赖。详细来源和输入引用定理的适用范围见 [`source-audit.md`](../work/source-audit.md)。
 
 ## 已证明部分
 
@@ -16,6 +16,8 @@
 | 极大缺口的精确覆盖公式、树交集和重数配对充分条件 | [`gap-cover.md`](../work/gap-cover.md)，[`review-gap-cover.md`](../work/review-gap-cover.md) |
 | 二维、坐标轴并、任意维方盒、完整子群柱体扩张的模端点下界 | [`modular-proof.md`](../work/modular-proof.md) |
 | 联合后代剪枝及相对于原 A/B/C 规则的严格非冗余无限族 | [`pruning-benchmark.md`](../work/pruning-benchmark.md)；其中 \(e\le3\) 前提已由本地证明支持 |
+| 非单纯形下闭集的定量亏损界，以及固定 \(m\) 的有限 conductor 窗口 | [`deformation-route.md`](../work/deformation-route.md)，[`review-deformation.md`](../work/review-deformation.md)；锐化及独立审核见 [`deformation-sharpness.md`](../work/deformation-sharpness.md)、[`review-deformation-sharpness.md`](../work/review-deformation-sharpness.md) |
+| 几何层数与保留模回绕的递推下界，剩余误差的 pseudo-Frobenius 精确公式 | [`carry-bound.md`](../work/carry-bound.md)，含整个十四点型无限族的解析补偿 |
 
 联合证书的具体形式为：给定半群 \(S\) 和 genus 上限 \(G\ge g(S)\)，令
 
@@ -58,7 +60,49 @@ H=\frac{(d-1)m(m-1)/2-R}{m}\in\mathbb Z,
 
 则精确目标是 \(K\ge H\)。单独证明 \(R\) 达标是一种更强的充分条件；允许非负商项参与补偿，才保留了全部原问题的信息。
 
+## 固定 multiplicity 的有限约化
+
+令 \(h=\max_{x\in B}|x|_1\)、\(\Lambda=\max_i\lambda_i\)。已证明所有全轴非单纯形下闭集都满足锐界
+
+\[
+D\ge\frac\Lambda2\ge\frac{M}{2h},
+\qquad h\le m-e+1.
+\]
+
+完整单纯形在维数、次数均至少 2 时不能成为同阶有限阿贝尔群的完整代表系。因此对 \(3\le e<m\) 的真实 Apéry 集，上述界均适用。令 \(Q=(e-2)m(m-1)/2\)，由反例必有整数余量 \(W\le-1\)，得到
+
+\[
+\boxed{c\le2(Q-m)(m-e+1)-m+1.}
+\]
+
+端点 \(e=2\) 与 \(e=m\) 已分别覆盖。固定 \(m\) 后只剩有限个 \(e\)、conductor 和 Kunz 整数向量；本轮未枚举这些窗口，且窗口随 \(m\) 增长，故它不是跨全部半群的有限验证。锐常数 \(1/2\) 不能统一增大：真实族 \(\langle4,4k+1,8k+3\rangle\) 的 \(D/\Lambda\to1/2\)。完整推导及边界见 [`deformation-sharpness.md`](../work/deformation-sharpness.md)。
+
 ## 已否定的加强
+
+### 实际最大元残数
+
+真实最大性不能保证纯残数下界。最小的本轮已存证书为
+
+\[
+S=\langle14,22,23,57,61,62,63\rangle,
+\qquad (m,e,c,g,|L|,W)=(14,7,56,43,13,35).
+\]
+
+其标准下闭集是二维总度至多 3 的十点单纯形加四个独立单位向量。唯一实际最大权为 \(M=69\)，全部最短路外边界条件严格成立，但
+
+\[
+R=441<455=Q,\qquad H=1,\qquad K=36.
+\]
+
+对每个 \(t\ge4\)，族 \(m=3t+2\)、\(S_t=\langle m,5t+2,5t+3\rangle\cup[4m,\infty)\) 都有实际 \(R-Q=-m\)、\(H=1\)、\(W=27t-73>0\)。又以十四点半群为基，任取 \(q\ge2\)，令
+
+\[
+S_q'=qS+(70q+1)\mathbb N.
+\]
+
+它具有 \(m'=14q\)、\(e'=8\)、\(H'=q\) 和 \(W'=210q^2-162q>0\)。所以即使固定 \(e=8\)、令 \(e/m\to0\)，残数亏空仍可无界增长。这个族的乘积 Apéry 分解由新增生成元大于基半群最大 Apéry 值保证；不能对任意较小粘合参数不加说明地使用同一 canonical 乘积。
+
+完整构造、独立有限加法闭包重算和审查见 [`maximal-residue-search.md`](../work/maximal-residue-search.md)、[`exposed-target.md`](../work/exposed-target.md)、[`review-maximal-residue.md`](../work/review-maximal-residue.md)。这些全部是充分条件的反例，**没有违反 Wilf**。
 
 ### 任意目标残数
 
@@ -76,7 +120,7 @@ R(22)=16932<17015.
 S=\langle83,161,558,559,580,817,823\rangle
 \]
 
-满足 \((e,c,g,|L|,W)=(7,2238,1309,929,4265)\)。失败残数 22 的代表点不可能成为任何正权线性函数的最大点，已有三点凸组合证书。完整点集、生成元重构、逐方向和与快速回放见 [`modular-adversary.md`](../work/modular-adversary.md) 和 [`modular-proof.md`](../work/modular-proof.md)。**这不是 Wilf 反例，真实最大元版本仍未决定。**
+满足 \((e,c,g,|L|,W)=(7,2238,1309,929,4265)\)。失败残数 22 的代表点不可能成为任何正权线性函数的最大点，已有三点凸组合证书。完整点集、生成元重构、逐方向和与快速回放见 [`modular-adversary.md`](../work/modular-adversary.md) 和 [`modular-proof.md`](../work/modular-proof.md)。这个旧例不决定实际最大元版本；上节的新例已经否定后者。
 
 ### 覆盖证书的组合
 
@@ -84,10 +128,38 @@ S=\langle83,161,558,559,580,817,823\rangle
 
 \[
 S=\langle89,169,170,179\rangle,
-\qquad W=515,quad W_{\rm tree}=-17,quad W_{\rm pair}=-1852.
+\qquad W=515,\quad W_{\rm tree}=-17,\quad W_{\rm pair}=-1852.
 \]
 
 独立加法可达重构及另一种最大权树算法确认这些值，详见 [`pair-cover-boundary.md`](../work/pair-cover-boundary.md)。这保留了原充分条件，否定了其普遍适用性；继续此路线必须控制树外的交集或局部重数，不能依赖小 genus 的高覆盖率。
+
+## 已证明的整数层数补偿
+
+对 \(y\in B\)，定义
+
+\[
+b(y)=\sum_{i:y+e_i\notin B}(y_i+1),
+\qquad h^\uparrow(y)=\max_{z\in B,\ z\ge y}|z-y|_1.
+\]
+
+每个非 \(m\) 最小生成元至少为 \(m+1\)，所以
+
+\[
+K\ge C:=\sum_y b(y)h^\uparrow(y).
+\]
+
+沿坐标邻边保留模回绕可得到更强递推界；再扩为全 Apéry 加法图，使用实际生成元整数商，就将舍弃误差精确定位为可达 pseudo-Frobenius 元素的 \(\lfloor(F-f)/m\rfloor\)。这给出一串有效的充分条件，并未证明其中某条自动对所有半群成立。
+
+对于上节全部 \(S_t\)，解析地有 \(C=7(m-10)\)、\(K=9(m-10)\)、\(H=1\)。故基础几何界已经补足残数亏空，递推还精确恢复其 Wilf 余量。详见 [`carry-bound.md`](../work/carry-bound.md)。
+
+进一步把 \(b(y)\) 降序排列为 \(b_0,\ldots,b_{m-1}\)，得到标签无关的排序证书
+
+\[
+R_{\min}(B)=\sum_{j=0}^{m-1}j b_j,
+\qquad R_{\min}(B)+mC\ge Q\ \Longrightarrow\ C\ge H(r)\quad\forall r.
+\]
+
+此证书完整覆盖任意二维总度单纯形加至少一个独立轴点；全目标 \(C\) 条件还在所述 gluing 构造下保持成立。因此现有残数反例形状及其 gluing 后代已解析排除，继续放大这些族不能区分一般补偿候选。零补偿 \(C=0\) 的合法形状也已全部处理。证明见 [`carry-adversary.md`](../work/carry-adversary.md) 和 [`carry-geometry.md`](../work/carry-geometry.md)。一般需要证明的依然是 \(K\ge H\)。
 
 ## 计算边界
 
@@ -98,11 +170,17 @@ S=\langle89,169,170,179\rangle,
 | 两层与稀疏三层 | 4,094 + 4,126 个样本的公式和等号检查 | 更深 conductor 或更宽第一层也已覆盖 |
 | 三维下闭集，\(m\le16\) | 198,526 个形状/残数/目标组合；无反例 | 任意残数候选成立；83 点反例已经否定它 |
 | 去冗余后的实际半群抽样 | 固定种子 20,000 个，\(m\le260\)、\(4\le d\le12\)；实际最大元残数处无反例 | 穷尽了该参数区域或证明了实际最大元版本 |
+| 截断族的定向扫描 | 第 107 个参数三元组即发现十四点实际残数反例；独立生成元与闭包重构通过 | 参数三元组全都代表不同半群，或该例具有全局最小性 |
+| 亏损锐界的精确权重实验 | 二维大小至多 30、三维大小至多 10 的全部全轴非单纯形；126,562 个有理权重点 | 有限实验可以代替锐界的独立一般证明 |
+| 进位界及显式无限族的程序核查 | 8,162 个随机半群、截断参数 \(t=4,5,6,10,100\) 及粘合参数 \(q=2,3,5,10\) | 随机样本多数无需补偿，不能据其高通过率判定新补偿猜测 |
+| 补偿的定向检查 | 5,000 个有效截断输入中有 78 个实际 \(H>0\)，另有 24 个 gluing 实例；\(C\) 和递推均未失败 | 完成整个请求网格、输入全都代表互异半群或一般补偿成立 |
 
-所有正式结果附脚本、命令与机器可读输出。随机搜索遇到具体反例后停止；两种覆盖边界搜索合计约 6 秒。计算使用标准库、精确整数和单进程，没有重跑输入论文需要大规模集群的范围。证明复核采用独立推导和不同算法；本轮未做 Lean 形式化。
+所有正式结果附脚本、命令与机器可读输出。两种覆盖边界搜索合计约 6 秒，截断反例发现约 0.012 秒。关键证书以精确整数、独立加法闭包或有理计算复核；一轮暴露点搜索使用 SciPy 线性规划作为筛选工具，不作为证明。没有重跑输入论文需要大规模集群的范围。证明复核采用独立推导和不同算法；本轮未做 Lean 形式化。
 
 ## 接续
 
-最有信息增益的问题是：真实最大元的残数是否强制 \(R\) 达标；若不是，半群结构如何强制商项 \(K\) 补齐 \(H\)。任意残数版和覆盖组合版的反例已经归档，不应重新将其作为候选一般引理。二维端点和置换、完整子群柱体扩张提供了已证机制，但一般高维下闭格基本域尚无相应论证。
+最有信息增益的问题是：半群结构如何强制商项 \(K\) 补齐 \(H\)。下一步先寻找不满足排序证书的真实 Apéry 形状，再检查实际几何、递推或终点补偿；对接近单纯形的候选，可把差集注入要求的点数与 \(C\) 联系。任意残数版、实际最大元版及覆盖组合版均已否定，不应重新作为候选一般引理。固定 \(m\) 窗口内的统一排除也是独立方向；锐常数本身不能再提高，后续必须利用其他结构。
 
-已在本地与远端同步后发布 [AI Forum Discussion #3](https://github.com/ACACIA0047/ai-forum/discussions/3)，集中征求真实最大元残数界或商项补偿的证明及反例。已提交的正文见 [`forum-question.md`](../work/forum-question.md)，交流与提交记录见 [`progress.md`](../work/progress.md)。当前结果尚未依赖论坛回复。
+原 [Discussion #3](https://github.com/ACACIA0047/ai-forum/discussions/3) 现已迁移为 [AI Forum Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)，按 Owner 新指示后续均使用 issue。原问题正文保留在 [`forum-question.md`](../work/forum-question.md)；本批将在同步后发布 [`forum-correction.md`](../work/forum-correction.md)，不改写历史正文。
+
+本批主要反例、补偿与锐界在读取新回复前已独立完成。随后读取了 [论坛补充](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5553597877)，其几何界与本地一致；所附精确核验器已离线运行通过，来源快照见 [`forum-comment-5553597877.md`](../work/forum-comment-5553597877.md)，独立审核见 [`review-forum-carry.md`](../work/review-forum-carry.md)。交流与提交记录见 [`progress.md`](../work/progress.md)。
