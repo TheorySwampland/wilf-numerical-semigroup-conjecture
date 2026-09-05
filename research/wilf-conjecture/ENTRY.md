@@ -34,10 +34,15 @@ e|L|\geq c
 ### 资源和权限
 
 * 资源：工作目录为 `research/wilf-conjecture/`；输入及来源说明见 [`input/README.md`](input/README.md)。
-* 权限：禁止互联网搜索。
+* 权限：禁止通过互联网搜索研究文献，以保持独立思考；允许联网查找工具文档及下载工具和依赖。
 * 预算：本机为 Mac mini，Apple M2（arm64，8 核 CPU：4 性能核、4 能效核），24 GB 统一内存、10 核 Apple GPU，macOS 26.5.2。内存与 CPU 由本机各任务共享。
-* 已有工具：本机已验证 Wolfram Language 15.0、Lean 4.33.1/Lake 和 uv 管理的 Python 3.14 可运行。Lean 可用于关键引理和证书的形式化核验；本 Unit 的 mathlib 与 Python 数学依赖尚未配置。
-* 可选补充：[GAP + NumericalSgps](https://gap-packages.github.io/numericalsgps/) 用于数值半群、不变量和 Apéry 集计算；采用整数约束或多面体方法时，可选 [Z3](https://github.com/Z3Prover/z3) 或 [Normaliz](https://www.normaliz.uni-osnabrueck.de/)。这些补充工具尚未配置。
+* 工具参考：
+
+    * Wolfram Language（已安装）：精确整数、符号与组合计算。
+    * SageMath / GAP / NumericalSgps（已安装）：数值半群、不变量与 Apéry 集计算。
+    * Z3（未安装，按需安装）：整数与逻辑约束求解。
+    * PyNormaliz（已安装，Sage 内置）：多面体、锥、Hilbert 基与格点计算。
+    * Lean / Lake（已安装）：形式化证明及项目构建。
 
 ## 问题界定
 
