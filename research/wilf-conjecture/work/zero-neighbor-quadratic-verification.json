@@ -1,0 +1,1836 @@
+{
+  "scope": "Four specified targets on two semigroups realizing the same nine-point shape; no scan.",
+  "finite_verification_limit": "All four H values are nonpositive; these checks do not numerically cover H=1 or prove the general theorem.",
+  "assertions_enabled": true,
+  "source_sha256": "7045e55648b25277f62fc7cec3a62e26c41ba1258ea6891a91121f50808be19a",
+  "elapsed_seconds_perf_counter": 0.009614000002329703,
+  "cpu_seconds_process_time": 0.009599999999999997,
+  "total_process_cpu_seconds_at_checkpoint": 0.029488,
+  "all_checks_pass": true,
+  "case": [
+    {
+      "name": "16_19_actual",
+      "m": 9,
+      "d": 2,
+      "axis_name": [
+        "x",
+        "y"
+      ],
+      "u": [
+        1,
+        7
+      ],
+      "r": 4,
+      "semigroup": {
+        "minimal_generator": [
+          9,
+          16,
+          19
+        ],
+        "weight_in_coordinate_order": [
+          19,
+          16
+        ],
+        "apery_by_residue": [
+          0,
+          19,
+          38,
+          48,
+          67,
+          32,
+          51,
+          16,
+          35
+        ],
+        "actual_maximum_apery_value": 67,
+        "actual_maximum_target": 4,
+        "conductor": 59,
+        "left_count": 29
+      },
+      "target_is_actual_maximum": true,
+      "B": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "interior": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "axis_interior_length": [
+        1,
+        2
+      ],
+      "n": 3,
+      "difference_certificate": {
+        "U": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "E": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "U_minus_E": [
+          {
+            "point": [
+              -1,
+              0
+            ],
+            "label": 8
+          },
+          {
+            "point": [
+              -1,
+              1
+            ],
+            "label": 6
+          },
+          {
+            "point": [
+              0,
+              -2
+            ],
+            "label": 4
+          },
+          {
+            "point": [
+              0,
+              -1
+            ],
+            "label": 2
+          },
+          {
+            "point": [
+              0,
+              0
+            ],
+            "label": 0
+          },
+          {
+            "point": [
+              0,
+              1
+            ],
+            "label": 7
+          },
+          {
+            "point": [
+              1,
+              -2
+            ],
+            "label": 5
+          },
+          {
+            "point": [
+              1,
+              -1
+            ],
+            "label": 3
+          },
+          {
+            "point": [
+              1,
+              0
+            ],
+            "label": 1
+          }
+        ],
+        "exact_count": 9
+      },
+      "P_Psi": 4,
+      "N_Psi": 0,
+      "L0": 4,
+      "H": 0,
+      "Zmass": 2,
+      "Zmass_at_most_L0": true,
+      "Gamma_sum": 4,
+      "Psi_sum": 4,
+      "Q": 36,
+      "R": 36,
+      "Gamma": [
+        {
+          "point": [
+            0,
+            1
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            0,
+            2
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            0,
+            3
+          ],
+          "value": 2
+        },
+        {
+          "point": [
+            1,
+            0
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            1
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            2
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            3
+          ],
+          "value": 2
+        },
+        {
+          "point": [
+            2,
+            0
+          ],
+          "value": 0
+        }
+      ],
+      "fiber": [
+        {
+          "axis": 1,
+          "tip": [
+            2,
+            0
+          ],
+          "length": 2,
+          "q": 4,
+          "s": 2,
+          "beta": [
+            0,
+            1
+          ],
+          "signed_atom": [
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 4,
+          "s": 5,
+          "beta": [
+            7
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            2
+          ],
+          "length": 1,
+          "q": 4,
+          "s": 7,
+          "beta": [
+            5
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            3
+          ],
+          "length": 1,
+          "q": 4,
+          "s": 0,
+          "beta": [
+            3
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            3
+          ],
+          "length": 3,
+          "q": 4,
+          "s": 1,
+          "beta": [
+            0,
+            7,
+            5
+          ],
+          "signed_atom": [
+            0,
+            1,
+            1
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            3
+          ],
+          "length": 3,
+          "q": 3,
+          "s": 0,
+          "beta": [
+            0,
+            7,
+            5
+          ],
+          "signed_atom": [
+            0,
+            1,
+            1
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 2,
+          "tip": [
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 2,
+          "s": 2,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        }
+      ],
+      "zero_neighborhood_tip": [
+        {
+          "tip": [
+            0,
+            3
+          ],
+          "positive_demand": 2
+        },
+        {
+          "tip": [
+            1,
+            1
+          ],
+          "positive_demand": 0
+        },
+        {
+          "tip": [
+            2,
+            0
+          ],
+          "positive_demand": 0
+        }
+      ],
+      "pure_cube_identity": {
+        "tip": [
+          0,
+          3
+        ],
+        "Gamma_2y": 0,
+        "Gamma_3y": 2,
+        "kappa_y_2y": 1,
+        "Psi": 2
+      },
+      "common_root_certificate": {
+        "method": "one shared pure-axis source-label injection",
+        "match": [
+          {
+            "tip": [
+              0,
+              3
+            ],
+            "axis": 2,
+            "h": 1,
+            "source": [
+              0,
+              1
+            ],
+            "root_label": 7
+          },
+          {
+            "tip": [
+              0,
+              3
+            ],
+            "axis": 2,
+            "h": 2,
+            "source": [
+              0,
+              2
+            ],
+            "root_label": 5
+          }
+        ],
+        "root_pool_used": 2,
+        "root_pool_size": 4
+      }
+    },
+    {
+      "name": "16_19_mixed_quadratic",
+      "m": 9,
+      "d": 2,
+      "axis_name": [
+        "x",
+        "y"
+      ],
+      "u": [
+        1,
+        7
+      ],
+      "r": 0,
+      "semigroup": {
+        "minimal_generator": [
+          9,
+          16,
+          19
+        ],
+        "weight_in_coordinate_order": [
+          19,
+          16
+        ],
+        "apery_by_residue": [
+          0,
+          19,
+          38,
+          48,
+          67,
+          32,
+          51,
+          16,
+          35
+        ],
+        "actual_maximum_apery_value": 67,
+        "actual_maximum_target": 4,
+        "conductor": 59,
+        "left_count": 29
+      },
+      "target_is_actual_maximum": false,
+      "B": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "interior": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "axis_interior_length": [
+        1,
+        2
+      ],
+      "n": 3,
+      "difference_certificate": {
+        "U": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "E": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "U_minus_E": [
+          {
+            "point": [
+              -1,
+              0
+            ],
+            "label": 8
+          },
+          {
+            "point": [
+              -1,
+              1
+            ],
+            "label": 6
+          },
+          {
+            "point": [
+              0,
+              -2
+            ],
+            "label": 4
+          },
+          {
+            "point": [
+              0,
+              -1
+            ],
+            "label": 2
+          },
+          {
+            "point": [
+              0,
+              0
+            ],
+            "label": 0
+          },
+          {
+            "point": [
+              0,
+              1
+            ],
+            "label": 7
+          },
+          {
+            "point": [
+              1,
+              -2
+            ],
+            "label": 5
+          },
+          {
+            "point": [
+              1,
+              -1
+            ],
+            "label": 3
+          },
+          {
+            "point": [
+              1,
+              0
+            ],
+            "label": 1
+          }
+        ],
+        "exact_count": 9
+      },
+      "P_Psi": 4,
+      "N_Psi": 2,
+      "L0": 8,
+      "H": -6,
+      "Zmass": 2,
+      "Zmass_at_most_L0": true,
+      "Gamma_sum": 2,
+      "Psi_sum": 2,
+      "Q": 36,
+      "R": 90,
+      "Gamma": [
+        {
+          "point": [
+            0,
+            1
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            0,
+            2
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            0,
+            3
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            0
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            1
+          ],
+          "value": 1
+        },
+        {
+          "point": [
+            1,
+            2
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            3
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            2,
+            0
+          ],
+          "value": 1
+        }
+      ],
+      "fiber": [
+        {
+          "axis": 1,
+          "tip": [
+            2,
+            0
+          ],
+          "length": 2,
+          "q": 0,
+          "s": 7,
+          "beta": [
+            0,
+            1
+          ],
+          "signed_atom": [
+            0,
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 1,
+          "beta": [
+            7
+          ],
+          "signed_atom": [
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            2
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 3,
+          "beta": [
+            5
+          ],
+          "signed_atom": [
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            3
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 5,
+          "beta": [
+            3
+          ],
+          "signed_atom": [
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            3
+          ],
+          "length": 3,
+          "q": 0,
+          "s": 6,
+          "beta": [
+            0,
+            7,
+            5
+          ],
+          "signed_atom": [
+            0,
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            3
+          ],
+          "length": 3,
+          "q": 8,
+          "s": 5,
+          "beta": [
+            0,
+            7,
+            5
+          ],
+          "signed_atom": [
+            0,
+            -1,
+            -1
+          ],
+          "Psi": -2
+        },
+        {
+          "axis": 2,
+          "tip": [
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 7,
+          "s": 7,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        }
+      ],
+      "zero_neighborhood_tip": [
+        {
+          "tip": [
+            0,
+            3
+          ],
+          "positive_demand": 0
+        },
+        {
+          "tip": [
+            1,
+            1
+          ],
+          "positive_demand": 1
+        },
+        {
+          "tip": [
+            2,
+            0
+          ],
+          "positive_demand": 1
+        }
+      ],
+      "pure_cube_identity": {
+        "tip": [
+          0,
+          3
+        ],
+        "Gamma_2y": 0,
+        "Gamma_3y": 0,
+        "kappa_y_2y": 0,
+        "Psi": 0
+      },
+      "common_root_certificate": {
+        "method": "one shared quadratic carry-position injection, normalized by subtracting r+1",
+        "match": [
+          {
+            "tip": [
+              1,
+              1
+            ],
+            "raw_integer_carry_position": 8,
+            "root_label": 7
+          },
+          {
+            "tip": [
+              2,
+              0
+            ],
+            "raw_integer_carry_position": 2,
+            "root_label": 1
+          }
+        ],
+        "root_pool_used": 2,
+        "root_pool_size": 8
+      }
+    },
+    {
+      "name": "17_23_actual",
+      "m": 9,
+      "d": 2,
+      "axis_name": [
+        "x",
+        "y"
+      ],
+      "u": [
+        5,
+        8
+      ],
+      "r": 2,
+      "semigroup": {
+        "minimal_generator": [
+          9,
+          17,
+          23
+        ],
+        "weight_in_coordinate_order": [
+          23,
+          17
+        ],
+        "apery_by_residue": [
+          0,
+          46,
+          74,
+          57,
+          40,
+          23,
+          51,
+          34,
+          17
+        ],
+        "actual_maximum_apery_value": 74,
+        "actual_maximum_target": 2,
+        "conductor": 66,
+        "left_count": 32
+      },
+      "target_is_actual_maximum": true,
+      "B": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "interior": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "axis_interior_length": [
+        1,
+        2
+      ],
+      "n": 3,
+      "difference_certificate": {
+        "U": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "E": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "U_minus_E": [
+          {
+            "point": [
+              -1,
+              0
+            ],
+            "label": 4
+          },
+          {
+            "point": [
+              -1,
+              1
+            ],
+            "label": 3
+          },
+          {
+            "point": [
+              0,
+              -2
+            ],
+            "label": 2
+          },
+          {
+            "point": [
+              0,
+              -1
+            ],
+            "label": 1
+          },
+          {
+            "point": [
+              0,
+              0
+            ],
+            "label": 0
+          },
+          {
+            "point": [
+              0,
+              1
+            ],
+            "label": 8
+          },
+          {
+            "point": [
+              1,
+              -2
+            ],
+            "label": 7
+          },
+          {
+            "point": [
+              1,
+              -1
+            ],
+            "label": 6
+          },
+          {
+            "point": [
+              1,
+              0
+            ],
+            "label": 5
+          }
+        ],
+        "exact_count": 9
+      },
+      "P_Psi": 4,
+      "N_Psi": 0,
+      "L0": 6,
+      "H": -2,
+      "Zmass": 1,
+      "Zmass_at_most_L0": true,
+      "Gamma_sum": 4,
+      "Psi_sum": 4,
+      "Q": 36,
+      "R": 54,
+      "Gamma": [
+        {
+          "point": [
+            0,
+            1
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            0,
+            2
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            0,
+            3
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            0
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            1
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            2
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            3
+          ],
+          "value": 3
+        },
+        {
+          "point": [
+            2,
+            0
+          ],
+          "value": 1
+        }
+      ],
+      "fiber": [
+        {
+          "axis": 1,
+          "tip": [
+            2,
+            0
+          ],
+          "length": 2,
+          "q": 2,
+          "s": 1,
+          "beta": [
+            0,
+            5
+          ],
+          "signed_atom": [
+            0,
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 2,
+          "s": 7,
+          "beta": [
+            8
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            2
+          ],
+          "length": 1,
+          "q": 2,
+          "s": 8,
+          "beta": [
+            7
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            3
+          ],
+          "length": 1,
+          "q": 2,
+          "s": 0,
+          "beta": [
+            6
+          ],
+          "signed_atom": [
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            3
+          ],
+          "length": 3,
+          "q": 2,
+          "s": 5,
+          "beta": [
+            0,
+            8,
+            7
+          ],
+          "signed_atom": [
+            0,
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            3
+          ],
+          "length": 3,
+          "q": 6,
+          "s": 0,
+          "beta": [
+            0,
+            8,
+            7
+          ],
+          "signed_atom": [
+            0,
+            1,
+            1
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 2,
+          "tip": [
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 1,
+          "s": 1,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        }
+      ],
+      "zero_neighborhood_tip": [
+        {
+          "tip": [
+            0,
+            3
+          ],
+          "positive_demand": 0
+        },
+        {
+          "tip": [
+            1,
+            1
+          ],
+          "positive_demand": 0
+        },
+        {
+          "tip": [
+            2,
+            0
+          ],
+          "positive_demand": 1
+        }
+      ],
+      "pure_cube_identity": {
+        "tip": [
+          0,
+          3
+        ],
+        "Gamma_2y": 0,
+        "Gamma_3y": 0,
+        "kappa_y_2y": 0,
+        "Psi": 0
+      },
+      "common_root_certificate": {
+        "method": "one shared quadratic carry-position injection, normalized by subtracting r+1",
+        "match": [
+          {
+            "tip": [
+              2,
+              0
+            ],
+            "raw_integer_carry_position": 10,
+            "root_label": 7
+          }
+        ],
+        "root_pool_used": 1,
+        "root_pool_size": 6
+      }
+    },
+    {
+      "name": "17_23_full_root_cube",
+      "m": 9,
+      "d": 2,
+      "axis_name": [
+        "x",
+        "y"
+      ],
+      "u": [
+        5,
+        8
+      ],
+      "r": 6,
+      "semigroup": {
+        "minimal_generator": [
+          9,
+          17,
+          23
+        ],
+        "weight_in_coordinate_order": [
+          23,
+          17
+        ],
+        "apery_by_residue": [
+          0,
+          46,
+          74,
+          57,
+          40,
+          23,
+          51,
+          34,
+          17
+        ],
+        "actual_maximum_apery_value": 74,
+        "actual_maximum_target": 2,
+        "conductor": 66,
+        "left_count": 32
+      },
+      "target_is_actual_maximum": false,
+      "B": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "interior": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "axis_interior_length": [
+        1,
+        2
+      ],
+      "n": 3,
+      "difference_certificate": {
+        "U": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "E": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "U_minus_E": [
+          {
+            "point": [
+              -1,
+              0
+            ],
+            "label": 4
+          },
+          {
+            "point": [
+              -1,
+              1
+            ],
+            "label": 3
+          },
+          {
+            "point": [
+              0,
+              -2
+            ],
+            "label": 2
+          },
+          {
+            "point": [
+              0,
+              -1
+            ],
+            "label": 1
+          },
+          {
+            "point": [
+              0,
+              0
+            ],
+            "label": 0
+          },
+          {
+            "point": [
+              0,
+              1
+            ],
+            "label": 8
+          },
+          {
+            "point": [
+              1,
+              -2
+            ],
+            "label": 7
+          },
+          {
+            "point": [
+              1,
+              -1
+            ],
+            "label": 6
+          },
+          {
+            "point": [
+              1,
+              0
+            ],
+            "label": 5
+          }
+        ],
+        "exact_count": 9
+      },
+      "P_Psi": 2,
+      "N_Psi": 2,
+      "L0": 2,
+      "H": -2,
+      "Zmass": 2,
+      "Zmass_at_most_L0": true,
+      "Gamma_sum": 0,
+      "Psi_sum": 0,
+      "Q": 36,
+      "R": 54,
+      "Gamma": [
+        {
+          "point": [
+            0,
+            1
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            0,
+            2
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            0,
+            3
+          ],
+          "value": 2
+        },
+        {
+          "point": [
+            1,
+            0
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            1
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            2
+          ],
+          "value": 0
+        },
+        {
+          "point": [
+            1,
+            3
+          ],
+          "value": -1
+        },
+        {
+          "point": [
+            2,
+            0
+          ],
+          "value": -1
+        }
+      ],
+      "fiber": [
+        {
+          "axis": 1,
+          "tip": [
+            2,
+            0
+          ],
+          "length": 2,
+          "q": 6,
+          "s": 5,
+          "beta": [
+            0,
+            5
+          ],
+          "signed_atom": [
+            0,
+            -1
+          ],
+          "Psi": -1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 6,
+          "s": 2,
+          "beta": [
+            8
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            2
+          ],
+          "length": 1,
+          "q": 6,
+          "s": 3,
+          "beta": [
+            7
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            3
+          ],
+          "length": 1,
+          "q": 6,
+          "s": 4,
+          "beta": [
+            6
+          ],
+          "signed_atom": [
+            -1
+          ],
+          "Psi": -1
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            3
+          ],
+          "length": 3,
+          "q": 6,
+          "s": 0,
+          "beta": [
+            0,
+            8,
+            7
+          ],
+          "signed_atom": [
+            0,
+            1,
+            1
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            3
+          ],
+          "length": 3,
+          "q": 1,
+          "s": 4,
+          "beta": [
+            0,
+            8,
+            7
+          ],
+          "signed_atom": [
+            0,
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 5,
+          "s": 5,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        }
+      ],
+      "zero_neighborhood_tip": [
+        {
+          "tip": [
+            0,
+            3
+          ],
+          "positive_demand": 2
+        },
+        {
+          "tip": [
+            1,
+            1
+          ],
+          "positive_demand": 0
+        },
+        {
+          "tip": [
+            2,
+            0
+          ],
+          "positive_demand": 0
+        }
+      ],
+      "pure_cube_identity": {
+        "tip": [
+          0,
+          3
+        ],
+        "Gamma_2y": 0,
+        "Gamma_3y": 2,
+        "kappa_y_2y": 1,
+        "Psi": 2
+      },
+      "common_root_certificate": {
+        "method": "one shared pure-axis source-label injection",
+        "match": [
+          {
+            "tip": [
+              0,
+              3
+            ],
+            "axis": 2,
+            "h": 1,
+            "source": [
+              0,
+              1
+            ],
+            "root_label": 8
+          },
+          {
+            "tip": [
+              0,
+              3
+            ],
+            "axis": 2,
+            "h": 2,
+            "source": [
+              0,
+              2
+            ],
+            "root_label": 7
+          }
+        ],
+        "root_pool_used": 2,
+        "root_pool_size": 2
+      }
+    }
+  ]
+}
