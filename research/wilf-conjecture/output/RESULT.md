@@ -104,6 +104,44 @@ S_q'=qS+(70q+1)\mathbb N.
 
 完整构造、独立有限加法闭包重算和审查见 [`maximal-residue-search.md`](../work/maximal-residue-search.md)、[`exposed-target.md`](../work/exposed-target.md)、[`review-maximal-residue.md`](../work/review-maximal-residue.md)。这些全部是充分条件的反例，**没有违反 Wilf**。
 
+### 并发研究的五生成元族
+
+同步前，远端并发提交 `fddcbab90a639ad9a1894be9708240bf87497974` 独立加入了另一种形状。对每个整数 \(n\ge13\)，令
+
+\[
+m=5n+8,\qquad
+A_n=\langle m,m+1,12n+21,22n+36,nm-1\rangle.
+\]
+
+它具有 \(e=5\)、唯一的 Apéry 分解以及唯一实际最大点 \((n-5,4,0,0)\)，并满足
+
+\[
+M=5n^2+32n+39,\qquad
+R=\frac{3m(m-1)}2-m,\qquad H=1,
+\]
+
+\[
+K=\frac{15n^2+41n-482}{2},\qquad
+W=\frac{15n^2+41n-484}{2}>0.
+\]
+
+首个参数成员为 \(A_{13}=\langle73,74,177,322,948\rangle\)，有 \(R=7811<7884\)、\((c,g,|L|,K,W)=(1228,724,504,1293,1292)\)。原证明给出全部 15 个极小禁点的严格减权证书、残数区间划分与解析求和；这三个原始文件保持不变：[`maximal-residue-counterexample.md`](../work/maximal-residue-counterexample.md)、[`check_maximal_residue.py`](../work/check_maximal_residue.py)、[`maximal-residue-verification.json`](../work/maximal-residue-verification.json)。原提交已验证 \(13\le n\le80\) 及 \(n=123,1000\)，共 70 例；这些是并发提交的记录，不能误报为本分支重新运行了同一批。
+
+与本地 gluing 定理合并，还得到更低固定生成元数的放大族。对 \(q\ge2\)，取
+
+\[
+\widehat S_q=qA_{13}+(657q+1)\mathbb N.
+\]
+
+新增生成元满足 \(657q+1=9q\cdot73+1>1300=M(A_{13})\)，且大于其 conductor，故全部 gluing 前提成立。于是
+
+\[
+\boxed{m(\widehat S_q)=73q,\quad e(\widehat S_q)=6,\quad H=q,\quad
+W=1314q^2+482q>0.}
+\]
+
+因此固定 \(e=6\) 也可使实际残数缺额无界增长。并发证明的独立复核、排序补偿检查及这一组合推论见 [`review-concurrent-family.md`](../work/review-concurrent-family.md)。原五生成元全族也已有统一补偿：仅沿第一坐标轴就给出 \(C\ge(n+2)(n+3)>Q/m\)，因而其全部标签目标均满足 \(C>H\)。这提供了另一种已覆盖形状，不是补偿候选的反例。
+
 ### 任意目标残数
 
 “对所有目标残数 \(r\)，以 \([r-\lambda\cdot T_i(x)]_m\) 求和都达到所需下界”是假的。即使 \(B\) 由实际 Apéry 最短路得到，也不能去掉目标来自真实最大元这一限制。

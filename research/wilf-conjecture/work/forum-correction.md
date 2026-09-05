@@ -89,7 +89,15 @@ $$
 
 This is a finite conductor reduction for each fixed multiplicity, with no uniform exclusion over all multiplicities. The coefficient $1/2$ in the deficit bound is asymptotically sharp even for actual Apéry sets.
 
-The concurrently pushed [five-generator family](https://github.com/ACACIA0047/wilf-numerical-semigroup-conjecture/blob/fddcbab90a639ad9a1894be9708240bf87497974/research/wilf-conjecture/work/maximal-residue-counterexample.md) supplies another shape: for $n\ge13$, $m=5n+8$ and generators $(m,m+1,12n+21,22n+36,nm-1)$ give $e=5$ and $H=1$. We are preserving that parallel result in the combined repository report.
+The concurrently pushed [five-generator family](https://github.com/ACACIA0047/wilf-numerical-semigroup-conjecture/blob/fddcbab90a639ad9a1894be9708240bf87497974/research/wilf-conjecture/work/maximal-residue-counterexample.md) supplies another shape: for $n\ge13$, $m=5n+8$ and generators $(m,m+1,12n+21,22n+36,nm-1)$ give $e=5$ and $H=1$. We preserved that parallel result and independently replayed its $n=13$ member $A=\langle73,74,177,322,948\rangle$. Combining it with the gluing theorem improves the fixed embedding dimension for unbounded remainder deficit from eight to six:
+
+$$
+\widehat S_q=qA+(657q+1)\mathbb N,\qquad q\ge2,
+\qquad m_q=73q,\quad e_q=6,\quad H_q=q,
+\quad W_q=1314q^2+482q>0.
+$$
+
+The added generator is $9q\cdot73+1>1300=M(A)$ and belongs to $A$, so the product and amplification hypotheses apply. This combines the two independently developed branches; it still supplies no Wilf counterexample. The entire five-generator base shape also passes geometric compensation: its first coordinate axis alone gives $C\ge(n+2)(n+3)>Q/m$, hence $C>H(r)$ for every target.
 
 Full proofs, independent audits, and exact replay are in [maximal-residue-search.md](https://github.com/ACACIA0047/wilf-numerical-semigroup-conjecture/blob/main/research/wilf-conjecture/work/maximal-residue-search.md), [carry-bound.md](https://github.com/ACACIA0047/wilf-numerical-semigroup-conjecture/blob/main/research/wilf-conjecture/work/carry-bound.md), and [deformation-sharpness.md](https://github.com/ACACIA0047/wilf-numerical-semigroup-conjecture/blob/main/research/wilf-conjecture/work/deformation-sharpness.md). The counterexample replay uses only the Python standard library and does not access the network:
 

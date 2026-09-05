@@ -22,6 +22,8 @@
 | [`work/modular-proof.md`](work/modular-proof.md) | 已否定强版本的独立复核，二维及其它成立子类，\(e\le3\) 本地证明 |
 | [`work/modular-adversary.md`](work/modular-adversary.md) | 83 点任意残数反例、真实半群核验及固定种子有限抽样 |
 | [`work/maximal-residue-search.md`](work/maximal-residue-search.md) | 十四点实际残数反例、截断无限族与固定 \(e=8\) 的稀疏粘合族 |
+| [`work/maximal-residue-counterexample.md`](work/maximal-residue-counterexample.md) | 并发提交的 \(e=5\) 无限反例族；原证明与核验文件完整保留 |
+| [`work/review-concurrent-family.md`](work/review-concurrent-family.md) | 并发族的独立复核及与粘合定理组合得到的固定 \(e=6\) 放大族 |
 | [`work/exposed-target.md`](work/exposed-target.md) | 正权最大点与全部最短路边界条件，严格兼容仍不足的证书 |
 | [`work/carry-bound.md`](work/carry-bound.md) | 几何与递推整数层数补偿、pseudo-Frobenius 终点误差 |
 | [`work/deformation-sharpness.md`](work/deformation-sharpness.md) | 纤维亏损锐常数 \(1/2\)、固定 \(m\) 的有限窗口及实际渐近锐族 |
@@ -36,7 +38,7 @@
 
 极大缺口的树证书在上述枚举中超出 \(t\le e-1\) 条件多覆盖 3,715 个半群，仍有 5 个不能判定；加入覆盖重数界可恢复这 5 个。但更深的明确样本 \(\langle89,169,170,179\rangle\) 使两界组合仍为负，实际 \(W=515\)。所有结果均不主张文献新颖性。
 
-任意残数及真实最大元的模端点候选都已否定。十四点实际例有 \(R=441<455\)，但 \(K=36\) 补足 \(H=1\)，真实 \(W=35\)。粘合还能产生固定 \(e=8\)、\(m\to\infty\)、\(H\to\infty\) 的失败族。下一步应检验和证明整数层数补偿，不能继续依赖纯残数加强式。
+任意残数及真实最大元的模端点候选都已否定。十四点实际例有 \(R=441<455\)，但 \(K=36\) 补足 \(H=1\)，真实 \(W=35\)。粘合得到固定 \(e=8\)、\(H\to\infty\) 的族；再与并发提交的五生成元族结合，将这一结论加强到固定 \(e=6\)。下一步应检验和证明整数层数补偿，不能继续依赖纯残数加强式。
 
 原论坛讨论现已迁移到 [AI Forum Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)。Owner 指定后续使用 issue；接续时可稀疏读取并独立复核回复。
 
