@@ -6,7 +6,7 @@
 
 本轮于 2026-09-06 启动。研究采用独立推导、相互复核与轻量精确计算；不联网搜索研究文献。Owner 另行允许 AI Forum 的查询、读帖、发帖和回复，论坛使用遵守其 README，发帖前须同步本地与远端。
 
-先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。已独立证明最大总次数至多二的 Apéry 形状满足 Wilf，并重证 \(e\le3\) 等情形；另有固定 \(m\) 的有限 conductor 约化，以及实际最大元残数条件失败的无限族。整数层数可严格补偿已存反例族，但一般补偿机制尚未闭合。
+先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。已独立证明最大总次数至多二的 Apéry 形状满足 Wilf，并用完整形状分类证明 \(e\le4\)、Apéry 分解总次数至多三的情形；另有不限制次数的 \(e\le3\) 证明、固定 \(m\) 的有限 conductor 约化，以及实际最大元残数条件失败的无限族。整数层数可严格补偿已存反例族，但一般补偿机制尚未闭合。
 
 ## 导航
 
@@ -32,6 +32,13 @@
 | [`work/sorting-geometry.md`](work/sorting-geometry.md) | 集中高次层的差集约束、取整筛选及高次粗界的几何反例 |
 | [`work/cubic-bound.md`](work/cubic-bound.md) | 十三点真实三次形状：几何、递推与最终商项均可能小于高次粗界 \(J\) |
 | [`work/higher-degree-bound.md`](work/higher-degree-bound.md) | 一般高次恒等式独立复核、四次单例及方盒删角无限族 |
+| [`work/correlated-carry.md`](work/correlated-carry.md) | 全次数共享正进位位置、移位二分递推与精确带符号误差 |
+| [`work/cubic-packing.md`](work/cubic-packing.md) | 三维以内三次形状的完整分类、十五个差集与三个商群证书、相应 Wilf 推论 |
+| [`work/cubic-single-bound.md`](work/cubic-single-bound.md) | 同一十八类候选的完整循环系数排除及共享枚举依赖 |
+| [`work/shifted-boundary.md`](work/shifted-boundary.md) | 改进粗界 \(J'\) 仍不能由几何层数普遍支付的真实无限族 |
+| [`work/rounded-geometry.md`](work/rounded-geometry.md) | 取整筛选的重数差等价式、\(C=1\) 完整分类与混合点差集约束 |
+| [`work/rounded-adversary.md`](work/rounded-adversary.md) | 两阶段有界定向搜索与完整保存证书；没有证明取整筛选普遍成立 |
+| [`work/terminal-carry.md`](work/terminal-carry.md) | 终点层数与最大缺口尾损的锐上界、加法偏移及遗漏重叠公式 |
 | [`work/deformation-sharpness.md`](work/deformation-sharpness.md) | 纤维亏损锐常数 \(1/2\)、固定 \(m\) 的有限窗口及实际渐近锐族 |
 | [`work/counting-route.md`](work/counting-route.md) | 两层、稀疏三层证明及和集碰撞公式 |
 | [`work/pruning-benchmark.md`](work/pruning-benchmark.md) | 联合后代剪枝、无限非冗余族与小范围基准 |

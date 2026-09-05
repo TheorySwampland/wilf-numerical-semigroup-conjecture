@@ -1,0 +1,1933 @@
+{
+  "source_sha256": "d5f8829afb947402d974100c68408606347720bef179b3f8da244425ea093899",
+  "shape_helper_sha256": "59d09f5fdd09e67bf4091a99fb9576733257a3c9eabb74f9057b5d559107d415",
+  "requested_scope": "All full-axis lower sets of maximum degree 3 in dimensions 2 and 3 with C < cubic_count, up to coordinate permutation; every cyclic coefficient tuple after the necessary total-label-sum congruence.",
+  "limitation": "No dimension >= 4 claim. Complete core cases invoke existing proved exclusions; other listed cases use exhaustive integer checks.",
+  "levels": [
+    {
+      "dimension": 2,
+      "candidate_shapes": 1,
+      "known_core_exclusions": 1,
+      "coefficient_tuples_tested": 0,
+      "complete": true
+    },
+    {
+      "dimension": 3,
+      "candidate_shapes": 17,
+      "known_core_exclusions": 2,
+      "coefficient_tuples_tested": 4376,
+      "complete": true
+    }
+  ],
+  "shape": [
+    {
+      "dimension": 2,
+      "m": 10,
+      "B": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "quadratic_count": 3,
+      "cubic_count": 4,
+      "quadratic_shadow_count": 3,
+      "quadratic_degree": [
+        3,
+        3
+      ],
+      "unit_C": 0,
+      "quadratic_C": 0,
+      "C": 0,
+      "coefficient_tuples_tested": 0,
+      "exclusion": "proved_complete_core_or_full_simplex_obstruction"
+    },
+    {
+      "dimension": 3,
+      "m": 14,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 4,
+      "quadratic_shadow_count": 3,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 3,
+      "C": 3,
+      "coefficient_tuples_tested": 0,
+      "exclusion": "proved_complete_core_or_full_simplex_obstruction"
+    },
+    {
+      "dimension": 3,
+      "m": 17,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 7,
+      "quadratic_shadow_count": 5,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 4,
+      "C": 4,
+      "coefficient_tuples_tested": 192,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 18,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 8,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 6,
+      "C": 6,
+      "coefficient_tuples_tested": 212,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 18,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 8,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 6,
+      "C": 6,
+      "coefficient_tuples_tested": 196,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 18,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 8,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 6,
+      "C": 6,
+      "coefficient_tuples_tested": 244,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 18,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 8,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 6,
+      "C": 6,
+      "coefficient_tuples_tested": 732,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 18,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 8,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 6,
+      "C": 6,
+      "coefficient_tuples_tested": 216,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 19,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 9,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 3,
+      "C": 3,
+      "coefficient_tuples_tested": 252,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 18,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 8,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 6,
+      "C": 6,
+      "coefficient_tuples_tested": 244,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 17,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 7,
+      "quadratic_shadow_count": 5,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 4,
+      "C": 4,
+      "coefficient_tuples_tested": 192,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 18,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 8,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 6,
+      "C": 6,
+      "coefficient_tuples_tested": 732,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 18,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 8,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 6,
+      "C": 6,
+      "coefficient_tuples_tested": 216,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 18,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 8,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 6,
+      "C": 6,
+      "coefficient_tuples_tested": 216,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 18,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 8,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 6,
+      "C": 6,
+      "coefficient_tuples_tested": 228,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 19,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 9,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 3,
+      "C": 3,
+      "coefficient_tuples_tested": 252,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 19,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 9,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 3,
+      "C": 3,
+      "coefficient_tuples_tested": 252,
+      "exclusion": "full_coefficient_check"
+    },
+    {
+      "dimension": 3,
+      "m": 20,
+      "B": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "quadratic_count": 6,
+      "cubic_count": 10,
+      "quadratic_shadow_count": 6,
+      "quadratic_degree": [
+        4,
+        4,
+        4
+      ],
+      "unit_C": 0,
+      "quadratic_C": 0,
+      "C": 0,
+      "coefficient_tuples_tested": 0,
+      "exclusion": "proved_complete_core_or_full_simplex_obstruction"
+    }
+  ],
+  "counterexample": null,
+  "stop_reason": "completed_requested_range",
+  "elapsed_seconds": 0.1923390420015494
+}

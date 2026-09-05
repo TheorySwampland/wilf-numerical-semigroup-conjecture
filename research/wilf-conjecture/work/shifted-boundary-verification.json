@@ -1,0 +1,383 @@
+{
+  "source_sha256": "6b40491e10b7104361b1e000de50a4ec931342e64aea39b85f2d0eaf8834445a",
+  "scope": "Explicit parameter checks; the infinite family is proved in shifted-boundary.md.",
+  "initial_discovery": {
+    "seed": 2026090653,
+    "effective_states": 1,
+    "m": 42,
+    "residues": [
+      3,
+      40
+    ],
+    "weights": [
+      176571,
+      176440
+    ],
+    "C": 153,
+    "J_shift": 157
+  },
+  "case": [
+    {
+      "parameter": 8,
+      "m": 37,
+      "generators": [
+        37,
+        44,
+        45
+      ],
+      "weights_in_coordinate_order": [
+        45,
+        44
+      ],
+      "C": 118,
+      "J_shift": 120,
+      "J_shift_minus_C": 2,
+      "M": 448,
+      "c": 412,
+      "g": 211,
+      "left_count": 201,
+      "W": 191,
+      "max_H": -11,
+      "closure_bound": 531,
+      "point_count": 37
+    },
+    {
+      "parameter": 9,
+      "m": 42,
+      "generators": [
+        42,
+        50,
+        51
+      ],
+      "weights_in_coordinate_order": [
+        51,
+        50
+      ],
+      "C": 153,
+      "J_shift": 157,
+      "J_shift_minus_C": 4,
+      "M": 559,
+      "c": 518,
+      "g": 265,
+      "left_count": 253,
+      "W": 241,
+      "max_H": -13,
+      "closure_bound": 653,
+      "point_count": 42
+    },
+    {
+      "parameter": 10,
+      "m": 47,
+      "generators": [
+        47,
+        56,
+        57
+      ],
+      "weights_in_coordinate_order": [
+        57,
+        56
+      ],
+      "C": 193,
+      "J_shift": 199,
+      "J_shift_minus_C": 6,
+      "M": 682,
+      "c": 636,
+      "g": 325,
+      "left_count": 311,
+      "W": 297,
+      "max_H": -16,
+      "closure_bound": 787,
+      "point_count": 47
+    },
+    {
+      "parameter": 11,
+      "m": 52,
+      "generators": [
+        52,
+        62,
+        63
+      ],
+      "weights_in_coordinate_order": [
+        63,
+        62
+      ],
+      "C": 238,
+      "J_shift": 246,
+      "J_shift_minus_C": 8,
+      "M": 817,
+      "c": 766,
+      "g": 391,
+      "left_count": 375,
+      "W": 359,
+      "max_H": -20,
+      "closure_bound": 933,
+      "point_count": 52
+    },
+    {
+      "parameter": 12,
+      "m": 57,
+      "generators": [
+        57,
+        68,
+        69
+      ],
+      "weights_in_coordinate_order": [
+        69,
+        68
+      ],
+      "C": 288,
+      "J_shift": 298,
+      "J_shift_minus_C": 10,
+      "M": 964,
+      "c": 908,
+      "g": 463,
+      "left_count": 445,
+      "W": 427,
+      "max_H": -20,
+      "closure_bound": 1091,
+      "point_count": 57
+    },
+    {
+      "parameter": 13,
+      "m": 62,
+      "generators": [
+        62,
+        74,
+        75
+      ],
+      "weights_in_coordinate_order": [
+        75,
+        74
+      ],
+      "C": 343,
+      "J_shift": 355,
+      "J_shift_minus_C": 12,
+      "M": 1123,
+      "c": 1062,
+      "g": 541,
+      "left_count": 521,
+      "W": 501,
+      "max_H": -21,
+      "closure_bound": 1261,
+      "point_count": 62
+    },
+    {
+      "parameter": 14,
+      "m": 67,
+      "generators": [
+        67,
+        80,
+        81
+      ],
+      "weights_in_coordinate_order": [
+        81,
+        80
+      ],
+      "C": 403,
+      "J_shift": 417,
+      "J_shift_minus_C": 14,
+      "M": 1294,
+      "c": 1228,
+      "g": 625,
+      "left_count": 603,
+      "W": 581,
+      "max_H": -23,
+      "closure_bound": 1443,
+      "point_count": 67
+    },
+    {
+      "parameter": 15,
+      "m": 72,
+      "generators": [
+        72,
+        86,
+        87
+      ],
+      "weights_in_coordinate_order": [
+        87,
+        86
+      ],
+      "C": 468,
+      "J_shift": 484,
+      "J_shift_minus_C": 16,
+      "M": 1477,
+      "c": 1406,
+      "g": 715,
+      "left_count": 691,
+      "W": 667,
+      "max_H": -26,
+      "closure_bound": 1637,
+      "point_count": 72
+    },
+    {
+      "parameter": 16,
+      "m": 77,
+      "generators": [
+        77,
+        92,
+        93
+      ],
+      "weights_in_coordinate_order": [
+        93,
+        92
+      ],
+      "C": 538,
+      "J_shift": 556,
+      "J_shift_minus_C": 18,
+      "M": 1672,
+      "c": 1596,
+      "g": 811,
+      "left_count": 785,
+      "W": 759,
+      "max_H": -30,
+      "closure_bound": 1843,
+      "point_count": 77
+    },
+    {
+      "parameter": 17,
+      "m": 82,
+      "generators": [
+        82,
+        98,
+        99
+      ],
+      "weights_in_coordinate_order": [
+        99,
+        98
+      ],
+      "C": 613,
+      "J_shift": 633,
+      "J_shift_minus_C": 20,
+      "M": 1879,
+      "c": 1798,
+      "g": 913,
+      "left_count": 885,
+      "W": 857,
+      "max_H": -30,
+      "closure_bound": 2061,
+      "point_count": 82
+    },
+    {
+      "parameter": 18,
+      "m": 87,
+      "generators": [
+        87,
+        104,
+        105
+      ],
+      "weights_in_coordinate_order": [
+        105,
+        104
+      ],
+      "C": 693,
+      "J_shift": 715,
+      "J_shift_minus_C": 22,
+      "M": 2098,
+      "c": 2012,
+      "g": 1021,
+      "left_count": 991,
+      "W": 961,
+      "max_H": -31,
+      "closure_bound": 2291,
+      "point_count": 87
+    },
+    {
+      "parameter": 19,
+      "m": 92,
+      "generators": [
+        92,
+        110,
+        111
+      ],
+      "weights_in_coordinate_order": [
+        111,
+        110
+      ],
+      "C": 778,
+      "J_shift": 802,
+      "J_shift_minus_C": 24,
+      "M": 2329,
+      "c": 2238,
+      "g": 1135,
+      "left_count": 1103,
+      "W": 1071,
+      "max_H": -33,
+      "closure_bound": 2533,
+      "point_count": 92
+    },
+    {
+      "parameter": 20,
+      "m": 97,
+      "generators": [
+        97,
+        116,
+        117
+      ],
+      "weights_in_coordinate_order": [
+        117,
+        116
+      ],
+      "C": 868,
+      "J_shift": 894,
+      "J_shift_minus_C": 26,
+      "M": 2572,
+      "c": 2476,
+      "g": 1255,
+      "left_count": 1221,
+      "W": 1187,
+      "max_H": -36,
+      "closure_bound": 2787,
+      "point_count": 97
+    },
+    {
+      "parameter": 31,
+      "m": 152,
+      "generators": [
+        152,
+        182,
+        183
+      ],
+      "weights_in_coordinate_order": [
+        183,
+        182
+      ],
+      "C": 2188,
+      "J_shift": 2236,
+      "J_shift_minus_C": 48,
+      "M": 6037,
+      "c": 5886,
+      "g": 2971,
+      "left_count": 2915,
+      "W": 2859,
+      "max_H": -60,
+      "closure_bound": 6373,
+      "point_count": 152
+    },
+    {
+      "parameter": 100,
+      "m": 497,
+      "generators": [
+        497,
+        596,
+        597
+      ],
+      "weights_in_coordinate_order": [
+        597,
+        596
+      ],
+      "C": 24268,
+      "J_shift": 24454,
+      "J_shift_minus_C": 186,
+      "M": 60892,
+      "c": 60396,
+      "g": 30295,
+      "left_count": 30101,
+      "W": 29907,
+      "max_H": -196,
+      "closure_bound": 61987,
+      "point_count": 497
+    }
+  ],
+  "status": "passed",
+  "elapsed_seconds": 0.05914012499852106
+}
