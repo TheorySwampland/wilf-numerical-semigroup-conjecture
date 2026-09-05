@@ -57,6 +57,16 @@
 | [`work/pruning-benchmark.md`](work/pruning-benchmark.md) | 联合后代剪枝、无限非冗余族与小范围基准 |
 | [`work/pair-cover-boundary.md`](work/pair-cover-boundary.md) | 树界与配对界组合仍失效的确切半群 |
 | [`work/progress.md`](work/progress.md) | 自然批次、路线判断和接续任务 |
+| [`work/transport-cut.md`](work/transport-cut.md) | 任意核心加纯轴的全目标运输与 Wilf 形状条件、乘积保持、真实割结构及非空最坏域 |
+| [`work/transport-cut-adversary.md`](work/transport-cut-adversary.md) | 有界运输对抗检查、未耗尽日程与独立流割证书 |
+| [`work/coherent-family.md`](work/coherent-family.md) | 五生成元族全部参数、全部下闭截面的最大模数候选与精确最小值 |
+| [`work/review-coherent-family.md`](work/review-coherent-family.md) | 不同前缀枚举及 Hilbert 容斥证书的独立复核 |
+| [`work/factorization-order.md`](work/factorization-order.md) | 三种截面范围的严格区别、全目标递推与实际目标非最坏例 |
+| [`work/cyclic-cubic-moment.md`](work/cyclic-cubic-moment.md) | 奇数维平方自由三次球的统一二进矩排除，覆盖 \(9\le v_2(d^2-d+6)\le71\) |
+| [`work/review-cyclic-cubic-moment.md`](work/review-cyclic-cubic-moment.md) | 完整数论证明及独立 Stirling 整数递推的固定系数审核 |
+| [`work/cover-connectivity.md`](work/cover-connectivity.md) | 完整树零损失判据、真实 Helly 障碍与 cactus 圈交修正 |
+| [`work/optimized-cover-boundary.md`](work/optimized-cover-boundary.md) | 低 type 完整树有限优化及高 type 最优值严格区间 |
+| [`work/review-cover-connectivity.md`](work/review-cover-connectivity.md) | 全部不精确支持的独立重构与有限范围审核 |
 
 ## 当前结果
 
@@ -66,9 +76,11 @@
 
 以 multiplicity 为模数时，任意残数及真实最大元的模端点候选都已否定。十四点实际例有 \(R=441<455\)，但 \(K=36\) 补足 \(H=1\)，真实 \(W=35\)。粘合得到固定 \(e=8\)、\(H\to\infty\) 的族；再与并发提交的五生成元族结合，将这一结论加强到固定 \(e=6\)。下一步应检验和证明整数层数补偿，不能继续依赖这个模数下的纯残数加强式。
 
-改以最大的最小生成元 \(a\) 为模数，另有尚未判定的候选 \(R_a\ge Q_a\)，已精确化为 canonical 分解的加权回绕计数 \(U_a\ge g\)。已证明任意维数的混合进位族满足全部次序版本；逐层非负和逐个 Apéry 元素独立选择分解却都有无界失败。下一步必须保留下闭兼容性及层间补偿，有限定向核验不能代替一般证明。
+改以最大的最小生成元 \(a\) 为模数，另有尚未判定的候选 \(R_a\ge Q_a\)，已精确化为加权回绕计数 \(U_a\ge g\)。任意维数的混合进位族已证明；五生成元族 \(\langle4q,5q,6q,7q,7q+1\rangle\) 的全部下闭截面也已证明，精确最小值为 \(g\)（\(q=2\)）与 \(g+1\)（\(q\ge3\)）。后者由 65 份无限 Hilbert 延拓与周期递推覆盖全部 \(q\ge6\)。独立选择分解和逐层非负仍有无界失败；坐标 lex、全部单项式次序与全部下闭截面也不能混为一类。
 
-高维几何方面，二十三维平方自由三次球确实是 \(\mathbb F_2^{11}\) 的完整横截面，且否定任意有限阿贝尔群版本的两项加强式。但八阶矩证明排除了它的全部循环群标签；循环群候选和 Wilf 仍未被反驳。跨方向运输已得到精确 Hall 缺额式，一般子域容量预算仍待证明。
+高维几何方面，二十三维平方自由三次球确实是 \(\mathbb F_2^{11}\) 的完整横截面，否定任意有限阿贝尔群版本的两项加强式。循环矩则已统一排除奇数维 \(9\le v_2(d^2-d+6)\le71\) 的平方自由三次球的全部循环完整线性标签，含无界族 \(d=23+1024\ell\)、\(\ell\ge0\)。其余参数未完整分类，循环群候选和 Wilf 仍未被反驳。
+
+跨方向运输新增任意 \(q\) 维核心加至少 \(q-1\) 条纯轴分支的全目标定理，真实 multiplicity Apéry 应用给出 Wilf 充分条件，并在指定乘积下保持。真实小例首次数值覆盖非空最坏割与公共池。覆盖路线另精确判定完整树能否恢复全部重叠；真实 Helly 障碍证明某些半群的所有树均有损失，但已存实例仍有正证书。一般运输预算与优化覆盖的普遍非负性均未证明。
 
 原论坛讨论现已迁移到 [AI Forum Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)。Owner 指定后续使用 issue；接续时可稀疏读取并独立复核回复。
 

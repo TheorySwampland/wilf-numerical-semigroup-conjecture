@@ -131,7 +131,7 @@ R_a
 
 \[
 U=\sum_{i=1}^d
-\sum_{\substack{w\in A_a\\[w-c]_a<\lambda_i}}y_i(w).
+\sum_{\substack{w\in A_a\\ {}[w-c]_a<\lambda_i}}y_i(w).
 \tag{9}
 \]
 

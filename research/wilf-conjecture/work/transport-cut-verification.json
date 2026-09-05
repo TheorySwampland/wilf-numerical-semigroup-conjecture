@@ -1,0 +1,1107 @@
+{
+  "scope": "Six fixed presentations: 14/20 in two orders, 6, and one product of factor two.",
+  "source_sha256": "388b4663e5296c8142b54680b0c4bbd55401cc9520f10903b2cbde38dcdbcdd5",
+  "flow_dependency_sha256": "aadb7157e7fd09742f5c64ab3e56d2b71095890b22ad1d00ab5bd6b3c522e574",
+  "elapsed_seconds": 0.0073949580000771675,
+  "cpu_seconds": 0.007388000000000002,
+  "all_checks_pass": true,
+  "case": [
+    {
+      "name": "14_core_first",
+      "m": 14,
+      "weights": [
+        22,
+        23,
+        57,
+        61,
+        62,
+        63
+      ],
+      "original_axis_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "M": 69,
+      "r": 13,
+      "H": 1,
+      "C": 28,
+      "K": 36,
+      "P_Psi": 1,
+      "negative_Psi_mass": 0,
+      "L0": 0,
+      "free_pool": 0,
+      "maximum_geometric_flow": 1,
+      "free_pool_used": 0,
+      "candidate_holds": true,
+      "positive_support": [
+        {
+          "tip": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "demand": 1
+        }
+      ],
+      "comparable_positive_tip_pair": [],
+      "zero_neighborhood_positive_tip": [],
+      "support_subset_count": 2,
+      "distinct_generated_ideal_count": 2,
+      "maximum_exact_cut_deficit": 0,
+      "minimum_omission_plus_capacity": 1,
+      "cut": [
+        {
+          "ideal": [],
+          "positive_demand": 0,
+          "capacity_using_original_boundary_and_subideal_height": 0,
+          "omitted_positive_demand": 1,
+          "omission_plus_capacity": 1,
+          "deficit_before_free_pool": 0
+        },
+        {
+          "ideal": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "positive_demand": 1,
+          "capacity_using_original_boundary_and_subideal_height": 24,
+          "omitted_positive_demand": 0,
+          "omission_plus_capacity": 24,
+          "deficit_before_free_pool": -23
+        }
+      ],
+      "structural_first_layer_condition": true,
+      "actual_positive_atom_first_layer_condition": true,
+      "first_axis_root_label": [],
+      "any_order_pure_branch_match": {
+        "earliest_core_axis": 1,
+        "root_label": [],
+        "geometric_atom_count": 1,
+        "geometric_slot": [
+          {
+            "source": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "axis": 3,
+            "copy": 0,
+            "level": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "14_interleaved",
+      "m": 14,
+      "weights": [
+        57,
+        22,
+        61,
+        62,
+        63,
+        23
+      ],
+      "original_axis_order": [
+        3,
+        1,
+        4,
+        5,
+        6,
+        2
+      ],
+      "M": 69,
+      "r": 13,
+      "H": 1,
+      "C": 28,
+      "K": 36,
+      "P_Psi": 1,
+      "negative_Psi_mass": 0,
+      "L0": 0,
+      "free_pool": 0,
+      "maximum_geometric_flow": 1,
+      "free_pool_used": 0,
+      "candidate_holds": true,
+      "positive_support": [
+        {
+          "tip": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            2
+          ],
+          "demand": 1
+        }
+      ],
+      "comparable_positive_tip_pair": [],
+      "zero_neighborhood_positive_tip": [],
+      "support_subset_count": 2,
+      "distinct_generated_ideal_count": 2,
+      "maximum_exact_cut_deficit": 0,
+      "minimum_omission_plus_capacity": 1,
+      "cut": [
+        {
+          "ideal": [],
+          "positive_demand": 0,
+          "capacity_using_original_boundary_and_subideal_height": 0,
+          "omitted_positive_demand": 1,
+          "omission_plus_capacity": 1,
+          "deficit_before_free_pool": 0
+        },
+        {
+          "ideal": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "positive_demand": 1,
+          "capacity_using_original_boundary_and_subideal_height": 24,
+          "omitted_positive_demand": 0,
+          "omission_plus_capacity": 24,
+          "deficit_before_free_pool": -23
+        }
+      ],
+      "structural_first_layer_condition": true,
+      "actual_positive_atom_first_layer_condition": true,
+      "first_axis_root_label": [],
+      "any_order_pure_branch_match": {
+        "earliest_core_axis": 2,
+        "root_label": [],
+        "geometric_atom_count": 1,
+        "geometric_slot": [
+          {
+            "source": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "axis": 1,
+            "copy": 0,
+            "level": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "20_core_first",
+      "m": 20,
+      "weights": [
+        32,
+        33,
+        81,
+        82,
+        83,
+        87,
+        88,
+        89,
+        90,
+        91,
+        94,
+        95
+      ],
+      "original_axis_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "M": 99,
+      "r": 19,
+      "H": 1,
+      "C": 70,
+      "K": 90,
+      "P_Psi": 1,
+      "negative_Psi_mass": 0,
+      "L0": 0,
+      "free_pool": 0,
+      "maximum_geometric_flow": 1,
+      "free_pool_used": 0,
+      "candidate_holds": true,
+      "positive_support": [
+        {
+          "tip": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "demand": 1
+        }
+      ],
+      "comparable_positive_tip_pair": [],
+      "zero_neighborhood_positive_tip": [],
+      "support_subset_count": 2,
+      "distinct_generated_ideal_count": 2,
+      "maximum_exact_cut_deficit": 0,
+      "minimum_omission_plus_capacity": 1,
+      "cut": [
+        {
+          "ideal": [],
+          "positive_demand": 0,
+          "capacity_using_original_boundary_and_subideal_height": 0,
+          "omitted_positive_demand": 1,
+          "omission_plus_capacity": 1,
+          "deficit_before_free_pool": 0
+        },
+        {
+          "ideal": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "positive_demand": 1,
+          "capacity_using_original_boundary_and_subideal_height": 60,
+          "omitted_positive_demand": 0,
+          "omission_plus_capacity": 60,
+          "deficit_before_free_pool": -59
+        }
+      ],
+      "structural_first_layer_condition": true,
+      "actual_positive_atom_first_layer_condition": true,
+      "first_axis_root_label": [],
+      "any_order_pure_branch_match": {
+        "earliest_core_axis": 1,
+        "root_label": [],
+        "geometric_atom_count": 1,
+        "geometric_slot": [
+          {
+            "source": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "axis": 3,
+            "copy": 0,
+            "level": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "20_interleaved",
+      "m": 20,
+      "weights": [
+        81,
+        32,
+        82,
+        83,
+        87,
+        88,
+        89,
+        90,
+        91,
+        94,
+        95,
+        33
+      ],
+      "original_axis_order": [
+        3,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        2
+      ],
+      "M": 99,
+      "r": 19,
+      "H": 1,
+      "C": 70,
+      "K": 90,
+      "P_Psi": 1,
+      "negative_Psi_mass": 0,
+      "L0": 0,
+      "free_pool": 0,
+      "maximum_geometric_flow": 1,
+      "free_pool_used": 0,
+      "candidate_holds": true,
+      "positive_support": [
+        {
+          "tip": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "demand": 1
+        }
+      ],
+      "comparable_positive_tip_pair": [],
+      "zero_neighborhood_positive_tip": [],
+      "support_subset_count": 2,
+      "distinct_generated_ideal_count": 2,
+      "maximum_exact_cut_deficit": 0,
+      "minimum_omission_plus_capacity": 1,
+      "cut": [
+        {
+          "ideal": [],
+          "positive_demand": 0,
+          "capacity_using_original_boundary_and_subideal_height": 0,
+          "omitted_positive_demand": 1,
+          "omission_plus_capacity": 1,
+          "deficit_before_free_pool": 0
+        },
+        {
+          "ideal": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "positive_demand": 1,
+          "capacity_using_original_boundary_and_subideal_height": 60,
+          "omitted_positive_demand": 0,
+          "omission_plus_capacity": 60,
+          "deficit_before_free_pool": -59
+        }
+      ],
+      "structural_first_layer_condition": true,
+      "actual_positive_atom_first_layer_condition": true,
+      "first_axis_root_label": [],
+      "any_order_pure_branch_match": {
+        "earliest_core_axis": 2,
+        "root_label": [],
+        "geometric_atom_count": 1,
+        "geometric_slot": [
+          {
+            "source": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "axis": 1,
+            "copy": 0,
+            "level": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "6_comparable_tip",
+      "m": 6,
+      "weights": [
+        8,
+        9
+      ],
+      "original_axis_order": [
+        1,
+        2
+      ],
+      "M": 25,
+      "r": 1,
+      "H": -1,
+      "C": 9,
+      "K": 9,
+      "P_Psi": 3,
+      "negative_Psi_mass": 0,
+      "L0": 4,
+      "free_pool": 4,
+      "maximum_geometric_flow": 2,
+      "free_pool_used": 1,
+      "candidate_holds": true,
+      "positive_support": [
+        {
+          "tip": [
+            2,
+            0
+          ],
+          "demand": 1
+        },
+        {
+          "tip": [
+            2,
+            1
+          ],
+          "demand": 2
+        }
+      ],
+      "comparable_positive_tip_pair": [
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "zero_neighborhood_positive_tip": [
+        [
+          2,
+          0
+        ]
+      ],
+      "support_subset_count": 4,
+      "distinct_generated_ideal_count": 3,
+      "maximum_exact_cut_deficit": 1,
+      "minimum_omission_plus_capacity": 2,
+      "cut": [
+        {
+          "ideal": [],
+          "positive_demand": 0,
+          "capacity_using_original_boundary_and_subideal_height": 0,
+          "omitted_positive_demand": 3,
+          "omission_plus_capacity": 3,
+          "deficit_before_free_pool": 0
+        },
+        {
+          "ideal": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "positive_demand": 1,
+          "capacity_using_original_boundary_and_subideal_height": 0,
+          "omitted_positive_demand": 2,
+          "omission_plus_capacity": 2,
+          "deficit_before_free_pool": 1
+        },
+        {
+          "ideal": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "positive_demand": 3,
+          "capacity_using_original_boundary_and_subideal_height": 9,
+          "omitted_positive_demand": 0,
+          "omission_plus_capacity": 9,
+          "deficit_before_free_pool": -6
+        }
+      ],
+      "structural_first_layer_condition": false,
+      "actual_positive_atom_first_layer_condition": true,
+      "first_axis_root_label": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "28_product",
+      "m": 28,
+      "weights": [
+        44,
+        46,
+        114,
+        122,
+        124,
+        126,
+        141
+      ],
+      "original_axis_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "M": 279,
+      "r": 27,
+      "H": 2,
+      "C": 160,
+      "K": 518,
+      "P_Psi": 2,
+      "negative_Psi_mass": 0,
+      "L0": 0,
+      "free_pool": 0,
+      "maximum_geometric_flow": 2,
+      "free_pool_used": 0,
+      "candidate_holds": true,
+      "positive_support": [
+        {
+          "tip": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "demand": 1
+        },
+        {
+          "tip": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "demand": 1
+        }
+      ],
+      "comparable_positive_tip_pair": [
+        [
+          [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      ],
+      "zero_neighborhood_positive_tip": [],
+      "support_subset_count": 4,
+      "distinct_generated_ideal_count": 3,
+      "maximum_exact_cut_deficit": 0,
+      "minimum_omission_plus_capacity": 2,
+      "cut": [
+        {
+          "ideal": [],
+          "positive_demand": 0,
+          "capacity_using_original_boundary_and_subideal_height": 0,
+          "omitted_positive_demand": 2,
+          "omission_plus_capacity": 2,
+          "deficit_before_free_pool": 0
+        },
+        {
+          "ideal": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "positive_demand": 1,
+          "capacity_using_original_boundary_and_subideal_height": 24,
+          "omitted_positive_demand": 1,
+          "omission_plus_capacity": 25,
+          "deficit_before_free_pool": -23
+        },
+        {
+          "ideal": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "positive_demand": 2,
+          "capacity_using_original_boundary_and_subideal_height": 91,
+          "omitted_positive_demand": 0,
+          "omission_plus_capacity": 91,
+          "deficit_before_free_pool": -89
+        }
+      ],
+      "structural_first_layer_condition": false,
+      "actual_positive_atom_first_layer_condition": true,
+      "first_axis_root_label": []
+    }
+  ]
+}

@@ -1,0 +1,1095 @@
+{
+  "scope": "Exactly three specified semigroups; no semigroup or section search.",
+  "lower_nonmonomial": {
+    "generator": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "weights": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "a": 17,
+    "c": 9,
+    "g": 8,
+    "n": 1,
+    "W": 0,
+    "apery_by_residue": [
+      0,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "gap": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "section": {
+      "representative": [
+        {
+          "value": 0,
+          "point": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 9,
+          "point": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "boundary": 2
+        },
+        {
+          "value": 10,
+          "point": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "boundary": 7
+        },
+        {
+          "value": 11,
+          "point": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "boundary": 7
+        },
+        {
+          "value": 12,
+          "point": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "boundary": 8
+        },
+        {
+          "value": 13,
+          "point": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "boundary": 7
+        },
+        {
+          "value": 14,
+          "point": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "boundary": 8
+        },
+        {
+          "value": 15,
+          "point": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "boundary": 8
+        },
+        {
+          "value": 16,
+          "point": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "boundary": 9
+        },
+        {
+          "value": 18,
+          "point": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "boundary": 10
+        },
+        {
+          "value": 19,
+          "point": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "boundary": 10
+        },
+        {
+          "value": 20,
+          "point": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "boundary": 10
+        },
+        {
+          "value": 21,
+          "point": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "boundary": 10
+        },
+        {
+          "value": 22,
+          "point": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "boundary": 10
+        },
+        {
+          "value": 23,
+          "point": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "boundary": 10
+        },
+        {
+          "value": 24,
+          "point": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "boundary": 10
+        },
+        {
+          "value": 25,
+          "point": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "boundary": 10
+        }
+      ],
+      "Q": 952,
+      "U_by_target": [
+        24,
+        22,
+        20,
+        18,
+        16,
+        14,
+        12,
+        10,
+        8,
+        14,
+        15,
+        16,
+        16,
+        17,
+        17,
+        17,
+        16
+      ],
+      "R_by_target": [
+        1224,
+        1190,
+        1156,
+        1122,
+        1088,
+        1054,
+        1020,
+        986,
+        952,
+        1054,
+        1071,
+        1088,
+        1088,
+        1105,
+        1105,
+        1105,
+        1088
+      ],
+      "actual_target": 8,
+      "actual_U": 8,
+      "minimum_U": 8,
+      "minimum_target": [
+        8
+      ],
+      "all_target_identity_and_difference_pass": true
+    },
+    "comparison_cycle": [
+      {
+        "chosen": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rejected": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "chosen": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "rejected": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "chosen": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "rejected": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "no_monomial_order_certificate": "Three strict comparisons have equal total exponent vectors."
+  },
+  "monomial_noncoordinate": {
+    "generator": [
+      8,
+      14,
+      18,
+      19
+    ],
+    "weights": [
+      8,
+      14,
+      18
+    ],
+    "a": 19,
+    "c": 40,
+    "g": 21,
+    "n": 19,
+    "W": 36,
+    "apery_by_residue": [
+      0,
+      58,
+      40,
+      22,
+      42,
+      24,
+      44,
+      26,
+      8,
+      28,
+      48,
+      30,
+      50,
+      32,
+      14,
+      34,
+      16,
+      36,
+      18
+    ],
+    "gap": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      17,
+      20,
+      21,
+      23,
+      25,
+      29,
+      31,
+      39
+    ],
+    "ordering_weight": [
+      4,
+      6,
+      9
+    ],
+    "tie_rule": "ascending lexicographic exponent tuple",
+    "section": {
+      "representative": [
+        {
+          "value": 0,
+          "point": [
+            0,
+            0,
+            0
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 8,
+          "point": [
+            1,
+            0,
+            0
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 14,
+          "point": [
+            0,
+            1,
+            0
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 16,
+          "point": [
+            2,
+            0,
+            0
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 18,
+          "point": [
+            0,
+            0,
+            1
+          ],
+          "boundary": 2
+        },
+        {
+          "value": 22,
+          "point": [
+            1,
+            1,
+            0
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 24,
+          "point": [
+            3,
+            0,
+            0
+          ],
+          "boundary": 6
+        },
+        {
+          "value": 26,
+          "point": [
+            1,
+            0,
+            1
+          ],
+          "boundary": 2
+        },
+        {
+          "value": 28,
+          "point": [
+            0,
+            2,
+            0
+          ],
+          "boundary": 1
+        },
+        {
+          "value": 30,
+          "point": [
+            2,
+            1,
+            0
+          ],
+          "boundary": 3
+        },
+        {
+          "value": 32,
+          "point": [
+            0,
+            1,
+            1
+          ],
+          "boundary": 4
+        },
+        {
+          "value": 34,
+          "point": [
+            2,
+            0,
+            1
+          ],
+          "boundary": 5
+        },
+        {
+          "value": 36,
+          "point": [
+            1,
+            2,
+            0
+          ],
+          "boundary": 1
+        },
+        {
+          "value": 40,
+          "point": [
+            1,
+            1,
+            1
+          ],
+          "boundary": 4
+        },
+        {
+          "value": 42,
+          "point": [
+            0,
+            3,
+            0
+          ],
+          "boundary": 5
+        },
+        {
+          "value": 44,
+          "point": [
+            2,
+            2,
+            0
+          ],
+          "boundary": 4
+        },
+        {
+          "value": 48,
+          "point": [
+            2,
+            1,
+            1
+          ],
+          "boundary": 7
+        },
+        {
+          "value": 50,
+          "point": [
+            1,
+            3,
+            0
+          ],
+          "boundary": 5
+        },
+        {
+          "value": 58,
+          "point": [
+            2,
+            3,
+            0
+          ],
+          "boundary": 8
+        }
+      ],
+      "Q": 342,
+      "U_by_target": [
+        36,
+        31,
+        30,
+        33,
+        31,
+        28,
+        27,
+        28,
+        31,
+        33,
+        29,
+        29,
+        27,
+        26,
+        29,
+        27,
+        30,
+        32,
+        33
+      ],
+      "R_by_target": [
+        627,
+        532,
+        513,
+        570,
+        532,
+        475,
+        456,
+        475,
+        532,
+        570,
+        494,
+        494,
+        456,
+        437,
+        494,
+        456,
+        513,
+        551,
+        570
+      ],
+      "actual_target": 1,
+      "actual_U": 31,
+      "minimum_U": 26,
+      "minimum_target": [
+        13
+      ],
+      "all_target_identity_and_difference_pass": true
+    },
+    "ascending_section": {
+      "representative": [
+        {
+          "value": 0,
+          "point": [
+            0,
+            0,
+            0
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 8,
+          "point": [
+            1,
+            0,
+            0
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 14,
+          "point": [
+            0,
+            1,
+            0
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 16,
+          "point": [
+            2,
+            0,
+            0
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 18,
+          "point": [
+            0,
+            0,
+            1
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 22,
+          "point": [
+            1,
+            1,
+            0
+          ],
+          "boundary": 2
+        },
+        {
+          "value": 24,
+          "point": [
+            3,
+            0,
+            0
+          ],
+          "boundary": 6
+        },
+        {
+          "value": 26,
+          "point": [
+            1,
+            0,
+            1
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 28,
+          "point": [
+            0,
+            2,
+            0
+          ],
+          "boundary": 2
+        },
+        {
+          "value": 30,
+          "point": [
+            2,
+            1,
+            0
+          ],
+          "boundary": 5
+        },
+        {
+          "value": 32,
+          "point": [
+            0,
+            1,
+            1
+          ],
+          "boundary": 2
+        },
+        {
+          "value": 34,
+          "point": [
+            2,
+            0,
+            1
+          ],
+          "boundary": 5
+        },
+        {
+          "value": 36,
+          "point": [
+            0,
+            0,
+            2
+          ],
+          "boundary": 3
+        },
+        {
+          "value": 40,
+          "point": [
+            1,
+            1,
+            1
+          ],
+          "boundary": 2
+        },
+        {
+          "value": 42,
+          "point": [
+            0,
+            3,
+            0
+          ],
+          "boundary": 6
+        },
+        {
+          "value": 44,
+          "point": [
+            1,
+            0,
+            2
+          ],
+          "boundary": 5
+        },
+        {
+          "value": 48,
+          "point": [
+            2,
+            1,
+            1
+          ],
+          "boundary": 7
+        },
+        {
+          "value": 50,
+          "point": [
+            0,
+            1,
+            2
+          ],
+          "boundary": 5
+        },
+        {
+          "value": 58,
+          "point": [
+            1,
+            1,
+            2
+          ],
+          "boundary": 7
+        }
+      ],
+      "Q": 342,
+      "U_by_target": [
+        36,
+        32,
+        33,
+        34,
+        31,
+        28,
+        26,
+        29,
+        32,
+        33,
+        29,
+        27,
+        25,
+        26,
+        29,
+        27,
+        30,
+        30,
+        33
+      ],
+      "R_by_target": [
+        627,
+        551,
+        570,
+        589,
+        532,
+        475,
+        437,
+        494,
+        551,
+        570,
+        494,
+        456,
+        418,
+        437,
+        494,
+        456,
+        513,
+        513,
+        570
+      ],
+      "actual_target": 1,
+      "actual_U": 32,
+      "minimum_U": 25,
+      "minimum_target": [
+        12
+      ],
+      "all_target_identity_and_difference_pass": true
+    },
+    "coordinate_first_obstruction": {
+      "8": 36,
+      "14": 32,
+      "18": 32
+    }
+  },
+  "nonminimal_actual_target": {
+    "generator": [
+      5,
+      6,
+      8,
+      9
+    ],
+    "weights": [
+      5,
+      6,
+      8
+    ],
+    "a": 9,
+    "c": 8,
+    "g": 5,
+    "n": 3,
+    "W": 4,
+    "apery_by_residue": [
+      0,
+      10,
+      11,
+      12,
+      13,
+      5,
+      6,
+      16,
+      8
+    ],
+    "gap": [
+      1,
+      2,
+      3,
+      4,
+      7
+    ],
+    "order": "ascending coordinate lex",
+    "section": {
+      "representative": [
+        {
+          "value": 0,
+          "point": [
+            0,
+            0,
+            0
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 5,
+          "point": [
+            1,
+            0,
+            0
+          ],
+          "boundary": 0
+        },
+        {
+          "value": 6,
+          "point": [
+            0,
+            1,
+            0
+          ],
+          "boundary": 1
+        },
+        {
+          "value": 8,
+          "point": [
+            0,
+            0,
+            1
+          ],
+          "boundary": 1
+        },
+        {
+          "value": 10,
+          "point": [
+            2,
+            0,
+            0
+          ],
+          "boundary": 5
+        },
+        {
+          "value": 11,
+          "point": [
+            1,
+            1,
+            0
+          ],
+          "boundary": 5
+        },
+        {
+          "value": 12,
+          "point": [
+            0,
+            2,
+            0
+          ],
+          "boundary": 5
+        },
+        {
+          "value": 13,
+          "point": [
+            1,
+            0,
+            1
+          ],
+          "boundary": 5
+        },
+        {
+          "value": 16,
+          "point": [
+            0,
+            0,
+            2
+          ],
+          "boundary": 5
+        }
+      ],
+      "Q": 72,
+      "U_by_target": [
+        13,
+        11,
+        9,
+        7,
+        5,
+        8,
+        10,
+        8,
+        10
+      ],
+      "R_by_target": [
+        144,
+        126,
+        108,
+        90,
+        72,
+        99,
+        117,
+        99,
+        117
+      ],
+      "actual_target": 7,
+      "actual_U": 8,
+      "minimum_U": 5,
+      "minimum_target": [
+        4
+      ],
+      "all_target_identity_and_difference_pass": true
+    }
+  },
+  "all_checks_passed": true,
+  "source_sha256": "ea31343a0adfa2781609354f614afd1d33db8d963a1200e52550da4a16205a08",
+  "cpu_seconds": 0.0008809999999999998
+}

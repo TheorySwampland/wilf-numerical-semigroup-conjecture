@@ -1,0 +1,1898 @@
+{
+  "scope": "Fixed symbolic identities, indicator-polynomial coefficients, valuation intervals, and two specified legal boundaries; no dimension or label search.",
+  "newton_polynomial": {
+    "variables": [
+      "d",
+      "Z(t)",
+      "Z(2t)",
+      "Z(3t)"
+    ],
+    "coefficient": [
+      {
+        "exponent": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "1"
+      },
+      {
+        "exponent": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": "1/3"
+      },
+      {
+        "exponent": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": "-1/2"
+      },
+      {
+        "exponent": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "1"
+      },
+      {
+        "exponent": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": "-1/2"
+      },
+      {
+        "exponent": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "coefficient": "1/2"
+      },
+      {
+        "exponent": [
+          0,
+          3,
+          0,
+          0
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "exponent": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "5/6"
+      },
+      {
+        "exponent": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": "-1/2"
+      },
+      {
+        "exponent": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "1/2"
+      },
+      {
+        "exponent": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "coefficient": "1/2"
+      },
+      {
+        "exponent": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "1/2"
+      },
+      {
+        "exponent": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "1/6"
+      }
+    ]
+  },
+  "parity_character_numerator": {
+    "variables": [
+      "d",
+      "number_of_odd_axes"
+    ],
+    "coefficient": [
+      {
+        "exponent": [
+          0,
+          0
+        ],
+        "coefficient": "6"
+      },
+      {
+        "exponent": [
+          0,
+          1
+        ],
+        "coefficient": "-16"
+      },
+      {
+        "exponent": [
+          0,
+          2
+        ],
+        "coefficient": "12"
+      },
+      {
+        "exponent": [
+          0,
+          3
+        ],
+        "coefficient": "-8"
+      },
+      {
+        "exponent": [
+          1,
+          0
+        ],
+        "coefficient": "5"
+      },
+      {
+        "exponent": [
+          1,
+          1
+        ],
+        "coefficient": "-6"
+      },
+      {
+        "exponent": [
+          1,
+          2
+        ],
+        "coefficient": "12"
+      },
+      {
+        "exponent": [
+          2,
+          1
+        ],
+        "coefficient": "-6"
+      },
+      {
+        "exponent": [
+          3,
+          0
+        ],
+        "coefficient": "1"
+      }
+    ]
+  },
+  "progression": {
+    "d": "23+1024t",
+    "n_factor_8": [
+      3,
+      128
+    ],
+    "q_factor_512": [
+      1,
+      90,
+      2048
+    ],
+    "v2_n": 3,
+    "v2_q": 9,
+    "v2_m": 11
+  },
+  "coefficient_at_d_23": [
+    254,
+    232,
+    190,
+    112,
+    -26,
+    -248,
+    -530,
+    -608,
+    694,
+    7672,
+    34750,
+    128272,
+    433414,
+    1397992,
+    4390030,
+    13562752
+  ],
+  "coefficient_v2": [
+    1,
+    3,
+    1,
+    4,
+    1,
+    3,
+    1,
+    5,
+    1,
+    3,
+    1,
+    4,
+    1,
+    3,
+    1,
+    7
+  ],
+  "coefficient_on_d_23_mod_512": [
+    {
+      "degree": 1,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "11520"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 2,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "11008"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 3,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "9984"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 4,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "7936"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 5,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "3840"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 6,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "-4352"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 7,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "-20736"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 8,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "-53504"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 9,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "-119040"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 10,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "-250112"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 11,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "-512256"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 12,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "-1036544"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 13,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "-2085120"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 14,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "-4182272"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 15,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "-8376576"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    },
+    {
+      "degree": 16,
+      "difference_polynomial": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "-16765184"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "131072"
+        }
+      ]
+    }
+  ],
+  "parity_indicator": [
+    {
+      "degree": 8,
+      "power_coefficient": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "4096/105"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "-5632/63"
+        },
+        {
+          "exponent": [
+            3
+          ],
+          "coefficient": "3584/45"
+        },
+        {
+          "exponent": [
+            4
+          ],
+          "coefficient": "-544/15"
+        },
+        {
+          "exponent": [
+            5
+          ],
+          "coefficient": "416/45"
+        },
+        {
+          "exponent": [
+            6
+          ],
+          "coefficient": "-4/3"
+        },
+        {
+          "exponent": [
+            7
+          ],
+          "coefficient": "32/315"
+        },
+        {
+          "exponent": [
+            8
+          ],
+          "coefficient": "-1/315"
+        }
+      ],
+      "coefficient_v2": {
+        "1": 12,
+        "2": 9,
+        "3": 9,
+        "4": 5,
+        "5": 5,
+        "6": 2,
+        "7": 5,
+        "8": 0
+      },
+      "fixed_evaluation": [
+        0,
+        1,
+        2,
+        7,
+        8,
+        9,
+        259
+      ],
+      "modulus": 256
+    },
+    {
+      "degree": 16,
+      "power_coefficient": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "39845888/9009"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "-67566436352/4729725"
+        },
+        {
+          "exponent": [
+            3
+          ],
+          "coefficient": "1393416798208/70945875"
+        },
+        {
+          "exponent": [
+            4
+          ],
+          "coefficient": "-300041955328/19348875"
+        },
+        {
+          "exponent": [
+            5
+          ],
+          "coefficient": "11164596224/1403325"
+        },
+        {
+          "exponent": [
+            6
+          ],
+          "coefficient": "-3976885888/1403325"
+        },
+        {
+          "exponent": [
+            7
+          ],
+          "coefficient": "464912384/637875"
+        },
+        {
+          "exponent": [
+            8
+          ],
+          "coefficient": "-618628096/4465125"
+        },
+        {
+          "exponent": [
+            9
+          ],
+          "coefficient": "17601664/893025"
+        },
+        {
+          "exponent": [
+            10
+          ],
+          "coefficient": "-1880744/893025"
+        },
+        {
+          "exponent": [
+            11
+          ],
+          "coefficient": "1179776/7016625"
+        },
+        {
+          "exponent": [
+            12
+          ],
+          "coefficient": "-69292/7016625"
+        },
+        {
+          "exponent": [
+            13
+          ],
+          "coefficient": "7552/18243225"
+        },
+        {
+          "exponent": [
+            14
+          ],
+          "coefficient": "-136/11609325"
+        },
+        {
+          "exponent": [
+            15
+          ],
+          "coefficient": "128/638512875"
+        },
+        {
+          "exponent": [
+            16
+          ],
+          "coefficient": "-1/638512875"
+        }
+      ],
+      "coefficient_v2": {
+        "1": 21,
+        "2": 17,
+        "3": 16,
+        "4": 11,
+        "5": 11,
+        "6": 7,
+        "7": 17,
+        "8": 10,
+        "9": 7,
+        "10": 3,
+        "11": 7,
+        "12": 2,
+        "13": 7,
+        "14": 3,
+        "15": 7,
+        "16": 0
+      },
+      "fixed_evaluation": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        65539
+      ],
+      "modulus": 65536
+    },
+    {
+      "degree": 64,
+      "power_coefficient": [
+        {
+          "exponent": [
+            1
+          ],
+          "coefficient": "5411842046682182597263854198511292427272192/18472920064106597929865025"
+        },
+        {
+          "exponent": [
+            2
+          ],
+          "coefficient": "-115064005931574886960111112054716166943454188061969088512/83361102799264431781062887521755823125"
+        },
+        {
+          "exponent": [
+            3
+          ],
+          "coefficient": "332236239690928115820929719152711764033677321152440791010902016/110260480256045074950335165381713600910090625"
+        },
+        {
+          "exponent": [
+            4
+          ],
+          "coefficient": "-4571892295317658544006221971887003935970497509381197600355063431168/1114969727846307232908496383077799605774394984375"
+        },
+        {
+          "exponent": [
+            5
+          ],
+          "coefficient": "450632312264916105150809084994514938441593744853377124191084478464/114409691164091726850113505114974212323883449375"
+        },
+        {
+          "exponent": [
+            6
+          ],
+          "coefficient": "-991919140884284587726261948593647068565998634416759747994773369126912/346529353045085518824863020300162277711762370703125"
+        },
+        {
+          "exponent": [
+            7
+          ],
+          "coefficient": "394089201967075959778693348946025627829136952380213182448724881702912/239488485306009991009829507363217004378515041015625"
+        },
+        {
+          "exponent": [
+            8
+          ],
+          "coefficient": "-11287396474783904038868259473608751146327577125929772224405942610952192/14621871416760237788577804041369613877750279365234375"
+        },
+        {
+          "exponent": [
+            9
+          ],
+          "coefficient": "127017823760908397827499745439146298185088357072714984989155229958144/420055662810246586760433217511621313956834989453125"
+        },
+        {
+          "exponent": [
+            10
+          ],
+          "coefficient": "-2478164702895640091539307554064424354131232147621254587778062993256873984/24617685238735124483700389045512806813143358276123046875"
+        },
+        {
+          "exponent": [
+            11
+          ],
+          "coefficient": "7838322480375446630595116432818000118533482637846809563750486524297216/271380441039818490266356258910904931232006041259765625"
+        },
+        {
+          "exponent": [
+            12
+          ],
+          "coefficient": "-300849849302640322320834020003428597741256818101157432617792305631330304/41646459990341376006260056655942718292911696331787109375"
+        },
+        {
+          "exponent": [
+            13
+          ],
+          "coefficient": "146158350397386544916460304442652179772146622282917292706056679230275584/91936524884338509296838238278213170571144688128662109375"
+        },
+        {
+          "exponent": [
+            14
+          ],
+          "coefficient": "-438857804934215464848354920057592252423470175499206222483089206018048/1414408075143669373797511358126356470325302894287109375"
+        },
+        {
+          "exponent": [
+            15
+          ],
+          "coefficient": "313138848452377494334779419528335344761924470980004604466279114359177216/5792001067713326085700809011527429745982115352105712890625"
+        },
+        {
+          "exponent": [
+            16
+          ],
+          "coefficient": "-1042379043995801808093813334759583344455790616717353201972675491135488/123234065270496299695761893862285739276215220257568359375"
+        },
+        {
+          "exponent": [
+            17
+          ],
+          "coefficient": "24909082069287427925078621550053029377681788776188655703415813308416/20859547662833107151383465827829879037150475457763671875"
+        },
+        {
+          "exponent": [
+            18
+          ],
+          "coefficient": "-1029573753925323907873819982754856070163215339369708373299563593728/6739238475684542310446965882837345535079384378662109375"
+        },
+        {
+          "exponent": [
+            19
+          ],
+          "coefficient": "25352689991853244927836834258541789842505169308200812863468592955392/1425994183844314325050959057549306411624776120123291015625"
+        },
+        {
+          "exponent": [
+            20
+          ],
+          "coefficient": "-207127123719457817007086992690383128085234795990073123904020283392/109691860295716486542381465965331262432675086163330078125"
+        },
+        {
+          "exponent": [
+            21
+          ],
+          "coefficient": "469743887857956305240720532225853448504985693025618635588955537408/2559093010587172784236878548555501911116727160101318359375"
+        },
+        {
+          "exponent": [
+            22
+          ],
+          "coefficient": "-18694996213252138678133016626496740500186486045641936274509529088/1141749189338892472967222737047839314190539809891357421875"
+        },
+        {
+          "exponent": [
+            23
+          ],
+          "coefficient": "97961221600845420015000717064527171698461478164669499703296/72924322363322112472247666909482986733942254638671875"
+        },
+        {
+          "exponent": [
+            24
+          ],
+          "coefficient": "-2109618678212904088500377756205023720823060279500066090647552/20772212747029367883441008505062730759676012994384765625"
+        },
+        {
+          "exponent": [
+            25
+          ],
+          "coefficient": "25864211560937560244136245549027067634986499229992615936/3648925960561878014792691177161212078586422119140625"
+        },
+        {
+          "exponent": [
+            26
+          ],
+          "coefficient": "-1853862277876501258854378092604134331196917981856907264/4053114682347193733354343122939069416522148876953125"
+        },
+        {
+          "exponent": [
+            27
+          ],
+          "coefficient": "755889708723536514101007021466800559017658853633549139968/27662507707019597230143391814059148767763666085205078125"
+        },
+        {
+          "exponent": [
+            28
+          ],
+          "coefficient": "-41856669841451385479728598235418565860973917433144123392/27662507707019597230143391814059148767763666085205078125"
+        },
+        {
+          "exponent": [
+            29
+          ],
+          "coefficient": "365075164607888539047539847755954817361088479232/4696172407415544420582614127620607565748291015625"
+        },
+        {
+          "exponent": [
+            30
+          ],
+          "coefficient": "-1033486808748195229524808732614902018937818945536/278663645775411612772109887542041282786017822265625"
+        },
+        {
+          "exponent": [
+            31
+          ],
+          "coefficient": "129477784765931223118155847714400487683425042432/787527694582684992616832290879681886134398193359375"
+        },
+        {
+          "exponent": [
+            32
+          ],
+          "coefficient": "-1463421381589733943550838346300969575031097831424/215964325475943999898385162845081994159163812255859375"
+        },
+        {
+          "exponent": [
+            33
+          ],
+          "coefficient": "900882897519296753802182863827289289197877049344/3468132991466630116015244085688669670908924749755859375"
+        },
+        {
+          "exponent": [
+            34
+          ],
+          "coefficient": "-494290384751335150695952966725008761739096288/53355892176409694092542216702902610321675765380859375"
+        },
+        {
+          "exponent": [
+            35
+          ],
+          "coefficient": "3977317831977473260042615859679119324035072/12937954982429824878705101921594773843636541748046875"
+        },
+        {
+          "exponent": [
+            36
+          ],
+          "coefficient": "-66124774857541301529532414355243113976528/6966591144385290319302747188551032069650445556640625"
+        },
+        {
+          "exponent": [
+            37
+          ],
+          "coefficient": "31503692823732477467213077063527389652992/115549322084459470468435220610105049155236700439453125"
+        },
+        {
+          "exponent": [
+            38
+          ],
+          "coefficient": "-417678929294145170647922721894142496/57344576716853335220067107002533523153963623046875"
+        },
+        {
+          "exponent": [
+            39
+          ],
+          "coefficient": "25019862765983172347791751182173907331072/138312538535097986150716959070295743838818330426025390625"
+        },
+        {
+          "exponent": [
+            40
+          ],
+          "coefficient": "-577323029911104248642071966782151474696/138312538535097986150716959070295743838818330426025390625"
+        },
+        {
+          "exponent": [
+            41
+          ],
+          "coefficient": "492781604902443469899042266621806592/5510995218599628213974145113588071426036493243408203125"
+        },
+        {
+          "exponent": [
+            42
+          ],
+          "coefficient": "-7381303853643469118669497636279712/4154442549405873576688201701012546151935202598876953125"
+        },
+        {
+          "exponent": [
+            43
+          ],
+          "coefficient": "23489215125249627784956823943168/718143789077210504474211376976316809614626214599609375"
+        },
+        {
+          "exponent": [
+            44
+          ],
+          "coefficient": "-21636081832547725125361052223856/38835006440098383434259276770334670550698632989501953125"
+        },
+        {
+          "exponent": [
+            45
+          ],
+          "coefficient": "18588715185910487764567706691584/2120391351629371735510556511660273012068145361226806640625"
+        },
+        {
+          "exponent": [
+            46
+          ],
+          "coefficient": "-3817562219533618331225235616/30011692976908030717995569088114633401579903574287109375"
+        },
+        {
+          "exponent": [
+            47
+          ],
+          "coefficient": "24451876488960548122888192/14397793048481798770654151601464533049702358248291015625"
+        },
+        {
+          "exponent": [
+            48
+          ],
+          "coefficient": "-3065662028598493125399308/147300498111390710499769397153444838123877972847900390625"
+        },
+        {
+          "exponent": [
+            49
+          ],
+          "coefficient": "906689724415983835136/3884191633768923400602438464492460234503881636962890625"
+        },
+        {
+          "exponent": [
+            50
+          ],
+          "coefficient": "-5794152542798500256/2426125851246435231760907717821444392628578376318359375"
+        },
+        {
+          "exponent": [
+            51
+          ],
+          "coefficient": "6249462327114167207936/281491251890867647765059317960233085654730806112337646484375"
+        },
+        {
+          "exponent": [
+            52
+          ],
+          "coefficient": "-262725611061657987344/1407456259454338238825296589801165428273654030561688232421875"
+        },
+        {
+          "exponent": [
+            53
+          ],
+          "coefficient": "31149633774389248/22063052869293086855291546660592063797250418107000732421875"
+        },
+        {
+          "exponent": [
+            54
+          ],
+          "coefficient": "-40119582605792/4203729599948150276570342026456002687996825225120849609375"
+        },
+        {
+          "exponent": [
+            55
+          ],
+          "coefficient": "67739140814848/1184050503985395661233979670785107423785772438409039306640625"
+        },
+        {
+          "exponent": [
+            56
+          ],
+          "coefficient": "-2110306312/7006215999913583794283903377426671146661375375201416015625"
+        },
+        {
+          "exponent": [
+            57
+          ],
+          "coefficient": "5851657750528/4251925359811555819491220997789320758814708826326860150146484375"
+        },
+        {
+          "exponent": [
+            58
+          ],
+          "coefficient": "-10194756896/1897012852839001827157621675936773877009639322515060682373046875"
+        },
+        {
+          "exponent": [
+            59
+          ],
+          "coefficient": "869844992/49490097215221578279928429436853930736952155114593589910888671875"
+        },
+        {
+          "exponent": [
+            60
+          ],
+          "coefficient": "-1247824/26648513885119311381499923542921347319897314292473471490478515625"
+        },
+        {
+          "exponent": [
+            61
+          ],
+          "coefficient": "2048/20985373893644105189205004339162490987764220689107708929443359375"
+        },
+        {
+          "exponent": [
+            62
+          ],
+          "coefficient": "-32/214435488326640926903899384764528799072024771604541849312744140625"
+        },
+        {
+          "exponent": [
+            63
+          ],
+          "coefficient": "2048/13757108753595648665519665029568345104465749222289382342659100341796875"
+        },
+        {
+          "exponent": [
+            64
+          ],
+          "coefficient": "-1/13757108753595648665519665029568345104465749222289382342659100341796875"
+        }
+      ],
+      "coefficient_v2": {
+        "1": 73,
+        "2": 67,
+        "3": 64,
+        "4": 57,
+        "5": 55,
+        "6": 49,
+        "7": 52,
+        "8": 44,
+        "9": 43,
+        "10": 37,
+        "11": 42,
+        "12": 35,
+        "13": 36,
+        "14": 30,
+        "15": 36,
+        "16": 27,
+        "17": 27,
+        "18": 21,
+        "19": 27,
+        "20": 20,
+        "21": 25,
+        "22": 19,
+        "23": 27,
+        "24": 19,
+        "25": 20,
+        "26": 14,
+        "27": 20,
+        "28": 13,
+        "29": 17,
+        "30": 11,
+        "31": 22,
+        "32": 12,
+        "33": 11,
+        "34": 5,
+        "35": 11,
+        "36": 4,
+        "37": 11,
+        "38": 5,
+        "39": 11,
+        "40": 3,
+        "41": 11,
+        "42": 5,
+        "43": 11,
+        "44": 4,
+        "45": 11,
+        "46": 5,
+        "47": 11,
+        "48": 2,
+        "49": 11,
+        "50": 5,
+        "51": 11,
+        "52": 4,
+        "53": 11,
+        "54": 5,
+        "55": 11,
+        "56": 3,
+        "57": 11,
+        "58": 5,
+        "59": 11,
+        "60": 4,
+        "61": 11,
+        "62": 5,
+        "63": 11,
+        "64": 0
+      },
+      "fixed_evaluation": [
+        0,
+        1,
+        2,
+        63,
+        64,
+        65,
+        18446744073709551619
+      ],
+      "modulus": 18446744073709551616
+    }
+  ],
+  "moment_criterion_interval": [
+    {
+      "N": 8,
+      "s_interval": [
+        9,
+        11
+      ],
+      "rho_equals_s_plus": -3,
+      "eta_equals_s_plus": -4,
+      "previous_coefficient_v2_max": 4,
+      "last_coefficient_v2": 5,
+      "endpoint": [
+        {
+          "s": 9,
+          "a": 11,
+          "rho": 6,
+          "eta": 5,
+          "capacity_difference": -1
+        },
+        {
+          "s": 11,
+          "a": 13,
+          "rho": 8,
+          "eta": 7,
+          "capacity_difference": -1
+        }
+      ]
+    },
+    {
+      "N": 16,
+      "s_interval": [
+        11,
+        21
+      ],
+      "rho_equals_s_plus": -4,
+      "eta_equals_s_plus": -6,
+      "previous_coefficient_v2_max": 5,
+      "last_coefficient_v2": 7,
+      "endpoint": [
+        {
+          "s": 11,
+          "a": 13,
+          "rho": 7,
+          "eta": 5,
+          "capacity_difference": 1
+        },
+        {
+          "s": 21,
+          "a": 23,
+          "rho": 17,
+          "eta": 15,
+          "capacity_difference": 1
+        }
+      ]
+    }
+  ],
+  "higher_coefficient": {
+    "odd_root_mod_2_power_19": 308759,
+    "value": [
+      47665905662,
+      47665596904,
+      47664979390,
+      47663744368,
+      47661274342,
+      47656334344,
+      47646454510,
+      47626695328,
+      47587178422,
+      47508148984,
+      47350103230,
+      47034051088,
+      46402064902,
+      45138446824,
+      42612273550,
+      37563115648,
+      27474365782,
+      7325563864,
+      -32885946530,
+      -113050686992,
+      -272605326938,
+      -589390083896,
+      -1215986029010,
+      -2448257212832,
+      -4850037461258,
+      -9465311600456,
+      -18131000805890,
+      -33767801997872,
+      -59957672725178,
+      -97086219209816,
+      -125589727269170,
+      -45335988658112,
+      526953752753302,
+      2906880028144024,
+      11372772956629150,
+      39422679946710448,
+      128876857326206182,
+      407848302283197064,
+      1265980462791177070,
+      3882812595589131808,
+      11818180296531025462,
+      35794026004452765304,
+      108061048338410102590,
+      325541085760666349968,
+      979339138868203563142,
+      2943449179872352144744,
+      8841211066247871773710,
+      26545360252100578428928,
+      79679534863110993931222,
+      239125512803046831511384,
+      717550354836663526398430,
+      2152998697365131975352688,
+      6459691357805774050801702,
+      19380464604838173734321224,
+      58144174877356319699224750,
+      174438086757752651422625248,
+      523325384524625434250206582,
+      1569998402076611358047710264,
+      4710039703235304280069740670,
+      14130208103716853347394870608,
+      42390802299172441151888337862,
+      127172762873561085770404894504,
+      381519000572770782036026874190,
+      1144558425622487395653037432768
+    ],
+    "v2": [
+      1,
+      3,
+      1,
+      4,
+      1,
+      3,
+      1,
+      5,
+      1,
+      3,
+      1,
+      4,
+      1,
+      3,
+      1,
+      7,
+      1,
+      3,
+      1,
+      4,
+      1,
+      3,
+      1,
+      5,
+      1,
+      3,
+      1,
+      4,
+      1,
+      3,
+      1,
+      6,
+      1,
+      3,
+      1,
+      4,
+      1,
+      3,
+      1,
+      5,
+      1,
+      3,
+      1,
+      4,
+      1,
+      3,
+      1,
+      11,
+      1,
+      3,
+      1,
+      4,
+      1,
+      3,
+      1,
+      5,
+      1,
+      3,
+      1,
+      4,
+      1,
+      3,
+      1,
+      6
+    ],
+    "unique_exception_degree": 48,
+    "exception_v2": 11,
+    "other_v2_max": 7
+  },
+  "indicator_64_dominance": {
+    "weighted_score": [
+      {
+        "degree": 1,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 73,
+        "moment_bound_offset": 73,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 2,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 67,
+        "moment_bound_offset": 65,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 3,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 64,
+        "moment_bound_offset": 65,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 4,
+        "coefficient_v2": 4,
+        "indicator_coefficient_v2": 57,
+        "moment_bound_offset": 54,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 5,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 55,
+        "moment_bound_offset": 56,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 6,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 49,
+        "moment_bound_offset": 47,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 7,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 52,
+        "moment_bound_offset": 53,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 8,
+        "coefficient_v2": 5,
+        "indicator_coefficient_v2": 44,
+        "moment_bound_offset": 40,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 9,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 43,
+        "moment_bound_offset": 44,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 10,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 37,
+        "moment_bound_offset": 35,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 11,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 42,
+        "moment_bound_offset": 43,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 12,
+        "coefficient_v2": 4,
+        "indicator_coefficient_v2": 35,
+        "moment_bound_offset": 32,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 13,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 36,
+        "moment_bound_offset": 37,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 14,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 30,
+        "moment_bound_offset": 28,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 15,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 36,
+        "moment_bound_offset": 37,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 16,
+        "coefficient_v2": 7,
+        "indicator_coefficient_v2": 27,
+        "moment_bound_offset": 21,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 17,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 27,
+        "moment_bound_offset": 28,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 18,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 21,
+        "moment_bound_offset": 19,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 19,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 27,
+        "moment_bound_offset": 28,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 20,
+        "coefficient_v2": 4,
+        "indicator_coefficient_v2": 20,
+        "moment_bound_offset": 17,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 21,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 25,
+        "moment_bound_offset": 26,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 22,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 19,
+        "moment_bound_offset": 17,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 23,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 27,
+        "moment_bound_offset": 28,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 24,
+        "coefficient_v2": 5,
+        "indicator_coefficient_v2": 19,
+        "moment_bound_offset": 15,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 25,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 20,
+        "moment_bound_offset": 21,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 26,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 14,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 27,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 20,
+        "moment_bound_offset": 21,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 28,
+        "coefficient_v2": 4,
+        "indicator_coefficient_v2": 13,
+        "moment_bound_offset": 10,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 29,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 17,
+        "moment_bound_offset": 18,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 30,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 9,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 31,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 22,
+        "moment_bound_offset": 23,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 32,
+        "coefficient_v2": 6,
+        "indicator_coefficient_v2": 12,
+        "moment_bound_offset": 7,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 33,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 34,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 5,
+        "moment_bound_offset": 3,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 35,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 36,
+        "coefficient_v2": 4,
+        "indicator_coefficient_v2": 4,
+        "moment_bound_offset": 1,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 37,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 38,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 5,
+        "moment_bound_offset": 3,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 39,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 40,
+        "coefficient_v2": 5,
+        "indicator_coefficient_v2": 3,
+        "moment_bound_offset": -1,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 41,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 42,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 5,
+        "moment_bound_offset": 3,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 43,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 44,
+        "coefficient_v2": 4,
+        "indicator_coefficient_v2": 4,
+        "moment_bound_offset": 1,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 45,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 46,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 5,
+        "moment_bound_offset": 3,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 47,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 48,
+        "coefficient_v2": 11,
+        "indicator_coefficient_v2": 2,
+        "moment_bound_offset": -8,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 49,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 50,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 5,
+        "moment_bound_offset": 3,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 51,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 52,
+        "coefficient_v2": 4,
+        "indicator_coefficient_v2": 4,
+        "moment_bound_offset": 1,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 53,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 54,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 5,
+        "moment_bound_offset": 3,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 55,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 56,
+        "coefficient_v2": 5,
+        "indicator_coefficient_v2": 3,
+        "moment_bound_offset": -1,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 57,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 58,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 5,
+        "moment_bound_offset": 3,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 59,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 60,
+        "coefficient_v2": 4,
+        "indicator_coefficient_v2": 4,
+        "moment_bound_offset": 1,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 61,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 62,
+        "coefficient_v2": 3,
+        "indicator_coefficient_v2": 5,
+        "moment_bound_offset": 3,
+        "moment_bound_is_exact": true
+      },
+      {
+        "degree": 63,
+        "coefficient_v2": 1,
+        "indicator_coefficient_v2": 11,
+        "moment_bound_offset": 12,
+        "moment_bound_is_exact": false
+      },
+      {
+        "degree": 64,
+        "coefficient_v2": 6,
+        "indicator_coefficient_v2": 0,
+        "moment_bound_offset": -5,
+        "moment_bound_is_exact": true
+      }
+    ],
+    "unique_minimum_degree": 48,
+    "unique_minimum_offset": -8,
+    "other_offset_minimum": -5,
+    "polynomial_mod_8": {
+      "48": 4,
+      "64": 5
+    },
+    "s_interval": [
+      22,
+      71
+    ],
+    "endpoint": [
+      {
+        "s": 22,
+        "a": 24,
+        "eta": 14,
+        "quadratic_nonlinearity_bound": 27,
+        "cubic_nonlinearity_bound": 43,
+        "capacity_difference": 3
+      },
+      {
+        "s": 71,
+        "a": 73,
+        "eta": 63,
+        "quadratic_nonlinearity_bound": 125,
+        "cubic_nonlinearity_bound": 190,
+        "capacity_difference": 3
+      }
+    ],
+    "nonlinear_support_fact": "A term of total degree at most 64 contains at most one P_48."
+  },
+  "legal_boundary": [
+    {
+      "d": 3,
+      "m": 8,
+      "cyclic_axis": [
+        1,
+        2,
+        4
+      ],
+      "complete": true
+    },
+    {
+      "d": 4,
+      "m": 15,
+      "cyclic_axis": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "complete": true
+    }
+  ],
+  "theorem": "For odd d with 9 <= v2(d^2-d+6) <= 71, B_d has no complete cyclic linear labeling.",
+  "all_checks_passed": true,
+  "cpu_seconds": 0.016082,
+  "source_sha256": "9768e7494f1bb8649759f53bea2bc994b98cdfca8955e94d91dcd4d798172c9c"
+}

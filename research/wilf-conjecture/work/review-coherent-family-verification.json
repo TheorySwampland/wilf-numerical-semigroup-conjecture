@@ -1,0 +1,82 @@
+{
+  "author_source_sha256": "c2b02363060a4d100fada3571576e90bd3ae6dfcf91f92273f13e1c17c6eeb58",
+  "author_certificate_sha256": "91d59a09f17842936354eb74a3132c7f83cc585abae5fd220182a36c1f6d1ba2",
+  "audit_source_sha256": "9affa677bc4f531a07c4bcdba0e803530fdec85c11e842417a7fe19ba0fbbfc2",
+  "cpu_seconds": 0.36418,
+  "prefix_count": 65,
+  "small": {
+    "2": {
+      "sections": 28,
+      "histogram": {
+        "0": 1,
+        "1": 9,
+        "2": 13,
+        "3": 5
+      }
+    },
+    "3": {
+      "sections": 50,
+      "histogram": {
+        "1": 9,
+        "2": 4,
+        "3": 8,
+        "4": 10,
+        "5": 13,
+        "6": 6
+      }
+    },
+    "4": {
+      "sections": 57,
+      "histogram": {
+        "1": 6,
+        "2": 2,
+        "3": 4,
+        "4": 7,
+        "5": 11,
+        "6": 7,
+        "7": 3,
+        "8": 7,
+        "9": 7,
+        "10": 2,
+        "11": 1
+      }
+    },
+    "5": {
+      "sections": 62,
+      "histogram": {
+        "1": 6,
+        "3": 1,
+        "4": 2,
+        "5": 5,
+        "6": 6,
+        "7": 8,
+        "8": 9,
+        "9": 3,
+        "10": 6,
+        "11": 12,
+        "12": 3,
+        "13": 1
+      }
+    }
+  },
+  "inclusion_exclusion_identity_count": 65,
+  "period_increment_count": {
+    "7": {
+      "14": 5,
+      "7": 5,
+      "21": 2,
+      "0": 6
+    },
+    "6": {
+      "14": 19
+    },
+    "5": {
+      "8": 17
+    },
+    "4": {
+      "10": 11
+    }
+  },
+  "constant_margin_one_sections": 6,
+  "all_checks_passed": true
+}

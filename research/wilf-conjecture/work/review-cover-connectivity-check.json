@@ -1,0 +1,102 @@
+{
+  "scope": "Two fixed semigroups; independent membership DP; no search or full-tree optimization",
+  "cpu_limit_seconds": 2.0,
+  "cpu_seconds": 0.13733,
+  "passed": true,
+  "record": [
+    {
+      "generator": [
+        89,
+        169,
+        170,
+        179
+      ],
+      "c": 1441,
+      "g": 952,
+      "L": 489,
+      "type": 16,
+      "wilf": 515,
+      "inexact_gap_count": 354,
+      "Q": 3309,
+      "H_maximum_tree_weight": 3031,
+      "connectivity_defect": 278,
+      "saved_tree_loss": 257,
+      "saved_tree_wilf_bound": 258,
+      "universal_tree_loss_lower_bound": 20,
+      "helly_gap": [
+        {
+          "gap": 513,
+          "lower": 4,
+          "support": [
+            1280,
+            1289,
+            1298,
+            1307,
+            1316
+          ],
+          "first_gap_with_this_support": 511,
+          "first_inexact_gap_with_this_support": 513
+        },
+        {
+          "gap": 833,
+          "lower": 4,
+          "support": [
+            1280,
+            1343,
+            1438,
+            1439,
+            1440
+          ],
+          "first_gap_with_this_support": 833,
+          "first_inexact_gap_with_this_support": 833
+        },
+        {
+          "gap": 629,
+          "lower": 6,
+          "support": [
+            1307,
+            1316,
+            1325,
+            1334,
+            1343,
+            1433,
+            1434
+          ],
+          "first_gap_with_this_support": 539,
+          "first_inexact_gap_with_this_support": 629
+        }
+      ],
+      "ascending_cycle_loss": 170,
+      "all_terminal_joint_overlap": 1
+    },
+    {
+      "generator": [
+        72,
+        136,
+        137,
+        145
+      ],
+      "c": 1024,
+      "g": 680,
+      "L": 344,
+      "type": 15,
+      "wilf": 352,
+      "inexact_gap_count": 228,
+      "Q": 2016,
+      "H_maximum_tree_weight": 1853,
+      "connectivity_defect": 163,
+      "saved_tree_loss": 139,
+      "saved_tree_wilf_bound": 213,
+      "universal_tree_loss_lower_bound": 13
+    }
+  ],
+  "source_sha256": "4478b6e3fbc5ec3f34617c1f1c12007d40ed73bc6592cf9724cc6c74a4022d6f",
+  "reviewed_input_sha256": {
+    "cover-connectivity-check.py": "c41954520e4f42291fe0e7c985d0b04a1c99b6724da6ffb8750028d88c615e6a",
+    "cover-connectivity-oracle.py": "b6f73079cbf41c46ab04f52416e3e0ac1f02e800503dc7b42daf9a49aa5d1e02",
+    "cover-connectivity-verification.json": "3621023eec2491a0fa0a082e11b346d2859931d5aff3d0b273eb33a059ec561f",
+    "optimized-cover-boundary.py": "98a4ca488f9ae4da6aed952530c47468b4e3eab79fe7f6110e161ec1cdeaf368",
+    "optimized-cover-boundary.json": "4aac743cb40ce0372b568b2c440636a6f921d1face25fded75bdab28580a6ddb",
+    "verify_semigroup.py": "bf6ebe6c8bfacd6c208434cbf12673ddbafe6740798d26487d0a76f5e3b40d88"
+  }
+}
