@@ -11,7 +11,11 @@
     "tree_certificate": 93136,
     "tree_extends_type": 3715,
     "tree_exact": 47140,
-    "tree_inconclusive": 5
+    "tree_inconclusive": 5,
+    "pair_certificate": 93141,
+    "combined_certificate": 93141,
+    "pair_rescues_tree": 5,
+    "combined_inconclusive": 0
   },
   "witness": {
     "strict_tree_loss": {
@@ -73,7 +77,12 @@
           10,
           1
         ]
-      ]
+      ],
+      "max_multiplicity": 2,
+      "pair_sum": 3,
+      "pair_overlap_bound": 3,
+      "pair_bound": 4,
+      "combined_bound": 4
     },
     "tree_extends_type": {
       "gaps": [
@@ -144,7 +153,12 @@
           11,
           1
         ]
-      ]
+      ],
+      "max_multiplicity": 2,
+      "pair_sum": 5,
+      "pair_overlap_bound": 5,
+      "pair_bound": 2,
+      "combined_bound": 2
     },
     "tree_inconclusive": {
       "gaps": [
@@ -218,7 +232,12 @@
           15,
           1
         ]
-      ]
+      ],
+      "max_multiplicity": 2,
+      "pair_sum": 6,
+      "pair_overlap_bound": 6,
+      "pair_bound": 2,
+      "combined_bound": 2
     }
   }
 }

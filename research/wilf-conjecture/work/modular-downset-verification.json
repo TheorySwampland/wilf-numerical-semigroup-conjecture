@@ -1,0 +1,134 @@
+{
+  "status": "verified_finite_range",
+  "dimension": 3,
+  "min_size": 2,
+  "max_size": 16,
+  "scope": "all labeled downsets with every coordinate present; all residue bijections up to simultaneous coordinate permutation; every target residue",
+  "inequality": "2 * sum_{i,a} [r - phi(top_i(a))]_m >= (d - 1) * m * (m - 1)",
+  "total_residue_maps": 14155,
+  "total_target_cases": 198526,
+  "counterexample": null,
+  "layer": [
+    {
+      "size": 2,
+      "all_shape_count": 3,
+      "full_dimension_shape_count": 0,
+      "residue_map_count": 0,
+      "target_case_count": 0,
+      "minimum_twice_margin": null
+    },
+    {
+      "size": 3,
+      "all_shape_count": 6,
+      "full_dimension_shape_count": 0,
+      "residue_map_count": 0,
+      "target_case_count": 0,
+      "minimum_twice_margin": null
+    },
+    {
+      "size": 4,
+      "all_shape_count": 13,
+      "full_dimension_shape_count": 1,
+      "residue_map_count": 1,
+      "target_case_count": 4,
+      "minimum_twice_margin": 0
+    },
+    {
+      "size": 5,
+      "all_shape_count": 24,
+      "full_dimension_shape_count": 6,
+      "residue_map_count": 8,
+      "target_case_count": 40,
+      "minimum_twice_margin": 0
+    },
+    {
+      "size": 6,
+      "all_shape_count": 48,
+      "full_dimension_shape_count": 18,
+      "residue_map_count": 21,
+      "target_case_count": 126,
+      "minimum_twice_margin": 0
+    },
+    {
+      "size": 7,
+      "all_shape_count": 86,
+      "full_dimension_shape_count": 44,
+      "residue_map_count": 74,
+      "target_case_count": 518,
+      "minimum_twice_margin": 0
+    },
+    {
+      "size": 8,
+      "all_shape_count": 160,
+      "full_dimension_shape_count": 97,
+      "residue_map_count": 124,
+      "target_case_count": 992,
+      "minimum_twice_margin": 0
+    },
+    {
+      "size": 9,
+      "all_shape_count": 282,
+      "full_dimension_shape_count": 195,
+      "residue_map_count": 276,
+      "target_case_count": 2484,
+      "minimum_twice_margin": 0
+    },
+    {
+      "size": 10,
+      "all_shape_count": 500,
+      "full_dimension_shape_count": 377,
+      "residue_map_count": 372,
+      "target_case_count": 3720,
+      "minimum_twice_margin": 0
+    },
+    {
+      "size": 11,
+      "all_shape_count": 859,
+      "full_dimension_shape_count": 694,
+      "residue_map_count": 920,
+      "target_case_count": 10120,
+      "minimum_twice_margin": 0
+    },
+    {
+      "size": 12,
+      "all_shape_count": 1479,
+      "full_dimension_shape_count": 1251,
+      "residue_map_count": 856,
+      "target_case_count": 10272,
+      "minimum_twice_margin": 0
+    },
+    {
+      "size": 13,
+      "all_shape_count": 2485,
+      "full_dimension_shape_count": 2185,
+      "residue_map_count": 2164,
+      "target_case_count": 28132,
+      "minimum_twice_margin": 0
+    },
+    {
+      "size": 14,
+      "all_shape_count": 4167,
+      "full_dimension_shape_count": 3765,
+      "residue_map_count": 2035,
+      "target_case_count": 28490,
+      "minimum_twice_margin": 0
+    },
+    {
+      "size": 15,
+      "all_shape_count": 6879,
+      "full_dimension_shape_count": 6354,
+      "residue_map_count": 3236,
+      "target_case_count": 48540,
+      "minimum_twice_margin": 0
+    },
+    {
+      "size": 16,
+      "all_shape_count": 11297,
+      "full_dimension_shape_count": 10607,
+      "residue_map_count": 4068,
+      "target_case_count": 65088,
+      "minimum_twice_margin": 0
+    }
+  ],
+  "script_sha256": "40e3f97a81e6842cee3cbf44e558ccd6a23a4a40069b699d3cf0f31f3fbbf868"
+}

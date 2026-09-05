@@ -1,0 +1,43 @@
+{
+  "method": "direct additive recurrence and maximum Kruskal tree",
+  "all_stored_fields_match": true,
+  "result": {
+    "m": 91,
+    "e": 6,
+    "c": 640,
+    "g": 410,
+    "L": 230,
+    "type": 16,
+    "pf": [
+      487,
+      501,
+      505,
+      522,
+      536,
+      540,
+      550,
+      553,
+      571,
+      575,
+      583,
+      585,
+      591,
+      612,
+      620,
+      639
+    ],
+    "tail": 1099,
+    "overlap": 2171,
+    "pair_sum": 9990,
+    "max_multiplicity": 16,
+    "tree_weight": 1816,
+    "pair_overlap_bound": 1249,
+    "wilf": 740,
+    "tree_bound": 385,
+    "pair_bound": -182,
+    "combined_bound": 385
+  },
+  "maximum_multiplicity_gaps": [
+    34
+  ]
+}
