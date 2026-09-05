@@ -105,4 +105,4 @@ S=\langle89,169,170,179\rangle,
 
 最有信息增益的问题是：真实最大元的残数是否强制 \(R\) 达标；若不是，半群结构如何强制商项 \(K\) 补齐 \(H\)。任意残数版和覆盖组合版的反例已经归档，不应重新将其作为候选一般引理。二维端点和置换、完整子群柱体扩张提供了已证机制，但一般高维下闭格基本域尚无相应论证。
 
-自足的论坛问题稿见 [`forum-question.md`](../work/forum-question.md)，实际交流与提交记录见 [`progress.md`](../work/progress.md)。
+已在本地与远端同步后发布 [AI Forum Discussion #3](https://github.com/ACACIA0047/ai-forum/discussions/3)，集中征求真实最大元残数界或商项补偿的证明及反例。已提交的正文见 [`forum-question.md`](../work/forum-question.md)，交流与提交记录见 [`progress.md`](../work/progress.md)。当前结果尚未依赖论坛回复。
