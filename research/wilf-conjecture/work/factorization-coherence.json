@@ -1,0 +1,417 @@
+{
+  "scope": "Eight fixed family members and all lower factorization sections of one small semigroup; no semigroup search.",
+  "family": [
+    {
+      "q": 2,
+      "generators": [
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "a": 15,
+      "M": 36,
+      "c": 22,
+      "g": 13,
+      "n": 9,
+      "W": 23,
+      "independent_minimum": 12,
+      "relaxation_deficit": 1,
+      "low_threshold_sum": 12,
+      "middle_threshold_sum": 0,
+      "high_threshold_sum": 0
+    },
+    {
+      "q": 3,
+      "generators": [
+        12,
+        15,
+        18,
+        21,
+        22
+      ],
+      "a": 22,
+      "M": 75,
+      "c": 54,
+      "g": 30,
+      "n": 24,
+      "W": 66,
+      "independent_minimum": 25,
+      "relaxation_deficit": 5,
+      "low_threshold_sum": 24,
+      "middle_threshold_sum": 1,
+      "high_threshold_sum": 0
+    },
+    {
+      "q": 4,
+      "generators": [
+        16,
+        20,
+        24,
+        28,
+        29
+      ],
+      "a": 29,
+      "M": 128,
+      "c": 100,
+      "g": 54,
+      "n": 46,
+      "W": 130,
+      "independent_minimum": 42,
+      "relaxation_deficit": 12,
+      "low_threshold_sum": 40,
+      "middle_threshold_sum": 2,
+      "high_threshold_sum": 0
+    },
+    {
+      "q": 5,
+      "generators": [
+        20,
+        25,
+        30,
+        35,
+        36
+      ],
+      "a": 36,
+      "M": 195,
+      "c": 160,
+      "g": 85,
+      "n": 75,
+      "W": 215,
+      "independent_minimum": 63,
+      "relaxation_deficit": 22,
+      "low_threshold_sum": 60,
+      "middle_threshold_sum": 3,
+      "high_threshold_sum": 0
+    },
+    {
+      "q": 8,
+      "generators": [
+        32,
+        40,
+        48,
+        56,
+        57
+      ],
+      "a": 57,
+      "M": 480,
+      "c": 424,
+      "g": 220,
+      "n": 204,
+      "W": 596,
+      "independent_minimum": 149,
+      "relaxation_deficit": 71,
+      "low_threshold_sum": 144,
+      "middle_threshold_sum": 5,
+      "high_threshold_sum": 0
+    },
+    {
+      "q": 16,
+      "generators": [
+        64,
+        80,
+        96,
+        112,
+        113
+      ],
+      "a": 113,
+      "M": 1856,
+      "c": 1744,
+      "g": 888,
+      "n": 856,
+      "W": 2536,
+      "independent_minimum": 555,
+      "relaxation_deficit": 333,
+      "low_threshold_sum": 544,
+      "middle_threshold_sum": 11,
+      "high_threshold_sum": 0
+    },
+    {
+      "q": 32,
+      "generators": [
+        128,
+        160,
+        192,
+        224,
+        225
+      ],
+      "a": 225,
+      "M": 7296,
+      "c": 7072,
+      "g": 3568,
+      "n": 3504,
+      "W": 10448,
+      "independent_minimum": 2135,
+      "relaxation_deficit": 1433,
+      "low_threshold_sum": 2112,
+      "middle_threshold_sum": 23,
+      "high_threshold_sum": 0
+    },
+    {
+      "q": 64,
+      "generators": [
+        256,
+        320,
+        384,
+        448,
+        449
+      ],
+      "a": 449,
+      "M": 28928,
+      "c": 28480,
+      "g": 14304,
+      "n": 14176,
+      "W": 42400,
+      "independent_minimum": 8367,
+      "relaxation_deficit": 5937,
+      "low_threshold_sum": 8320,
+      "middle_threshold_sum": 47,
+      "high_threshold_sum": 0
+    }
+  ],
+  "small_section_classification": {
+    "a": 15,
+    "weights": [
+      8,
+      10,
+      12,
+      14
+    ],
+    "c": 22,
+    "g": 13,
+    "apery": [
+      0,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      32,
+      34,
+      36
+    ],
+    "factorization_count": {
+      "0": 1,
+      "8": 1,
+      "10": 1,
+      "12": 1,
+      "14": 1,
+      "16": 1,
+      "18": 1,
+      "20": 2,
+      "22": 2,
+      "24": 3,
+      "26": 2,
+      "28": 3,
+      "32": 4,
+      "34": 4,
+      "36": 5
+    },
+    "independent_minimum": 12,
+    "independent_choice": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0
+      ]
+    ],
+    "ascending_choice": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0
+      ]
+    ],
+    "lower_section_count": 28,
+    "lower_U_histogram": {
+      "13": 1,
+      "14": 9,
+      "15": 13,
+      "16": 5
+    },
+    "coordinate_order_count": 24,
+    "lex_distinct_section_count": 13,
+    "nonlex_lower_section_count": 15,
+    "nonlex_lower_U_minimum": 14
+  },
+  "all_checks_passed": true,
+  "source_sha256": "b07093259a1fd0270218596b6cb337cb7afcccd622824a8688dd30136f05ccc0",
+  "cpu_seconds": 0.016698
+}

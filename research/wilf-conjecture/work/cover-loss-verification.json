@@ -1,0 +1,155 @@
+{
+  "status": "passed",
+  "seconds_limit": 10.0,
+  "scope": "Six fixed instances of proved families, not a counterexample search",
+  "unbounded_basis": [
+    {
+      "N": 4,
+      "generator": [
+        24,
+        30,
+        40,
+        46,
+        155
+      ],
+      "embedding_dimension": 5,
+      "guaranteed_future_count": 3,
+      "actual_future_count": 5,
+      "global_ideal_basis_count": 5,
+      "guaranteed_future_gap": [
+        121,
+        137,
+        153
+      ],
+      "factorization_lists_and_minimality_checked": true,
+      "global_basis_survival_identity_checked": true
+    },
+    {
+      "N": 6,
+      "generator": [
+        60,
+        70,
+        84,
+        94,
+        519
+      ],
+      "embedding_dimension": 5,
+      "guaranteed_future_count": 5,
+      "actual_future_count": 7,
+      "global_ideal_basis_count": 7,
+      "guaranteed_future_gap": [
+        421,
+        445,
+        469,
+        493,
+        517
+      ],
+      "factorization_lists_and_minimality_checked": true,
+      "global_basis_survival_identity_checked": true
+    },
+    {
+      "N": 8,
+      "generator": [
+        112,
+        126,
+        144,
+        158,
+        1203
+      ],
+      "embedding_dimension": 5,
+      "guaranteed_future_count": 7,
+      "actual_future_count": 9,
+      "global_ideal_basis_count": 9,
+      "guaranteed_future_gap": [
+        1009,
+        1041,
+        1073,
+        1105,
+        1137,
+        1169,
+        1201
+      ],
+      "factorization_lists_and_minimality_checked": true,
+      "global_basis_survival_identity_checked": true
+    }
+  ],
+  "resonance": [
+    {
+      "r": 4,
+      "generator": [
+        19,
+        34,
+        35,
+        39
+      ],
+      "conductor": 121,
+      "left_count": 44,
+      "wilf": 55,
+      "type": 6,
+      "ordered_path_disconnected_support_gap": [
+        13
+      ],
+      "weight_budget_loss_patch_count": 0,
+      "guaranteed_weight_budget_total_loss": 0,
+      "exact_apery_pf_and_support_formula_checked": true,
+      "scope_note": "The patch concerns nonnegative singleton-weight budgets, not the upgraded two-sided certificate."
+    },
+    {
+      "r": 9,
+      "generator": [
+        89,
+        169,
+        170,
+        179
+      ],
+      "conductor": 1441,
+      "left_count": 489,
+      "wilf": 515,
+      "type": 16,
+      "ordered_path_disconnected_support_gap": [
+        28,
+        37,
+        46,
+        55,
+        64,
+        73
+      ],
+      "weight_budget_loss_patch_count": 10,
+      "guaranteed_weight_budget_total_loss": 20,
+      "exact_apery_pf_and_support_formula_checked": true,
+      "scope_note": "The patch concerns nonnegative singleton-weight budgets, not the upgraded two-sided certificate."
+    },
+    {
+      "r": 13,
+      "generator": [
+        181,
+        349,
+        350,
+        363
+      ],
+      "conductor": 4369,
+      "left_count": 1469,
+      "wilf": 1507,
+      "type": 24,
+      "ordered_path_disconnected_support_gap": [
+        40,
+        53,
+        66,
+        79,
+        92,
+        105,
+        118,
+        131,
+        144,
+        157
+      ],
+      "weight_budget_loss_patch_count": 36,
+      "guaranteed_weight_budget_total_loss": 72,
+      "exact_apery_pf_and_support_formula_checked": true,
+      "scope_note": "The patch concerns nonnegative singleton-weight budgets, not the upgraded two-sided certificate."
+    }
+  ],
+  "source_sha256": "6cd0dbed5aac18c76049d8dc608eda2abbe3ff3fed2c00368de6986576203d84",
+  "helper_sha256": "bf6ebe6c8bfacd6c208434cbf12673ddbafe6740798d26487d0a76f5e3b40d88",
+  "elapsed_seconds": 0.007434458999341587
+}

@@ -1,0 +1,8432 @@
+{
+  "scope": "One explicit noncyclic transversal; exhaustive polynomial and subset certificate; eight cyclic-moment identities.",
+  "group": {
+    "type": "additive polynomial quotient over F_2",
+    "dimension": 11,
+    "polynomial_exponent": [
+      0,
+      1,
+      5,
+      6,
+      7,
+      9,
+      11
+    ],
+    "polynomial_bitmask": 2787,
+    "axis_label": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      739,
+      1478,
+      367,
+      734,
+      1468,
+      411,
+      822,
+      1644,
+      1595,
+      1685,
+      1993,
+      1393
+    ]
+  },
+  "B": {
+    "definition": "all support subsets of {0,...,22} of size at most 3",
+    "point": [
+      {
+        "support_mask": 0,
+        "syndrome": 0
+      },
+      {
+        "support_mask": 1,
+        "syndrome": 1
+      },
+      {
+        "support_mask": 2,
+        "syndrome": 2
+      },
+      {
+        "support_mask": 4,
+        "syndrome": 4
+      },
+      {
+        "support_mask": 8,
+        "syndrome": 8
+      },
+      {
+        "support_mask": 16,
+        "syndrome": 16
+      },
+      {
+        "support_mask": 32,
+        "syndrome": 32
+      },
+      {
+        "support_mask": 64,
+        "syndrome": 64
+      },
+      {
+        "support_mask": 128,
+        "syndrome": 128
+      },
+      {
+        "support_mask": 256,
+        "syndrome": 256
+      },
+      {
+        "support_mask": 512,
+        "syndrome": 512
+      },
+      {
+        "support_mask": 1024,
+        "syndrome": 1024
+      },
+      {
+        "support_mask": 2048,
+        "syndrome": 739
+      },
+      {
+        "support_mask": 4096,
+        "syndrome": 1478
+      },
+      {
+        "support_mask": 8192,
+        "syndrome": 367
+      },
+      {
+        "support_mask": 16384,
+        "syndrome": 734
+      },
+      {
+        "support_mask": 32768,
+        "syndrome": 1468
+      },
+      {
+        "support_mask": 65536,
+        "syndrome": 411
+      },
+      {
+        "support_mask": 131072,
+        "syndrome": 822
+      },
+      {
+        "support_mask": 262144,
+        "syndrome": 1644
+      },
+      {
+        "support_mask": 524288,
+        "syndrome": 1595
+      },
+      {
+        "support_mask": 1048576,
+        "syndrome": 1685
+      },
+      {
+        "support_mask": 2097152,
+        "syndrome": 1993
+      },
+      {
+        "support_mask": 4194304,
+        "syndrome": 1393
+      },
+      {
+        "support_mask": 3,
+        "syndrome": 3
+      },
+      {
+        "support_mask": 5,
+        "syndrome": 5
+      },
+      {
+        "support_mask": 9,
+        "syndrome": 9
+      },
+      {
+        "support_mask": 17,
+        "syndrome": 17
+      },
+      {
+        "support_mask": 33,
+        "syndrome": 33
+      },
+      {
+        "support_mask": 65,
+        "syndrome": 65
+      },
+      {
+        "support_mask": 129,
+        "syndrome": 129
+      },
+      {
+        "support_mask": 257,
+        "syndrome": 257
+      },
+      {
+        "support_mask": 513,
+        "syndrome": 513
+      },
+      {
+        "support_mask": 1025,
+        "syndrome": 1025
+      },
+      {
+        "support_mask": 2049,
+        "syndrome": 738
+      },
+      {
+        "support_mask": 4097,
+        "syndrome": 1479
+      },
+      {
+        "support_mask": 8193,
+        "syndrome": 366
+      },
+      {
+        "support_mask": 16385,
+        "syndrome": 735
+      },
+      {
+        "support_mask": 32769,
+        "syndrome": 1469
+      },
+      {
+        "support_mask": 65537,
+        "syndrome": 410
+      },
+      {
+        "support_mask": 131073,
+        "syndrome": 823
+      },
+      {
+        "support_mask": 262145,
+        "syndrome": 1645
+      },
+      {
+        "support_mask": 524289,
+        "syndrome": 1594
+      },
+      {
+        "support_mask": 1048577,
+        "syndrome": 1684
+      },
+      {
+        "support_mask": 2097153,
+        "syndrome": 1992
+      },
+      {
+        "support_mask": 4194305,
+        "syndrome": 1392
+      },
+      {
+        "support_mask": 6,
+        "syndrome": 6
+      },
+      {
+        "support_mask": 10,
+        "syndrome": 10
+      },
+      {
+        "support_mask": 18,
+        "syndrome": 18
+      },
+      {
+        "support_mask": 34,
+        "syndrome": 34
+      },
+      {
+        "support_mask": 66,
+        "syndrome": 66
+      },
+      {
+        "support_mask": 130,
+        "syndrome": 130
+      },
+      {
+        "support_mask": 258,
+        "syndrome": 258
+      },
+      {
+        "support_mask": 514,
+        "syndrome": 514
+      },
+      {
+        "support_mask": 1026,
+        "syndrome": 1026
+      },
+      {
+        "support_mask": 2050,
+        "syndrome": 737
+      },
+      {
+        "support_mask": 4098,
+        "syndrome": 1476
+      },
+      {
+        "support_mask": 8194,
+        "syndrome": 365
+      },
+      {
+        "support_mask": 16386,
+        "syndrome": 732
+      },
+      {
+        "support_mask": 32770,
+        "syndrome": 1470
+      },
+      {
+        "support_mask": 65538,
+        "syndrome": 409
+      },
+      {
+        "support_mask": 131074,
+        "syndrome": 820
+      },
+      {
+        "support_mask": 262146,
+        "syndrome": 1646
+      },
+      {
+        "support_mask": 524290,
+        "syndrome": 1593
+      },
+      {
+        "support_mask": 1048578,
+        "syndrome": 1687
+      },
+      {
+        "support_mask": 2097154,
+        "syndrome": 1995
+      },
+      {
+        "support_mask": 4194306,
+        "syndrome": 1395
+      },
+      {
+        "support_mask": 12,
+        "syndrome": 12
+      },
+      {
+        "support_mask": 20,
+        "syndrome": 20
+      },
+      {
+        "support_mask": 36,
+        "syndrome": 36
+      },
+      {
+        "support_mask": 68,
+        "syndrome": 68
+      },
+      {
+        "support_mask": 132,
+        "syndrome": 132
+      },
+      {
+        "support_mask": 260,
+        "syndrome": 260
+      },
+      {
+        "support_mask": 516,
+        "syndrome": 516
+      },
+      {
+        "support_mask": 1028,
+        "syndrome": 1028
+      },
+      {
+        "support_mask": 2052,
+        "syndrome": 743
+      },
+      {
+        "support_mask": 4100,
+        "syndrome": 1474
+      },
+      {
+        "support_mask": 8196,
+        "syndrome": 363
+      },
+      {
+        "support_mask": 16388,
+        "syndrome": 730
+      },
+      {
+        "support_mask": 32772,
+        "syndrome": 1464
+      },
+      {
+        "support_mask": 65540,
+        "syndrome": 415
+      },
+      {
+        "support_mask": 131076,
+        "syndrome": 818
+      },
+      {
+        "support_mask": 262148,
+        "syndrome": 1640
+      },
+      {
+        "support_mask": 524292,
+        "syndrome": 1599
+      },
+      {
+        "support_mask": 1048580,
+        "syndrome": 1681
+      },
+      {
+        "support_mask": 2097156,
+        "syndrome": 1997
+      },
+      {
+        "support_mask": 4194308,
+        "syndrome": 1397
+      },
+      {
+        "support_mask": 24,
+        "syndrome": 24
+      },
+      {
+        "support_mask": 40,
+        "syndrome": 40
+      },
+      {
+        "support_mask": 72,
+        "syndrome": 72
+      },
+      {
+        "support_mask": 136,
+        "syndrome": 136
+      },
+      {
+        "support_mask": 264,
+        "syndrome": 264
+      },
+      {
+        "support_mask": 520,
+        "syndrome": 520
+      },
+      {
+        "support_mask": 1032,
+        "syndrome": 1032
+      },
+      {
+        "support_mask": 2056,
+        "syndrome": 747
+      },
+      {
+        "support_mask": 4104,
+        "syndrome": 1486
+      },
+      {
+        "support_mask": 8200,
+        "syndrome": 359
+      },
+      {
+        "support_mask": 16392,
+        "syndrome": 726
+      },
+      {
+        "support_mask": 32776,
+        "syndrome": 1460
+      },
+      {
+        "support_mask": 65544,
+        "syndrome": 403
+      },
+      {
+        "support_mask": 131080,
+        "syndrome": 830
+      },
+      {
+        "support_mask": 262152,
+        "syndrome": 1636
+      },
+      {
+        "support_mask": 524296,
+        "syndrome": 1587
+      },
+      {
+        "support_mask": 1048584,
+        "syndrome": 1693
+      },
+      {
+        "support_mask": 2097160,
+        "syndrome": 1985
+      },
+      {
+        "support_mask": 4194312,
+        "syndrome": 1401
+      },
+      {
+        "support_mask": 48,
+        "syndrome": 48
+      },
+      {
+        "support_mask": 80,
+        "syndrome": 80
+      },
+      {
+        "support_mask": 144,
+        "syndrome": 144
+      },
+      {
+        "support_mask": 272,
+        "syndrome": 272
+      },
+      {
+        "support_mask": 528,
+        "syndrome": 528
+      },
+      {
+        "support_mask": 1040,
+        "syndrome": 1040
+      },
+      {
+        "support_mask": 2064,
+        "syndrome": 755
+      },
+      {
+        "support_mask": 4112,
+        "syndrome": 1494
+      },
+      {
+        "support_mask": 8208,
+        "syndrome": 383
+      },
+      {
+        "support_mask": 16400,
+        "syndrome": 718
+      },
+      {
+        "support_mask": 32784,
+        "syndrome": 1452
+      },
+      {
+        "support_mask": 65552,
+        "syndrome": 395
+      },
+      {
+        "support_mask": 131088,
+        "syndrome": 806
+      },
+      {
+        "support_mask": 262160,
+        "syndrome": 1660
+      },
+      {
+        "support_mask": 524304,
+        "syndrome": 1579
+      },
+      {
+        "support_mask": 1048592,
+        "syndrome": 1669
+      },
+      {
+        "support_mask": 2097168,
+        "syndrome": 2009
+      },
+      {
+        "support_mask": 4194320,
+        "syndrome": 1377
+      },
+      {
+        "support_mask": 96,
+        "syndrome": 96
+      },
+      {
+        "support_mask": 160,
+        "syndrome": 160
+      },
+      {
+        "support_mask": 288,
+        "syndrome": 288
+      },
+      {
+        "support_mask": 544,
+        "syndrome": 544
+      },
+      {
+        "support_mask": 1056,
+        "syndrome": 1056
+      },
+      {
+        "support_mask": 2080,
+        "syndrome": 707
+      },
+      {
+        "support_mask": 4128,
+        "syndrome": 1510
+      },
+      {
+        "support_mask": 8224,
+        "syndrome": 335
+      },
+      {
+        "support_mask": 16416,
+        "syndrome": 766
+      },
+      {
+        "support_mask": 32800,
+        "syndrome": 1436
+      },
+      {
+        "support_mask": 65568,
+        "syndrome": 443
+      },
+      {
+        "support_mask": 131104,
+        "syndrome": 790
+      },
+      {
+        "support_mask": 262176,
+        "syndrome": 1612
+      },
+      {
+        "support_mask": 524320,
+        "syndrome": 1563
+      },
+      {
+        "support_mask": 1048608,
+        "syndrome": 1717
+      },
+      {
+        "support_mask": 2097184,
+        "syndrome": 2025
+      },
+      {
+        "support_mask": 4194336,
+        "syndrome": 1361
+      },
+      {
+        "support_mask": 192,
+        "syndrome": 192
+      },
+      {
+        "support_mask": 320,
+        "syndrome": 320
+      },
+      {
+        "support_mask": 576,
+        "syndrome": 576
+      },
+      {
+        "support_mask": 1088,
+        "syndrome": 1088
+      },
+      {
+        "support_mask": 2112,
+        "syndrome": 675
+      },
+      {
+        "support_mask": 4160,
+        "syndrome": 1414
+      },
+      {
+        "support_mask": 8256,
+        "syndrome": 303
+      },
+      {
+        "support_mask": 16448,
+        "syndrome": 670
+      },
+      {
+        "support_mask": 32832,
+        "syndrome": 1532
+      },
+      {
+        "support_mask": 65600,
+        "syndrome": 475
+      },
+      {
+        "support_mask": 131136,
+        "syndrome": 886
+      },
+      {
+        "support_mask": 262208,
+        "syndrome": 1580
+      },
+      {
+        "support_mask": 524352,
+        "syndrome": 1659
+      },
+      {
+        "support_mask": 1048640,
+        "syndrome": 1749
+      },
+      {
+        "support_mask": 2097216,
+        "syndrome": 1929
+      },
+      {
+        "support_mask": 4194368,
+        "syndrome": 1329
+      },
+      {
+        "support_mask": 384,
+        "syndrome": 384
+      },
+      {
+        "support_mask": 640,
+        "syndrome": 640
+      },
+      {
+        "support_mask": 1152,
+        "syndrome": 1152
+      },
+      {
+        "support_mask": 2176,
+        "syndrome": 611
+      },
+      {
+        "support_mask": 4224,
+        "syndrome": 1350
+      },
+      {
+        "support_mask": 8320,
+        "syndrome": 495
+      },
+      {
+        "support_mask": 16512,
+        "syndrome": 606
+      },
+      {
+        "support_mask": 32896,
+        "syndrome": 1340
+      },
+      {
+        "support_mask": 65664,
+        "syndrome": 283
+      },
+      {
+        "support_mask": 131200,
+        "syndrome": 950
+      },
+      {
+        "support_mask": 262272,
+        "syndrome": 1772
+      },
+      {
+        "support_mask": 524416,
+        "syndrome": 1723
+      },
+      {
+        "support_mask": 1048704,
+        "syndrome": 1557
+      },
+      {
+        "support_mask": 2097280,
+        "syndrome": 1865
+      },
+      {
+        "support_mask": 4194432,
+        "syndrome": 1521
+      },
+      {
+        "support_mask": 768,
+        "syndrome": 768
+      },
+      {
+        "support_mask": 1280,
+        "syndrome": 1280
+      },
+      {
+        "support_mask": 2304,
+        "syndrome": 995
+      },
+      {
+        "support_mask": 4352,
+        "syndrome": 1222
+      },
+      {
+        "support_mask": 8448,
+        "syndrome": 111
+      },
+      {
+        "support_mask": 16640,
+        "syndrome": 990
+      },
+      {
+        "support_mask": 33024,
+        "syndrome": 1212
+      },
+      {
+        "support_mask": 65792,
+        "syndrome": 155
+      },
+      {
+        "support_mask": 131328,
+        "syndrome": 566
+      },
+      {
+        "support_mask": 262400,
+        "syndrome": 1900
+      },
+      {
+        "support_mask": 524544,
+        "syndrome": 1851
+      },
+      {
+        "support_mask": 1048832,
+        "syndrome": 1941
+      },
+      {
+        "support_mask": 2097408,
+        "syndrome": 1737
+      },
+      {
+        "support_mask": 4194560,
+        "syndrome": 1137
+      },
+      {
+        "support_mask": 1536,
+        "syndrome": 1536
+      },
+      {
+        "support_mask": 2560,
+        "syndrome": 227
+      },
+      {
+        "support_mask": 4608,
+        "syndrome": 1990
+      },
+      {
+        "support_mask": 8704,
+        "syndrome": 879
+      },
+      {
+        "support_mask": 16896,
+        "syndrome": 222
+      },
+      {
+        "support_mask": 33280,
+        "syndrome": 1980
+      },
+      {
+        "support_mask": 66048,
+        "syndrome": 923
+      },
+      {
+        "support_mask": 131584,
+        "syndrome": 310
+      },
+      {
+        "support_mask": 262656,
+        "syndrome": 1132
+      },
+      {
+        "support_mask": 524800,
+        "syndrome": 1083
+      },
+      {
+        "support_mask": 1049088,
+        "syndrome": 1173
+      },
+      {
+        "support_mask": 2097664,
+        "syndrome": 1481
+      },
+      {
+        "support_mask": 4194816,
+        "syndrome": 1905
+      },
+      {
+        "support_mask": 3072,
+        "syndrome": 1763
+      },
+      {
+        "support_mask": 5120,
+        "syndrome": 454
+      },
+      {
+        "support_mask": 9216,
+        "syndrome": 1391
+      },
+      {
+        "support_mask": 17408,
+        "syndrome": 1758
+      },
+      {
+        "support_mask": 33792,
+        "syndrome": 444
+      },
+      {
+        "support_mask": 66560,
+        "syndrome": 1435
+      },
+      {
+        "support_mask": 132096,
+        "syndrome": 1846
+      },
+      {
+        "support_mask": 263168,
+        "syndrome": 620
+      },
+      {
+        "support_mask": 525312,
+        "syndrome": 571
+      },
+      {
+        "support_mask": 1049600,
+        "syndrome": 661
+      },
+      {
+        "support_mask": 2098176,
+        "syndrome": 969
+      },
+      {
+        "support_mask": 4195328,
+        "syndrome": 369
+      },
+      {
+        "support_mask": 6144,
+        "syndrome": 1829
+      },
+      {
+        "support_mask": 10240,
+        "syndrome": 908
+      },
+      {
+        "support_mask": 18432,
+        "syndrome": 61
+      },
+      {
+        "support_mask": 34816,
+        "syndrome": 1887
+      },
+      {
+        "support_mask": 67584,
+        "syndrome": 888
+      },
+      {
+        "support_mask": 133120,
+        "syndrome": 469
+      },
+      {
+        "support_mask": 264192,
+        "syndrome": 1167
+      },
+      {
+        "support_mask": 526336,
+        "syndrome": 1240
+      },
+      {
+        "support_mask": 1050624,
+        "syndrome": 1142
+      },
+      {
+        "support_mask": 2099200,
+        "syndrome": 1322
+      },
+      {
+        "support_mask": 4196352,
+        "syndrome": 1938
+      },
+      {
+        "support_mask": 12288,
+        "syndrome": 1193
+      },
+      {
+        "support_mask": 20480,
+        "syndrome": 1816
+      },
+      {
+        "support_mask": 36864,
+        "syndrome": 122
+      },
+      {
+        "support_mask": 69632,
+        "syndrome": 1117
+      },
+      {
+        "support_mask": 135168,
+        "syndrome": 1776
+      },
+      {
+        "support_mask": 266240,
+        "syndrome": 938
+      },
+      {
+        "support_mask": 528384,
+        "syndrome": 1021
+      },
+      {
+        "support_mask": 1052672,
+        "syndrome": 851
+      },
+      {
+        "support_mask": 2101248,
+        "syndrome": 527
+      },
+      {
+        "support_mask": 4198400,
+        "syndrome": 183
+      },
+      {
+        "support_mask": 24576,
+        "syndrome": 945
+      },
+      {
+        "support_mask": 40960,
+        "syndrome": 1235
+      },
+      {
+        "support_mask": 73728,
+        "syndrome": 244
+      },
+      {
+        "support_mask": 139264,
+        "syndrome": 601
+      },
+      {
+        "support_mask": 270336,
+        "syndrome": 1795
+      },
+      {
+        "support_mask": 532480,
+        "syndrome": 1876
+      },
+      {
+        "support_mask": 1056768,
+        "syndrome": 2042
+      },
+      {
+        "support_mask": 2105344,
+        "syndrome": 1702
+      },
+      {
+        "support_mask": 4202496,
+        "syndrome": 1054
+      },
+      {
+        "support_mask": 49152,
+        "syndrome": 1890
+      },
+      {
+        "support_mask": 81920,
+        "syndrome": 837
+      },
+      {
+        "support_mask": 147456,
+        "syndrome": 488
+      },
+      {
+        "support_mask": 278528,
+        "syndrome": 1202
+      },
+      {
+        "support_mask": 540672,
+        "syndrome": 1253
+      },
+      {
+        "support_mask": 1064960,
+        "syndrome": 1099
+      },
+      {
+        "support_mask": 2113536,
+        "syndrome": 1303
+      },
+      {
+        "support_mask": 4210688,
+        "syndrome": 1967
+      },
+      {
+        "support_mask": 98304,
+        "syndrome": 1063
+      },
+      {
+        "support_mask": 163840,
+        "syndrome": 1674
+      },
+      {
+        "support_mask": 294912,
+        "syndrome": 976
+      },
+      {
+        "support_mask": 557056,
+        "syndrome": 903
+      },
+      {
+        "support_mask": 1081344,
+        "syndrome": 809
+      },
+      {
+        "support_mask": 2129920,
+        "syndrome": 629
+      },
+      {
+        "support_mask": 4227072,
+        "syndrome": 205
+      },
+      {
+        "support_mask": 196608,
+        "syndrome": 685
+      },
+      {
+        "support_mask": 327680,
+        "syndrome": 2039
+      },
+      {
+        "support_mask": 589824,
+        "syndrome": 1952
+      },
+      {
+        "support_mask": 1114112,
+        "syndrome": 1806
+      },
+      {
+        "support_mask": 2162688,
+        "syndrome": 1618
+      },
+      {
+        "support_mask": 4259840,
+        "syndrome": 1258
+      },
+      {
+        "support_mask": 393216,
+        "syndrome": 1370
+      },
+      {
+        "support_mask": 655360,
+        "syndrome": 1293
+      },
+      {
+        "support_mask": 1179648,
+        "syndrome": 1443
+      },
+      {
+        "support_mask": 2228224,
+        "syndrome": 1279
+      },
+      {
+        "support_mask": 4325376,
+        "syndrome": 1607
+      },
+      {
+        "support_mask": 786432,
+        "syndrome": 87
+      },
+      {
+        "support_mask": 1310720,
+        "syndrome": 249
+      },
+      {
+        "support_mask": 2359296,
+        "syndrome": 421
+      },
+      {
+        "support_mask": 4456448,
+        "syndrome": 797
+      },
+      {
+        "support_mask": 1572864,
+        "syndrome": 174
+      },
+      {
+        "support_mask": 2621440,
+        "syndrome": 498
+      },
+      {
+        "support_mask": 4718592,
+        "syndrome": 842
+      },
+      {
+        "support_mask": 3145728,
+        "syndrome": 348
+      },
+      {
+        "support_mask": 5242880,
+        "syndrome": 996
+      },
+      {
+        "support_mask": 6291456,
+        "syndrome": 696
+      },
+      {
+        "support_mask": 7,
+        "syndrome": 7
+      },
+      {
+        "support_mask": 11,
+        "syndrome": 11
+      },
+      {
+        "support_mask": 19,
+        "syndrome": 19
+      },
+      {
+        "support_mask": 35,
+        "syndrome": 35
+      },
+      {
+        "support_mask": 67,
+        "syndrome": 67
+      },
+      {
+        "support_mask": 131,
+        "syndrome": 131
+      },
+      {
+        "support_mask": 259,
+        "syndrome": 259
+      },
+      {
+        "support_mask": 515,
+        "syndrome": 515
+      },
+      {
+        "support_mask": 1027,
+        "syndrome": 1027
+      },
+      {
+        "support_mask": 2051,
+        "syndrome": 736
+      },
+      {
+        "support_mask": 4099,
+        "syndrome": 1477
+      },
+      {
+        "support_mask": 8195,
+        "syndrome": 364
+      },
+      {
+        "support_mask": 16387,
+        "syndrome": 733
+      },
+      {
+        "support_mask": 32771,
+        "syndrome": 1471
+      },
+      {
+        "support_mask": 65539,
+        "syndrome": 408
+      },
+      {
+        "support_mask": 131075,
+        "syndrome": 821
+      },
+      {
+        "support_mask": 262147,
+        "syndrome": 1647
+      },
+      {
+        "support_mask": 524291,
+        "syndrome": 1592
+      },
+      {
+        "support_mask": 1048579,
+        "syndrome": 1686
+      },
+      {
+        "support_mask": 2097155,
+        "syndrome": 1994
+      },
+      {
+        "support_mask": 4194307,
+        "syndrome": 1394
+      },
+      {
+        "support_mask": 13,
+        "syndrome": 13
+      },
+      {
+        "support_mask": 21,
+        "syndrome": 21
+      },
+      {
+        "support_mask": 37,
+        "syndrome": 37
+      },
+      {
+        "support_mask": 69,
+        "syndrome": 69
+      },
+      {
+        "support_mask": 133,
+        "syndrome": 133
+      },
+      {
+        "support_mask": 261,
+        "syndrome": 261
+      },
+      {
+        "support_mask": 517,
+        "syndrome": 517
+      },
+      {
+        "support_mask": 1029,
+        "syndrome": 1029
+      },
+      {
+        "support_mask": 2053,
+        "syndrome": 742
+      },
+      {
+        "support_mask": 4101,
+        "syndrome": 1475
+      },
+      {
+        "support_mask": 8197,
+        "syndrome": 362
+      },
+      {
+        "support_mask": 16389,
+        "syndrome": 731
+      },
+      {
+        "support_mask": 32773,
+        "syndrome": 1465
+      },
+      {
+        "support_mask": 65541,
+        "syndrome": 414
+      },
+      {
+        "support_mask": 131077,
+        "syndrome": 819
+      },
+      {
+        "support_mask": 262149,
+        "syndrome": 1641
+      },
+      {
+        "support_mask": 524293,
+        "syndrome": 1598
+      },
+      {
+        "support_mask": 1048581,
+        "syndrome": 1680
+      },
+      {
+        "support_mask": 2097157,
+        "syndrome": 1996
+      },
+      {
+        "support_mask": 4194309,
+        "syndrome": 1396
+      },
+      {
+        "support_mask": 25,
+        "syndrome": 25
+      },
+      {
+        "support_mask": 41,
+        "syndrome": 41
+      },
+      {
+        "support_mask": 73,
+        "syndrome": 73
+      },
+      {
+        "support_mask": 137,
+        "syndrome": 137
+      },
+      {
+        "support_mask": 265,
+        "syndrome": 265
+      },
+      {
+        "support_mask": 521,
+        "syndrome": 521
+      },
+      {
+        "support_mask": 1033,
+        "syndrome": 1033
+      },
+      {
+        "support_mask": 2057,
+        "syndrome": 746
+      },
+      {
+        "support_mask": 4105,
+        "syndrome": 1487
+      },
+      {
+        "support_mask": 8201,
+        "syndrome": 358
+      },
+      {
+        "support_mask": 16393,
+        "syndrome": 727
+      },
+      {
+        "support_mask": 32777,
+        "syndrome": 1461
+      },
+      {
+        "support_mask": 65545,
+        "syndrome": 402
+      },
+      {
+        "support_mask": 131081,
+        "syndrome": 831
+      },
+      {
+        "support_mask": 262153,
+        "syndrome": 1637
+      },
+      {
+        "support_mask": 524297,
+        "syndrome": 1586
+      },
+      {
+        "support_mask": 1048585,
+        "syndrome": 1692
+      },
+      {
+        "support_mask": 2097161,
+        "syndrome": 1984
+      },
+      {
+        "support_mask": 4194313,
+        "syndrome": 1400
+      },
+      {
+        "support_mask": 49,
+        "syndrome": 49
+      },
+      {
+        "support_mask": 81,
+        "syndrome": 81
+      },
+      {
+        "support_mask": 145,
+        "syndrome": 145
+      },
+      {
+        "support_mask": 273,
+        "syndrome": 273
+      },
+      {
+        "support_mask": 529,
+        "syndrome": 529
+      },
+      {
+        "support_mask": 1041,
+        "syndrome": 1041
+      },
+      {
+        "support_mask": 2065,
+        "syndrome": 754
+      },
+      {
+        "support_mask": 4113,
+        "syndrome": 1495
+      },
+      {
+        "support_mask": 8209,
+        "syndrome": 382
+      },
+      {
+        "support_mask": 16401,
+        "syndrome": 719
+      },
+      {
+        "support_mask": 32785,
+        "syndrome": 1453
+      },
+      {
+        "support_mask": 65553,
+        "syndrome": 394
+      },
+      {
+        "support_mask": 131089,
+        "syndrome": 807
+      },
+      {
+        "support_mask": 262161,
+        "syndrome": 1661
+      },
+      {
+        "support_mask": 524305,
+        "syndrome": 1578
+      },
+      {
+        "support_mask": 1048593,
+        "syndrome": 1668
+      },
+      {
+        "support_mask": 2097169,
+        "syndrome": 2008
+      },
+      {
+        "support_mask": 4194321,
+        "syndrome": 1376
+      },
+      {
+        "support_mask": 97,
+        "syndrome": 97
+      },
+      {
+        "support_mask": 161,
+        "syndrome": 161
+      },
+      {
+        "support_mask": 289,
+        "syndrome": 289
+      },
+      {
+        "support_mask": 545,
+        "syndrome": 545
+      },
+      {
+        "support_mask": 1057,
+        "syndrome": 1057
+      },
+      {
+        "support_mask": 2081,
+        "syndrome": 706
+      },
+      {
+        "support_mask": 4129,
+        "syndrome": 1511
+      },
+      {
+        "support_mask": 8225,
+        "syndrome": 334
+      },
+      {
+        "support_mask": 16417,
+        "syndrome": 767
+      },
+      {
+        "support_mask": 32801,
+        "syndrome": 1437
+      },
+      {
+        "support_mask": 65569,
+        "syndrome": 442
+      },
+      {
+        "support_mask": 131105,
+        "syndrome": 791
+      },
+      {
+        "support_mask": 262177,
+        "syndrome": 1613
+      },
+      {
+        "support_mask": 524321,
+        "syndrome": 1562
+      },
+      {
+        "support_mask": 1048609,
+        "syndrome": 1716
+      },
+      {
+        "support_mask": 2097185,
+        "syndrome": 2024
+      },
+      {
+        "support_mask": 4194337,
+        "syndrome": 1360
+      },
+      {
+        "support_mask": 193,
+        "syndrome": 193
+      },
+      {
+        "support_mask": 321,
+        "syndrome": 321
+      },
+      {
+        "support_mask": 577,
+        "syndrome": 577
+      },
+      {
+        "support_mask": 1089,
+        "syndrome": 1089
+      },
+      {
+        "support_mask": 2113,
+        "syndrome": 674
+      },
+      {
+        "support_mask": 4161,
+        "syndrome": 1415
+      },
+      {
+        "support_mask": 8257,
+        "syndrome": 302
+      },
+      {
+        "support_mask": 16449,
+        "syndrome": 671
+      },
+      {
+        "support_mask": 32833,
+        "syndrome": 1533
+      },
+      {
+        "support_mask": 65601,
+        "syndrome": 474
+      },
+      {
+        "support_mask": 131137,
+        "syndrome": 887
+      },
+      {
+        "support_mask": 262209,
+        "syndrome": 1581
+      },
+      {
+        "support_mask": 524353,
+        "syndrome": 1658
+      },
+      {
+        "support_mask": 1048641,
+        "syndrome": 1748
+      },
+      {
+        "support_mask": 2097217,
+        "syndrome": 1928
+      },
+      {
+        "support_mask": 4194369,
+        "syndrome": 1328
+      },
+      {
+        "support_mask": 385,
+        "syndrome": 385
+      },
+      {
+        "support_mask": 641,
+        "syndrome": 641
+      },
+      {
+        "support_mask": 1153,
+        "syndrome": 1153
+      },
+      {
+        "support_mask": 2177,
+        "syndrome": 610
+      },
+      {
+        "support_mask": 4225,
+        "syndrome": 1351
+      },
+      {
+        "support_mask": 8321,
+        "syndrome": 494
+      },
+      {
+        "support_mask": 16513,
+        "syndrome": 607
+      },
+      {
+        "support_mask": 32897,
+        "syndrome": 1341
+      },
+      {
+        "support_mask": 65665,
+        "syndrome": 282
+      },
+      {
+        "support_mask": 131201,
+        "syndrome": 951
+      },
+      {
+        "support_mask": 262273,
+        "syndrome": 1773
+      },
+      {
+        "support_mask": 524417,
+        "syndrome": 1722
+      },
+      {
+        "support_mask": 1048705,
+        "syndrome": 1556
+      },
+      {
+        "support_mask": 2097281,
+        "syndrome": 1864
+      },
+      {
+        "support_mask": 4194433,
+        "syndrome": 1520
+      },
+      {
+        "support_mask": 769,
+        "syndrome": 769
+      },
+      {
+        "support_mask": 1281,
+        "syndrome": 1281
+      },
+      {
+        "support_mask": 2305,
+        "syndrome": 994
+      },
+      {
+        "support_mask": 4353,
+        "syndrome": 1223
+      },
+      {
+        "support_mask": 8449,
+        "syndrome": 110
+      },
+      {
+        "support_mask": 16641,
+        "syndrome": 991
+      },
+      {
+        "support_mask": 33025,
+        "syndrome": 1213
+      },
+      {
+        "support_mask": 65793,
+        "syndrome": 154
+      },
+      {
+        "support_mask": 131329,
+        "syndrome": 567
+      },
+      {
+        "support_mask": 262401,
+        "syndrome": 1901
+      },
+      {
+        "support_mask": 524545,
+        "syndrome": 1850
+      },
+      {
+        "support_mask": 1048833,
+        "syndrome": 1940
+      },
+      {
+        "support_mask": 2097409,
+        "syndrome": 1736
+      },
+      {
+        "support_mask": 4194561,
+        "syndrome": 1136
+      },
+      {
+        "support_mask": 1537,
+        "syndrome": 1537
+      },
+      {
+        "support_mask": 2561,
+        "syndrome": 226
+      },
+      {
+        "support_mask": 4609,
+        "syndrome": 1991
+      },
+      {
+        "support_mask": 8705,
+        "syndrome": 878
+      },
+      {
+        "support_mask": 16897,
+        "syndrome": 223
+      },
+      {
+        "support_mask": 33281,
+        "syndrome": 1981
+      },
+      {
+        "support_mask": 66049,
+        "syndrome": 922
+      },
+      {
+        "support_mask": 131585,
+        "syndrome": 311
+      },
+      {
+        "support_mask": 262657,
+        "syndrome": 1133
+      },
+      {
+        "support_mask": 524801,
+        "syndrome": 1082
+      },
+      {
+        "support_mask": 1049089,
+        "syndrome": 1172
+      },
+      {
+        "support_mask": 2097665,
+        "syndrome": 1480
+      },
+      {
+        "support_mask": 4194817,
+        "syndrome": 1904
+      },
+      {
+        "support_mask": 3073,
+        "syndrome": 1762
+      },
+      {
+        "support_mask": 5121,
+        "syndrome": 455
+      },
+      {
+        "support_mask": 9217,
+        "syndrome": 1390
+      },
+      {
+        "support_mask": 17409,
+        "syndrome": 1759
+      },
+      {
+        "support_mask": 33793,
+        "syndrome": 445
+      },
+      {
+        "support_mask": 66561,
+        "syndrome": 1434
+      },
+      {
+        "support_mask": 132097,
+        "syndrome": 1847
+      },
+      {
+        "support_mask": 263169,
+        "syndrome": 621
+      },
+      {
+        "support_mask": 525313,
+        "syndrome": 570
+      },
+      {
+        "support_mask": 1049601,
+        "syndrome": 660
+      },
+      {
+        "support_mask": 2098177,
+        "syndrome": 968
+      },
+      {
+        "support_mask": 4195329,
+        "syndrome": 368
+      },
+      {
+        "support_mask": 6145,
+        "syndrome": 1828
+      },
+      {
+        "support_mask": 10241,
+        "syndrome": 909
+      },
+      {
+        "support_mask": 18433,
+        "syndrome": 60
+      },
+      {
+        "support_mask": 34817,
+        "syndrome": 1886
+      },
+      {
+        "support_mask": 67585,
+        "syndrome": 889
+      },
+      {
+        "support_mask": 133121,
+        "syndrome": 468
+      },
+      {
+        "support_mask": 264193,
+        "syndrome": 1166
+      },
+      {
+        "support_mask": 526337,
+        "syndrome": 1241
+      },
+      {
+        "support_mask": 1050625,
+        "syndrome": 1143
+      },
+      {
+        "support_mask": 2099201,
+        "syndrome": 1323
+      },
+      {
+        "support_mask": 4196353,
+        "syndrome": 1939
+      },
+      {
+        "support_mask": 12289,
+        "syndrome": 1192
+      },
+      {
+        "support_mask": 20481,
+        "syndrome": 1817
+      },
+      {
+        "support_mask": 36865,
+        "syndrome": 123
+      },
+      {
+        "support_mask": 69633,
+        "syndrome": 1116
+      },
+      {
+        "support_mask": 135169,
+        "syndrome": 1777
+      },
+      {
+        "support_mask": 266241,
+        "syndrome": 939
+      },
+      {
+        "support_mask": 528385,
+        "syndrome": 1020
+      },
+      {
+        "support_mask": 1052673,
+        "syndrome": 850
+      },
+      {
+        "support_mask": 2101249,
+        "syndrome": 526
+      },
+      {
+        "support_mask": 4198401,
+        "syndrome": 182
+      },
+      {
+        "support_mask": 24577,
+        "syndrome": 944
+      },
+      {
+        "support_mask": 40961,
+        "syndrome": 1234
+      },
+      {
+        "support_mask": 73729,
+        "syndrome": 245
+      },
+      {
+        "support_mask": 139265,
+        "syndrome": 600
+      },
+      {
+        "support_mask": 270337,
+        "syndrome": 1794
+      },
+      {
+        "support_mask": 532481,
+        "syndrome": 1877
+      },
+      {
+        "support_mask": 1056769,
+        "syndrome": 2043
+      },
+      {
+        "support_mask": 2105345,
+        "syndrome": 1703
+      },
+      {
+        "support_mask": 4202497,
+        "syndrome": 1055
+      },
+      {
+        "support_mask": 49153,
+        "syndrome": 1891
+      },
+      {
+        "support_mask": 81921,
+        "syndrome": 836
+      },
+      {
+        "support_mask": 147457,
+        "syndrome": 489
+      },
+      {
+        "support_mask": 278529,
+        "syndrome": 1203
+      },
+      {
+        "support_mask": 540673,
+        "syndrome": 1252
+      },
+      {
+        "support_mask": 1064961,
+        "syndrome": 1098
+      },
+      {
+        "support_mask": 2113537,
+        "syndrome": 1302
+      },
+      {
+        "support_mask": 4210689,
+        "syndrome": 1966
+      },
+      {
+        "support_mask": 98305,
+        "syndrome": 1062
+      },
+      {
+        "support_mask": 163841,
+        "syndrome": 1675
+      },
+      {
+        "support_mask": 294913,
+        "syndrome": 977
+      },
+      {
+        "support_mask": 557057,
+        "syndrome": 902
+      },
+      {
+        "support_mask": 1081345,
+        "syndrome": 808
+      },
+      {
+        "support_mask": 2129921,
+        "syndrome": 628
+      },
+      {
+        "support_mask": 4227073,
+        "syndrome": 204
+      },
+      {
+        "support_mask": 196609,
+        "syndrome": 684
+      },
+      {
+        "support_mask": 327681,
+        "syndrome": 2038
+      },
+      {
+        "support_mask": 589825,
+        "syndrome": 1953
+      },
+      {
+        "support_mask": 1114113,
+        "syndrome": 1807
+      },
+      {
+        "support_mask": 2162689,
+        "syndrome": 1619
+      },
+      {
+        "support_mask": 4259841,
+        "syndrome": 1259
+      },
+      {
+        "support_mask": 393217,
+        "syndrome": 1371
+      },
+      {
+        "support_mask": 655361,
+        "syndrome": 1292
+      },
+      {
+        "support_mask": 1179649,
+        "syndrome": 1442
+      },
+      {
+        "support_mask": 2228225,
+        "syndrome": 1278
+      },
+      {
+        "support_mask": 4325377,
+        "syndrome": 1606
+      },
+      {
+        "support_mask": 786433,
+        "syndrome": 86
+      },
+      {
+        "support_mask": 1310721,
+        "syndrome": 248
+      },
+      {
+        "support_mask": 2359297,
+        "syndrome": 420
+      },
+      {
+        "support_mask": 4456449,
+        "syndrome": 796
+      },
+      {
+        "support_mask": 1572865,
+        "syndrome": 175
+      },
+      {
+        "support_mask": 2621441,
+        "syndrome": 499
+      },
+      {
+        "support_mask": 4718593,
+        "syndrome": 843
+      },
+      {
+        "support_mask": 3145729,
+        "syndrome": 349
+      },
+      {
+        "support_mask": 5242881,
+        "syndrome": 997
+      },
+      {
+        "support_mask": 6291457,
+        "syndrome": 697
+      },
+      {
+        "support_mask": 14,
+        "syndrome": 14
+      },
+      {
+        "support_mask": 22,
+        "syndrome": 22
+      },
+      {
+        "support_mask": 38,
+        "syndrome": 38
+      },
+      {
+        "support_mask": 70,
+        "syndrome": 70
+      },
+      {
+        "support_mask": 134,
+        "syndrome": 134
+      },
+      {
+        "support_mask": 262,
+        "syndrome": 262
+      },
+      {
+        "support_mask": 518,
+        "syndrome": 518
+      },
+      {
+        "support_mask": 1030,
+        "syndrome": 1030
+      },
+      {
+        "support_mask": 2054,
+        "syndrome": 741
+      },
+      {
+        "support_mask": 4102,
+        "syndrome": 1472
+      },
+      {
+        "support_mask": 8198,
+        "syndrome": 361
+      },
+      {
+        "support_mask": 16390,
+        "syndrome": 728
+      },
+      {
+        "support_mask": 32774,
+        "syndrome": 1466
+      },
+      {
+        "support_mask": 65542,
+        "syndrome": 413
+      },
+      {
+        "support_mask": 131078,
+        "syndrome": 816
+      },
+      {
+        "support_mask": 262150,
+        "syndrome": 1642
+      },
+      {
+        "support_mask": 524294,
+        "syndrome": 1597
+      },
+      {
+        "support_mask": 1048582,
+        "syndrome": 1683
+      },
+      {
+        "support_mask": 2097158,
+        "syndrome": 1999
+      },
+      {
+        "support_mask": 4194310,
+        "syndrome": 1399
+      },
+      {
+        "support_mask": 26,
+        "syndrome": 26
+      },
+      {
+        "support_mask": 42,
+        "syndrome": 42
+      },
+      {
+        "support_mask": 74,
+        "syndrome": 74
+      },
+      {
+        "support_mask": 138,
+        "syndrome": 138
+      },
+      {
+        "support_mask": 266,
+        "syndrome": 266
+      },
+      {
+        "support_mask": 522,
+        "syndrome": 522
+      },
+      {
+        "support_mask": 1034,
+        "syndrome": 1034
+      },
+      {
+        "support_mask": 2058,
+        "syndrome": 745
+      },
+      {
+        "support_mask": 4106,
+        "syndrome": 1484
+      },
+      {
+        "support_mask": 8202,
+        "syndrome": 357
+      },
+      {
+        "support_mask": 16394,
+        "syndrome": 724
+      },
+      {
+        "support_mask": 32778,
+        "syndrome": 1462
+      },
+      {
+        "support_mask": 65546,
+        "syndrome": 401
+      },
+      {
+        "support_mask": 131082,
+        "syndrome": 828
+      },
+      {
+        "support_mask": 262154,
+        "syndrome": 1638
+      },
+      {
+        "support_mask": 524298,
+        "syndrome": 1585
+      },
+      {
+        "support_mask": 1048586,
+        "syndrome": 1695
+      },
+      {
+        "support_mask": 2097162,
+        "syndrome": 1987
+      },
+      {
+        "support_mask": 4194314,
+        "syndrome": 1403
+      },
+      {
+        "support_mask": 50,
+        "syndrome": 50
+      },
+      {
+        "support_mask": 82,
+        "syndrome": 82
+      },
+      {
+        "support_mask": 146,
+        "syndrome": 146
+      },
+      {
+        "support_mask": 274,
+        "syndrome": 274
+      },
+      {
+        "support_mask": 530,
+        "syndrome": 530
+      },
+      {
+        "support_mask": 1042,
+        "syndrome": 1042
+      },
+      {
+        "support_mask": 2066,
+        "syndrome": 753
+      },
+      {
+        "support_mask": 4114,
+        "syndrome": 1492
+      },
+      {
+        "support_mask": 8210,
+        "syndrome": 381
+      },
+      {
+        "support_mask": 16402,
+        "syndrome": 716
+      },
+      {
+        "support_mask": 32786,
+        "syndrome": 1454
+      },
+      {
+        "support_mask": 65554,
+        "syndrome": 393
+      },
+      {
+        "support_mask": 131090,
+        "syndrome": 804
+      },
+      {
+        "support_mask": 262162,
+        "syndrome": 1662
+      },
+      {
+        "support_mask": 524306,
+        "syndrome": 1577
+      },
+      {
+        "support_mask": 1048594,
+        "syndrome": 1671
+      },
+      {
+        "support_mask": 2097170,
+        "syndrome": 2011
+      },
+      {
+        "support_mask": 4194322,
+        "syndrome": 1379
+      },
+      {
+        "support_mask": 98,
+        "syndrome": 98
+      },
+      {
+        "support_mask": 162,
+        "syndrome": 162
+      },
+      {
+        "support_mask": 290,
+        "syndrome": 290
+      },
+      {
+        "support_mask": 546,
+        "syndrome": 546
+      },
+      {
+        "support_mask": 1058,
+        "syndrome": 1058
+      },
+      {
+        "support_mask": 2082,
+        "syndrome": 705
+      },
+      {
+        "support_mask": 4130,
+        "syndrome": 1508
+      },
+      {
+        "support_mask": 8226,
+        "syndrome": 333
+      },
+      {
+        "support_mask": 16418,
+        "syndrome": 764
+      },
+      {
+        "support_mask": 32802,
+        "syndrome": 1438
+      },
+      {
+        "support_mask": 65570,
+        "syndrome": 441
+      },
+      {
+        "support_mask": 131106,
+        "syndrome": 788
+      },
+      {
+        "support_mask": 262178,
+        "syndrome": 1614
+      },
+      {
+        "support_mask": 524322,
+        "syndrome": 1561
+      },
+      {
+        "support_mask": 1048610,
+        "syndrome": 1719
+      },
+      {
+        "support_mask": 2097186,
+        "syndrome": 2027
+      },
+      {
+        "support_mask": 4194338,
+        "syndrome": 1363
+      },
+      {
+        "support_mask": 194,
+        "syndrome": 194
+      },
+      {
+        "support_mask": 322,
+        "syndrome": 322
+      },
+      {
+        "support_mask": 578,
+        "syndrome": 578
+      },
+      {
+        "support_mask": 1090,
+        "syndrome": 1090
+      },
+      {
+        "support_mask": 2114,
+        "syndrome": 673
+      },
+      {
+        "support_mask": 4162,
+        "syndrome": 1412
+      },
+      {
+        "support_mask": 8258,
+        "syndrome": 301
+      },
+      {
+        "support_mask": 16450,
+        "syndrome": 668
+      },
+      {
+        "support_mask": 32834,
+        "syndrome": 1534
+      },
+      {
+        "support_mask": 65602,
+        "syndrome": 473
+      },
+      {
+        "support_mask": 131138,
+        "syndrome": 884
+      },
+      {
+        "support_mask": 262210,
+        "syndrome": 1582
+      },
+      {
+        "support_mask": 524354,
+        "syndrome": 1657
+      },
+      {
+        "support_mask": 1048642,
+        "syndrome": 1751
+      },
+      {
+        "support_mask": 2097218,
+        "syndrome": 1931
+      },
+      {
+        "support_mask": 4194370,
+        "syndrome": 1331
+      },
+      {
+        "support_mask": 386,
+        "syndrome": 386
+      },
+      {
+        "support_mask": 642,
+        "syndrome": 642
+      },
+      {
+        "support_mask": 1154,
+        "syndrome": 1154
+      },
+      {
+        "support_mask": 2178,
+        "syndrome": 609
+      },
+      {
+        "support_mask": 4226,
+        "syndrome": 1348
+      },
+      {
+        "support_mask": 8322,
+        "syndrome": 493
+      },
+      {
+        "support_mask": 16514,
+        "syndrome": 604
+      },
+      {
+        "support_mask": 32898,
+        "syndrome": 1342
+      },
+      {
+        "support_mask": 65666,
+        "syndrome": 281
+      },
+      {
+        "support_mask": 131202,
+        "syndrome": 948
+      },
+      {
+        "support_mask": 262274,
+        "syndrome": 1774
+      },
+      {
+        "support_mask": 524418,
+        "syndrome": 1721
+      },
+      {
+        "support_mask": 1048706,
+        "syndrome": 1559
+      },
+      {
+        "support_mask": 2097282,
+        "syndrome": 1867
+      },
+      {
+        "support_mask": 4194434,
+        "syndrome": 1523
+      },
+      {
+        "support_mask": 770,
+        "syndrome": 770
+      },
+      {
+        "support_mask": 1282,
+        "syndrome": 1282
+      },
+      {
+        "support_mask": 2306,
+        "syndrome": 993
+      },
+      {
+        "support_mask": 4354,
+        "syndrome": 1220
+      },
+      {
+        "support_mask": 8450,
+        "syndrome": 109
+      },
+      {
+        "support_mask": 16642,
+        "syndrome": 988
+      },
+      {
+        "support_mask": 33026,
+        "syndrome": 1214
+      },
+      {
+        "support_mask": 65794,
+        "syndrome": 153
+      },
+      {
+        "support_mask": 131330,
+        "syndrome": 564
+      },
+      {
+        "support_mask": 262402,
+        "syndrome": 1902
+      },
+      {
+        "support_mask": 524546,
+        "syndrome": 1849
+      },
+      {
+        "support_mask": 1048834,
+        "syndrome": 1943
+      },
+      {
+        "support_mask": 2097410,
+        "syndrome": 1739
+      },
+      {
+        "support_mask": 4194562,
+        "syndrome": 1139
+      },
+      {
+        "support_mask": 1538,
+        "syndrome": 1538
+      },
+      {
+        "support_mask": 2562,
+        "syndrome": 225
+      },
+      {
+        "support_mask": 4610,
+        "syndrome": 1988
+      },
+      {
+        "support_mask": 8706,
+        "syndrome": 877
+      },
+      {
+        "support_mask": 16898,
+        "syndrome": 220
+      },
+      {
+        "support_mask": 33282,
+        "syndrome": 1982
+      },
+      {
+        "support_mask": 66050,
+        "syndrome": 921
+      },
+      {
+        "support_mask": 131586,
+        "syndrome": 308
+      },
+      {
+        "support_mask": 262658,
+        "syndrome": 1134
+      },
+      {
+        "support_mask": 524802,
+        "syndrome": 1081
+      },
+      {
+        "support_mask": 1049090,
+        "syndrome": 1175
+      },
+      {
+        "support_mask": 2097666,
+        "syndrome": 1483
+      },
+      {
+        "support_mask": 4194818,
+        "syndrome": 1907
+      },
+      {
+        "support_mask": 3074,
+        "syndrome": 1761
+      },
+      {
+        "support_mask": 5122,
+        "syndrome": 452
+      },
+      {
+        "support_mask": 9218,
+        "syndrome": 1389
+      },
+      {
+        "support_mask": 17410,
+        "syndrome": 1756
+      },
+      {
+        "support_mask": 33794,
+        "syndrome": 446
+      },
+      {
+        "support_mask": 66562,
+        "syndrome": 1433
+      },
+      {
+        "support_mask": 132098,
+        "syndrome": 1844
+      },
+      {
+        "support_mask": 263170,
+        "syndrome": 622
+      },
+      {
+        "support_mask": 525314,
+        "syndrome": 569
+      },
+      {
+        "support_mask": 1049602,
+        "syndrome": 663
+      },
+      {
+        "support_mask": 2098178,
+        "syndrome": 971
+      },
+      {
+        "support_mask": 4195330,
+        "syndrome": 371
+      },
+      {
+        "support_mask": 6146,
+        "syndrome": 1831
+      },
+      {
+        "support_mask": 10242,
+        "syndrome": 910
+      },
+      {
+        "support_mask": 18434,
+        "syndrome": 63
+      },
+      {
+        "support_mask": 34818,
+        "syndrome": 1885
+      },
+      {
+        "support_mask": 67586,
+        "syndrome": 890
+      },
+      {
+        "support_mask": 133122,
+        "syndrome": 471
+      },
+      {
+        "support_mask": 264194,
+        "syndrome": 1165
+      },
+      {
+        "support_mask": 526338,
+        "syndrome": 1242
+      },
+      {
+        "support_mask": 1050626,
+        "syndrome": 1140
+      },
+      {
+        "support_mask": 2099202,
+        "syndrome": 1320
+      },
+      {
+        "support_mask": 4196354,
+        "syndrome": 1936
+      },
+      {
+        "support_mask": 12290,
+        "syndrome": 1195
+      },
+      {
+        "support_mask": 20482,
+        "syndrome": 1818
+      },
+      {
+        "support_mask": 36866,
+        "syndrome": 120
+      },
+      {
+        "support_mask": 69634,
+        "syndrome": 1119
+      },
+      {
+        "support_mask": 135170,
+        "syndrome": 1778
+      },
+      {
+        "support_mask": 266242,
+        "syndrome": 936
+      },
+      {
+        "support_mask": 528386,
+        "syndrome": 1023
+      },
+      {
+        "support_mask": 1052674,
+        "syndrome": 849
+      },
+      {
+        "support_mask": 2101250,
+        "syndrome": 525
+      },
+      {
+        "support_mask": 4198402,
+        "syndrome": 181
+      },
+      {
+        "support_mask": 24578,
+        "syndrome": 947
+      },
+      {
+        "support_mask": 40962,
+        "syndrome": 1233
+      },
+      {
+        "support_mask": 73730,
+        "syndrome": 246
+      },
+      {
+        "support_mask": 139266,
+        "syndrome": 603
+      },
+      {
+        "support_mask": 270338,
+        "syndrome": 1793
+      },
+      {
+        "support_mask": 532482,
+        "syndrome": 1878
+      },
+      {
+        "support_mask": 1056770,
+        "syndrome": 2040
+      },
+      {
+        "support_mask": 2105346,
+        "syndrome": 1700
+      },
+      {
+        "support_mask": 4202498,
+        "syndrome": 1052
+      },
+      {
+        "support_mask": 49154,
+        "syndrome": 1888
+      },
+      {
+        "support_mask": 81922,
+        "syndrome": 839
+      },
+      {
+        "support_mask": 147458,
+        "syndrome": 490
+      },
+      {
+        "support_mask": 278530,
+        "syndrome": 1200
+      },
+      {
+        "support_mask": 540674,
+        "syndrome": 1255
+      },
+      {
+        "support_mask": 1064962,
+        "syndrome": 1097
+      },
+      {
+        "support_mask": 2113538,
+        "syndrome": 1301
+      },
+      {
+        "support_mask": 4210690,
+        "syndrome": 1965
+      },
+      {
+        "support_mask": 98306,
+        "syndrome": 1061
+      },
+      {
+        "support_mask": 163842,
+        "syndrome": 1672
+      },
+      {
+        "support_mask": 294914,
+        "syndrome": 978
+      },
+      {
+        "support_mask": 557058,
+        "syndrome": 901
+      },
+      {
+        "support_mask": 1081346,
+        "syndrome": 811
+      },
+      {
+        "support_mask": 2129922,
+        "syndrome": 631
+      },
+      {
+        "support_mask": 4227074,
+        "syndrome": 207
+      },
+      {
+        "support_mask": 196610,
+        "syndrome": 687
+      },
+      {
+        "support_mask": 327682,
+        "syndrome": 2037
+      },
+      {
+        "support_mask": 589826,
+        "syndrome": 1954
+      },
+      {
+        "support_mask": 1114114,
+        "syndrome": 1804
+      },
+      {
+        "support_mask": 2162690,
+        "syndrome": 1616
+      },
+      {
+        "support_mask": 4259842,
+        "syndrome": 1256
+      },
+      {
+        "support_mask": 393218,
+        "syndrome": 1368
+      },
+      {
+        "support_mask": 655362,
+        "syndrome": 1295
+      },
+      {
+        "support_mask": 1179650,
+        "syndrome": 1441
+      },
+      {
+        "support_mask": 2228226,
+        "syndrome": 1277
+      },
+      {
+        "support_mask": 4325378,
+        "syndrome": 1605
+      },
+      {
+        "support_mask": 786434,
+        "syndrome": 85
+      },
+      {
+        "support_mask": 1310722,
+        "syndrome": 251
+      },
+      {
+        "support_mask": 2359298,
+        "syndrome": 423
+      },
+      {
+        "support_mask": 4456450,
+        "syndrome": 799
+      },
+      {
+        "support_mask": 1572866,
+        "syndrome": 172
+      },
+      {
+        "support_mask": 2621442,
+        "syndrome": 496
+      },
+      {
+        "support_mask": 4718594,
+        "syndrome": 840
+      },
+      {
+        "support_mask": 3145730,
+        "syndrome": 350
+      },
+      {
+        "support_mask": 5242882,
+        "syndrome": 998
+      },
+      {
+        "support_mask": 6291458,
+        "syndrome": 698
+      },
+      {
+        "support_mask": 28,
+        "syndrome": 28
+      },
+      {
+        "support_mask": 44,
+        "syndrome": 44
+      },
+      {
+        "support_mask": 76,
+        "syndrome": 76
+      },
+      {
+        "support_mask": 140,
+        "syndrome": 140
+      },
+      {
+        "support_mask": 268,
+        "syndrome": 268
+      },
+      {
+        "support_mask": 524,
+        "syndrome": 524
+      },
+      {
+        "support_mask": 1036,
+        "syndrome": 1036
+      },
+      {
+        "support_mask": 2060,
+        "syndrome": 751
+      },
+      {
+        "support_mask": 4108,
+        "syndrome": 1482
+      },
+      {
+        "support_mask": 8204,
+        "syndrome": 355
+      },
+      {
+        "support_mask": 16396,
+        "syndrome": 722
+      },
+      {
+        "support_mask": 32780,
+        "syndrome": 1456
+      },
+      {
+        "support_mask": 65548,
+        "syndrome": 407
+      },
+      {
+        "support_mask": 131084,
+        "syndrome": 826
+      },
+      {
+        "support_mask": 262156,
+        "syndrome": 1632
+      },
+      {
+        "support_mask": 524300,
+        "syndrome": 1591
+      },
+      {
+        "support_mask": 1048588,
+        "syndrome": 1689
+      },
+      {
+        "support_mask": 2097164,
+        "syndrome": 1989
+      },
+      {
+        "support_mask": 4194316,
+        "syndrome": 1405
+      },
+      {
+        "support_mask": 52,
+        "syndrome": 52
+      },
+      {
+        "support_mask": 84,
+        "syndrome": 84
+      },
+      {
+        "support_mask": 148,
+        "syndrome": 148
+      },
+      {
+        "support_mask": 276,
+        "syndrome": 276
+      },
+      {
+        "support_mask": 532,
+        "syndrome": 532
+      },
+      {
+        "support_mask": 1044,
+        "syndrome": 1044
+      },
+      {
+        "support_mask": 2068,
+        "syndrome": 759
+      },
+      {
+        "support_mask": 4116,
+        "syndrome": 1490
+      },
+      {
+        "support_mask": 8212,
+        "syndrome": 379
+      },
+      {
+        "support_mask": 16404,
+        "syndrome": 714
+      },
+      {
+        "support_mask": 32788,
+        "syndrome": 1448
+      },
+      {
+        "support_mask": 65556,
+        "syndrome": 399
+      },
+      {
+        "support_mask": 131092,
+        "syndrome": 802
+      },
+      {
+        "support_mask": 262164,
+        "syndrome": 1656
+      },
+      {
+        "support_mask": 524308,
+        "syndrome": 1583
+      },
+      {
+        "support_mask": 1048596,
+        "syndrome": 1665
+      },
+      {
+        "support_mask": 2097172,
+        "syndrome": 2013
+      },
+      {
+        "support_mask": 4194324,
+        "syndrome": 1381
+      },
+      {
+        "support_mask": 100,
+        "syndrome": 100
+      },
+      {
+        "support_mask": 164,
+        "syndrome": 164
+      },
+      {
+        "support_mask": 292,
+        "syndrome": 292
+      },
+      {
+        "support_mask": 548,
+        "syndrome": 548
+      },
+      {
+        "support_mask": 1060,
+        "syndrome": 1060
+      },
+      {
+        "support_mask": 2084,
+        "syndrome": 711
+      },
+      {
+        "support_mask": 4132,
+        "syndrome": 1506
+      },
+      {
+        "support_mask": 8228,
+        "syndrome": 331
+      },
+      {
+        "support_mask": 16420,
+        "syndrome": 762
+      },
+      {
+        "support_mask": 32804,
+        "syndrome": 1432
+      },
+      {
+        "support_mask": 65572,
+        "syndrome": 447
+      },
+      {
+        "support_mask": 131108,
+        "syndrome": 786
+      },
+      {
+        "support_mask": 262180,
+        "syndrome": 1608
+      },
+      {
+        "support_mask": 524324,
+        "syndrome": 1567
+      },
+      {
+        "support_mask": 1048612,
+        "syndrome": 1713
+      },
+      {
+        "support_mask": 2097188,
+        "syndrome": 2029
+      },
+      {
+        "support_mask": 4194340,
+        "syndrome": 1365
+      },
+      {
+        "support_mask": 196,
+        "syndrome": 196
+      },
+      {
+        "support_mask": 324,
+        "syndrome": 324
+      },
+      {
+        "support_mask": 580,
+        "syndrome": 580
+      },
+      {
+        "support_mask": 1092,
+        "syndrome": 1092
+      },
+      {
+        "support_mask": 2116,
+        "syndrome": 679
+      },
+      {
+        "support_mask": 4164,
+        "syndrome": 1410
+      },
+      {
+        "support_mask": 8260,
+        "syndrome": 299
+      },
+      {
+        "support_mask": 16452,
+        "syndrome": 666
+      },
+      {
+        "support_mask": 32836,
+        "syndrome": 1528
+      },
+      {
+        "support_mask": 65604,
+        "syndrome": 479
+      },
+      {
+        "support_mask": 131140,
+        "syndrome": 882
+      },
+      {
+        "support_mask": 262212,
+        "syndrome": 1576
+      },
+      {
+        "support_mask": 524356,
+        "syndrome": 1663
+      },
+      {
+        "support_mask": 1048644,
+        "syndrome": 1745
+      },
+      {
+        "support_mask": 2097220,
+        "syndrome": 1933
+      },
+      {
+        "support_mask": 4194372,
+        "syndrome": 1333
+      },
+      {
+        "support_mask": 388,
+        "syndrome": 388
+      },
+      {
+        "support_mask": 644,
+        "syndrome": 644
+      },
+      {
+        "support_mask": 1156,
+        "syndrome": 1156
+      },
+      {
+        "support_mask": 2180,
+        "syndrome": 615
+      },
+      {
+        "support_mask": 4228,
+        "syndrome": 1346
+      },
+      {
+        "support_mask": 8324,
+        "syndrome": 491
+      },
+      {
+        "support_mask": 16516,
+        "syndrome": 602
+      },
+      {
+        "support_mask": 32900,
+        "syndrome": 1336
+      },
+      {
+        "support_mask": 65668,
+        "syndrome": 287
+      },
+      {
+        "support_mask": 131204,
+        "syndrome": 946
+      },
+      {
+        "support_mask": 262276,
+        "syndrome": 1768
+      },
+      {
+        "support_mask": 524420,
+        "syndrome": 1727
+      },
+      {
+        "support_mask": 1048708,
+        "syndrome": 1553
+      },
+      {
+        "support_mask": 2097284,
+        "syndrome": 1869
+      },
+      {
+        "support_mask": 4194436,
+        "syndrome": 1525
+      },
+      {
+        "support_mask": 772,
+        "syndrome": 772
+      },
+      {
+        "support_mask": 1284,
+        "syndrome": 1284
+      },
+      {
+        "support_mask": 2308,
+        "syndrome": 999
+      },
+      {
+        "support_mask": 4356,
+        "syndrome": 1218
+      },
+      {
+        "support_mask": 8452,
+        "syndrome": 107
+      },
+      {
+        "support_mask": 16644,
+        "syndrome": 986
+      },
+      {
+        "support_mask": 33028,
+        "syndrome": 1208
+      },
+      {
+        "support_mask": 65796,
+        "syndrome": 159
+      },
+      {
+        "support_mask": 131332,
+        "syndrome": 562
+      },
+      {
+        "support_mask": 262404,
+        "syndrome": 1896
+      },
+      {
+        "support_mask": 524548,
+        "syndrome": 1855
+      },
+      {
+        "support_mask": 1048836,
+        "syndrome": 1937
+      },
+      {
+        "support_mask": 2097412,
+        "syndrome": 1741
+      },
+      {
+        "support_mask": 4194564,
+        "syndrome": 1141
+      },
+      {
+        "support_mask": 1540,
+        "syndrome": 1540
+      },
+      {
+        "support_mask": 2564,
+        "syndrome": 231
+      },
+      {
+        "support_mask": 4612,
+        "syndrome": 1986
+      },
+      {
+        "support_mask": 8708,
+        "syndrome": 875
+      },
+      {
+        "support_mask": 16900,
+        "syndrome": 218
+      },
+      {
+        "support_mask": 33284,
+        "syndrome": 1976
+      },
+      {
+        "support_mask": 66052,
+        "syndrome": 927
+      },
+      {
+        "support_mask": 131588,
+        "syndrome": 306
+      },
+      {
+        "support_mask": 262660,
+        "syndrome": 1128
+      },
+      {
+        "support_mask": 524804,
+        "syndrome": 1087
+      },
+      {
+        "support_mask": 1049092,
+        "syndrome": 1169
+      },
+      {
+        "support_mask": 2097668,
+        "syndrome": 1485
+      },
+      {
+        "support_mask": 4194820,
+        "syndrome": 1909
+      },
+      {
+        "support_mask": 3076,
+        "syndrome": 1767
+      },
+      {
+        "support_mask": 5124,
+        "syndrome": 450
+      },
+      {
+        "support_mask": 9220,
+        "syndrome": 1387
+      },
+      {
+        "support_mask": 17412,
+        "syndrome": 1754
+      },
+      {
+        "support_mask": 33796,
+        "syndrome": 440
+      },
+      {
+        "support_mask": 66564,
+        "syndrome": 1439
+      },
+      {
+        "support_mask": 132100,
+        "syndrome": 1842
+      },
+      {
+        "support_mask": 263172,
+        "syndrome": 616
+      },
+      {
+        "support_mask": 525316,
+        "syndrome": 575
+      },
+      {
+        "support_mask": 1049604,
+        "syndrome": 657
+      },
+      {
+        "support_mask": 2098180,
+        "syndrome": 973
+      },
+      {
+        "support_mask": 4195332,
+        "syndrome": 373
+      },
+      {
+        "support_mask": 6148,
+        "syndrome": 1825
+      },
+      {
+        "support_mask": 10244,
+        "syndrome": 904
+      },
+      {
+        "support_mask": 18436,
+        "syndrome": 57
+      },
+      {
+        "support_mask": 34820,
+        "syndrome": 1883
+      },
+      {
+        "support_mask": 67588,
+        "syndrome": 892
+      },
+      {
+        "support_mask": 133124,
+        "syndrome": 465
+      },
+      {
+        "support_mask": 264196,
+        "syndrome": 1163
+      },
+      {
+        "support_mask": 526340,
+        "syndrome": 1244
+      },
+      {
+        "support_mask": 1050628,
+        "syndrome": 1138
+      },
+      {
+        "support_mask": 2099204,
+        "syndrome": 1326
+      },
+      {
+        "support_mask": 4196356,
+        "syndrome": 1942
+      },
+      {
+        "support_mask": 12292,
+        "syndrome": 1197
+      },
+      {
+        "support_mask": 20484,
+        "syndrome": 1820
+      },
+      {
+        "support_mask": 36868,
+        "syndrome": 126
+      },
+      {
+        "support_mask": 69636,
+        "syndrome": 1113
+      },
+      {
+        "support_mask": 135172,
+        "syndrome": 1780
+      },
+      {
+        "support_mask": 266244,
+        "syndrome": 942
+      },
+      {
+        "support_mask": 528388,
+        "syndrome": 1017
+      },
+      {
+        "support_mask": 1052676,
+        "syndrome": 855
+      },
+      {
+        "support_mask": 2101252,
+        "syndrome": 523
+      },
+      {
+        "support_mask": 4198404,
+        "syndrome": 179
+      },
+      {
+        "support_mask": 24580,
+        "syndrome": 949
+      },
+      {
+        "support_mask": 40964,
+        "syndrome": 1239
+      },
+      {
+        "support_mask": 73732,
+        "syndrome": 240
+      },
+      {
+        "support_mask": 139268,
+        "syndrome": 605
+      },
+      {
+        "support_mask": 270340,
+        "syndrome": 1799
+      },
+      {
+        "support_mask": 532484,
+        "syndrome": 1872
+      },
+      {
+        "support_mask": 1056772,
+        "syndrome": 2046
+      },
+      {
+        "support_mask": 2105348,
+        "syndrome": 1698
+      },
+      {
+        "support_mask": 4202500,
+        "syndrome": 1050
+      },
+      {
+        "support_mask": 49156,
+        "syndrome": 1894
+      },
+      {
+        "support_mask": 81924,
+        "syndrome": 833
+      },
+      {
+        "support_mask": 147460,
+        "syndrome": 492
+      },
+      {
+        "support_mask": 278532,
+        "syndrome": 1206
+      },
+      {
+        "support_mask": 540676,
+        "syndrome": 1249
+      },
+      {
+        "support_mask": 1064964,
+        "syndrome": 1103
+      },
+      {
+        "support_mask": 2113540,
+        "syndrome": 1299
+      },
+      {
+        "support_mask": 4210692,
+        "syndrome": 1963
+      },
+      {
+        "support_mask": 98308,
+        "syndrome": 1059
+      },
+      {
+        "support_mask": 163844,
+        "syndrome": 1678
+      },
+      {
+        "support_mask": 294916,
+        "syndrome": 980
+      },
+      {
+        "support_mask": 557060,
+        "syndrome": 899
+      },
+      {
+        "support_mask": 1081348,
+        "syndrome": 813
+      },
+      {
+        "support_mask": 2129924,
+        "syndrome": 625
+      },
+      {
+        "support_mask": 4227076,
+        "syndrome": 201
+      },
+      {
+        "support_mask": 196612,
+        "syndrome": 681
+      },
+      {
+        "support_mask": 327684,
+        "syndrome": 2035
+      },
+      {
+        "support_mask": 589828,
+        "syndrome": 1956
+      },
+      {
+        "support_mask": 1114116,
+        "syndrome": 1802
+      },
+      {
+        "support_mask": 2162692,
+        "syndrome": 1622
+      },
+      {
+        "support_mask": 4259844,
+        "syndrome": 1262
+      },
+      {
+        "support_mask": 393220,
+        "syndrome": 1374
+      },
+      {
+        "support_mask": 655364,
+        "syndrome": 1289
+      },
+      {
+        "support_mask": 1179652,
+        "syndrome": 1447
+      },
+      {
+        "support_mask": 2228228,
+        "syndrome": 1275
+      },
+      {
+        "support_mask": 4325380,
+        "syndrome": 1603
+      },
+      {
+        "support_mask": 786436,
+        "syndrome": 83
+      },
+      {
+        "support_mask": 1310724,
+        "syndrome": 253
+      },
+      {
+        "support_mask": 2359300,
+        "syndrome": 417
+      },
+      {
+        "support_mask": 4456452,
+        "syndrome": 793
+      },
+      {
+        "support_mask": 1572868,
+        "syndrome": 170
+      },
+      {
+        "support_mask": 2621444,
+        "syndrome": 502
+      },
+      {
+        "support_mask": 4718596,
+        "syndrome": 846
+      },
+      {
+        "support_mask": 3145732,
+        "syndrome": 344
+      },
+      {
+        "support_mask": 5242884,
+        "syndrome": 992
+      },
+      {
+        "support_mask": 6291460,
+        "syndrome": 700
+      },
+      {
+        "support_mask": 56,
+        "syndrome": 56
+      },
+      {
+        "support_mask": 88,
+        "syndrome": 88
+      },
+      {
+        "support_mask": 152,
+        "syndrome": 152
+      },
+      {
+        "support_mask": 280,
+        "syndrome": 280
+      },
+      {
+        "support_mask": 536,
+        "syndrome": 536
+      },
+      {
+        "support_mask": 1048,
+        "syndrome": 1048
+      },
+      {
+        "support_mask": 2072,
+        "syndrome": 763
+      },
+      {
+        "support_mask": 4120,
+        "syndrome": 1502
+      },
+      {
+        "support_mask": 8216,
+        "syndrome": 375
+      },
+      {
+        "support_mask": 16408,
+        "syndrome": 710
+      },
+      {
+        "support_mask": 32792,
+        "syndrome": 1444
+      },
+      {
+        "support_mask": 65560,
+        "syndrome": 387
+      },
+      {
+        "support_mask": 131096,
+        "syndrome": 814
+      },
+      {
+        "support_mask": 262168,
+        "syndrome": 1652
+      },
+      {
+        "support_mask": 524312,
+        "syndrome": 1571
+      },
+      {
+        "support_mask": 1048600,
+        "syndrome": 1677
+      },
+      {
+        "support_mask": 2097176,
+        "syndrome": 2001
+      },
+      {
+        "support_mask": 4194328,
+        "syndrome": 1385
+      },
+      {
+        "support_mask": 104,
+        "syndrome": 104
+      },
+      {
+        "support_mask": 168,
+        "syndrome": 168
+      },
+      {
+        "support_mask": 296,
+        "syndrome": 296
+      },
+      {
+        "support_mask": 552,
+        "syndrome": 552
+      },
+      {
+        "support_mask": 1064,
+        "syndrome": 1064
+      },
+      {
+        "support_mask": 2088,
+        "syndrome": 715
+      },
+      {
+        "support_mask": 4136,
+        "syndrome": 1518
+      },
+      {
+        "support_mask": 8232,
+        "syndrome": 327
+      },
+      {
+        "support_mask": 16424,
+        "syndrome": 758
+      },
+      {
+        "support_mask": 32808,
+        "syndrome": 1428
+      },
+      {
+        "support_mask": 65576,
+        "syndrome": 435
+      },
+      {
+        "support_mask": 131112,
+        "syndrome": 798
+      },
+      {
+        "support_mask": 262184,
+        "syndrome": 1604
+      },
+      {
+        "support_mask": 524328,
+        "syndrome": 1555
+      },
+      {
+        "support_mask": 1048616,
+        "syndrome": 1725
+      },
+      {
+        "support_mask": 2097192,
+        "syndrome": 2017
+      },
+      {
+        "support_mask": 4194344,
+        "syndrome": 1369
+      },
+      {
+        "support_mask": 200,
+        "syndrome": 200
+      },
+      {
+        "support_mask": 328,
+        "syndrome": 328
+      },
+      {
+        "support_mask": 584,
+        "syndrome": 584
+      },
+      {
+        "support_mask": 1096,
+        "syndrome": 1096
+      },
+      {
+        "support_mask": 2120,
+        "syndrome": 683
+      },
+      {
+        "support_mask": 4168,
+        "syndrome": 1422
+      },
+      {
+        "support_mask": 8264,
+        "syndrome": 295
+      },
+      {
+        "support_mask": 16456,
+        "syndrome": 662
+      },
+      {
+        "support_mask": 32840,
+        "syndrome": 1524
+      },
+      {
+        "support_mask": 65608,
+        "syndrome": 467
+      },
+      {
+        "support_mask": 131144,
+        "syndrome": 894
+      },
+      {
+        "support_mask": 262216,
+        "syndrome": 1572
+      },
+      {
+        "support_mask": 524360,
+        "syndrome": 1651
+      },
+      {
+        "support_mask": 1048648,
+        "syndrome": 1757
+      },
+      {
+        "support_mask": 2097224,
+        "syndrome": 1921
+      },
+      {
+        "support_mask": 4194376,
+        "syndrome": 1337
+      },
+      {
+        "support_mask": 392,
+        "syndrome": 392
+      },
+      {
+        "support_mask": 648,
+        "syndrome": 648
+      },
+      {
+        "support_mask": 1160,
+        "syndrome": 1160
+      },
+      {
+        "support_mask": 2184,
+        "syndrome": 619
+      },
+      {
+        "support_mask": 4232,
+        "syndrome": 1358
+      },
+      {
+        "support_mask": 8328,
+        "syndrome": 487
+      },
+      {
+        "support_mask": 16520,
+        "syndrome": 598
+      },
+      {
+        "support_mask": 32904,
+        "syndrome": 1332
+      },
+      {
+        "support_mask": 65672,
+        "syndrome": 275
+      },
+      {
+        "support_mask": 131208,
+        "syndrome": 958
+      },
+      {
+        "support_mask": 262280,
+        "syndrome": 1764
+      },
+      {
+        "support_mask": 524424,
+        "syndrome": 1715
+      },
+      {
+        "support_mask": 1048712,
+        "syndrome": 1565
+      },
+      {
+        "support_mask": 2097288,
+        "syndrome": 1857
+      },
+      {
+        "support_mask": 4194440,
+        "syndrome": 1529
+      },
+      {
+        "support_mask": 776,
+        "syndrome": 776
+      },
+      {
+        "support_mask": 1288,
+        "syndrome": 1288
+      },
+      {
+        "support_mask": 2312,
+        "syndrome": 1003
+      },
+      {
+        "support_mask": 4360,
+        "syndrome": 1230
+      },
+      {
+        "support_mask": 8456,
+        "syndrome": 103
+      },
+      {
+        "support_mask": 16648,
+        "syndrome": 982
+      },
+      {
+        "support_mask": 33032,
+        "syndrome": 1204
+      },
+      {
+        "support_mask": 65800,
+        "syndrome": 147
+      },
+      {
+        "support_mask": 131336,
+        "syndrome": 574
+      },
+      {
+        "support_mask": 262408,
+        "syndrome": 1892
+      },
+      {
+        "support_mask": 524552,
+        "syndrome": 1843
+      },
+      {
+        "support_mask": 1048840,
+        "syndrome": 1949
+      },
+      {
+        "support_mask": 2097416,
+        "syndrome": 1729
+      },
+      {
+        "support_mask": 4194568,
+        "syndrome": 1145
+      },
+      {
+        "support_mask": 1544,
+        "syndrome": 1544
+      },
+      {
+        "support_mask": 2568,
+        "syndrome": 235
+      },
+      {
+        "support_mask": 4616,
+        "syndrome": 1998
+      },
+      {
+        "support_mask": 8712,
+        "syndrome": 871
+      },
+      {
+        "support_mask": 16904,
+        "syndrome": 214
+      },
+      {
+        "support_mask": 33288,
+        "syndrome": 1972
+      },
+      {
+        "support_mask": 66056,
+        "syndrome": 915
+      },
+      {
+        "support_mask": 131592,
+        "syndrome": 318
+      },
+      {
+        "support_mask": 262664,
+        "syndrome": 1124
+      },
+      {
+        "support_mask": 524808,
+        "syndrome": 1075
+      },
+      {
+        "support_mask": 1049096,
+        "syndrome": 1181
+      },
+      {
+        "support_mask": 2097672,
+        "syndrome": 1473
+      },
+      {
+        "support_mask": 4194824,
+        "syndrome": 1913
+      },
+      {
+        "support_mask": 3080,
+        "syndrome": 1771
+      },
+      {
+        "support_mask": 5128,
+        "syndrome": 462
+      },
+      {
+        "support_mask": 9224,
+        "syndrome": 1383
+      },
+      {
+        "support_mask": 17416,
+        "syndrome": 1750
+      },
+      {
+        "support_mask": 33800,
+        "syndrome": 436
+      },
+      {
+        "support_mask": 66568,
+        "syndrome": 1427
+      },
+      {
+        "support_mask": 132104,
+        "syndrome": 1854
+      },
+      {
+        "support_mask": 263176,
+        "syndrome": 612
+      },
+      {
+        "support_mask": 525320,
+        "syndrome": 563
+      },
+      {
+        "support_mask": 1049608,
+        "syndrome": 669
+      },
+      {
+        "support_mask": 2098184,
+        "syndrome": 961
+      },
+      {
+        "support_mask": 4195336,
+        "syndrome": 377
+      },
+      {
+        "support_mask": 6152,
+        "syndrome": 1837
+      },
+      {
+        "support_mask": 10248,
+        "syndrome": 900
+      },
+      {
+        "support_mask": 18440,
+        "syndrome": 53
+      },
+      {
+        "support_mask": 34824,
+        "syndrome": 1879
+      },
+      {
+        "support_mask": 67592,
+        "syndrome": 880
+      },
+      {
+        "support_mask": 133128,
+        "syndrome": 477
+      },
+      {
+        "support_mask": 264200,
+        "syndrome": 1159
+      },
+      {
+        "support_mask": 526344,
+        "syndrome": 1232
+      },
+      {
+        "support_mask": 1050632,
+        "syndrome": 1150
+      },
+      {
+        "support_mask": 2099208,
+        "syndrome": 1314
+      },
+      {
+        "support_mask": 4196360,
+        "syndrome": 1946
+      },
+      {
+        "support_mask": 12296,
+        "syndrome": 1185
+      },
+      {
+        "support_mask": 20488,
+        "syndrome": 1808
+      },
+      {
+        "support_mask": 36872,
+        "syndrome": 114
+      },
+      {
+        "support_mask": 69640,
+        "syndrome": 1109
+      },
+      {
+        "support_mask": 135176,
+        "syndrome": 1784
+      },
+      {
+        "support_mask": 266248,
+        "syndrome": 930
+      },
+      {
+        "support_mask": 528392,
+        "syndrome": 1013
+      },
+      {
+        "support_mask": 1052680,
+        "syndrome": 859
+      },
+      {
+        "support_mask": 2101256,
+        "syndrome": 519
+      },
+      {
+        "support_mask": 4198408,
+        "syndrome": 191
+      },
+      {
+        "support_mask": 24584,
+        "syndrome": 953
+      },
+      {
+        "support_mask": 40968,
+        "syndrome": 1243
+      },
+      {
+        "support_mask": 73736,
+        "syndrome": 252
+      },
+      {
+        "support_mask": 139272,
+        "syndrome": 593
+      },
+      {
+        "support_mask": 270344,
+        "syndrome": 1803
+      },
+      {
+        "support_mask": 532488,
+        "syndrome": 1884
+      },
+      {
+        "support_mask": 1056776,
+        "syndrome": 2034
+      },
+      {
+        "support_mask": 2105352,
+        "syndrome": 1710
+      },
+      {
+        "support_mask": 4202504,
+        "syndrome": 1046
+      },
+      {
+        "support_mask": 49160,
+        "syndrome": 1898
+      },
+      {
+        "support_mask": 81928,
+        "syndrome": 845
+      },
+      {
+        "support_mask": 147464,
+        "syndrome": 480
+      },
+      {
+        "support_mask": 278536,
+        "syndrome": 1210
+      },
+      {
+        "support_mask": 540680,
+        "syndrome": 1261
+      },
+      {
+        "support_mask": 1064968,
+        "syndrome": 1091
+      },
+      {
+        "support_mask": 2113544,
+        "syndrome": 1311
+      },
+      {
+        "support_mask": 4210696,
+        "syndrome": 1959
+      },
+      {
+        "support_mask": 98312,
+        "syndrome": 1071
+      },
+      {
+        "support_mask": 163848,
+        "syndrome": 1666
+      },
+      {
+        "support_mask": 294920,
+        "syndrome": 984
+      },
+      {
+        "support_mask": 557064,
+        "syndrome": 911
+      },
+      {
+        "support_mask": 1081352,
+        "syndrome": 801
+      },
+      {
+        "support_mask": 2129928,
+        "syndrome": 637
+      },
+      {
+        "support_mask": 4227080,
+        "syndrome": 197
+      },
+      {
+        "support_mask": 196616,
+        "syndrome": 677
+      },
+      {
+        "support_mask": 327688,
+        "syndrome": 2047
+      },
+      {
+        "support_mask": 589832,
+        "syndrome": 1960
+      },
+      {
+        "support_mask": 1114120,
+        "syndrome": 1798
+      },
+      {
+        "support_mask": 2162696,
+        "syndrome": 1626
+      },
+      {
+        "support_mask": 4259848,
+        "syndrome": 1250
+      },
+      {
+        "support_mask": 393224,
+        "syndrome": 1362
+      },
+      {
+        "support_mask": 655368,
+        "syndrome": 1285
+      },
+      {
+        "support_mask": 1179656,
+        "syndrome": 1451
+      },
+      {
+        "support_mask": 2228232,
+        "syndrome": 1271
+      },
+      {
+        "support_mask": 4325384,
+        "syndrome": 1615
+      },
+      {
+        "support_mask": 786440,
+        "syndrome": 95
+      },
+      {
+        "support_mask": 1310728,
+        "syndrome": 241
+      },
+      {
+        "support_mask": 2359304,
+        "syndrome": 429
+      },
+      {
+        "support_mask": 4456456,
+        "syndrome": 789
+      },
+      {
+        "support_mask": 1572872,
+        "syndrome": 166
+      },
+      {
+        "support_mask": 2621448,
+        "syndrome": 506
+      },
+      {
+        "support_mask": 4718600,
+        "syndrome": 834
+      },
+      {
+        "support_mask": 3145736,
+        "syndrome": 340
+      },
+      {
+        "support_mask": 5242888,
+        "syndrome": 1004
+      },
+      {
+        "support_mask": 6291464,
+        "syndrome": 688
+      },
+      {
+        "support_mask": 112,
+        "syndrome": 112
+      },
+      {
+        "support_mask": 176,
+        "syndrome": 176
+      },
+      {
+        "support_mask": 304,
+        "syndrome": 304
+      },
+      {
+        "support_mask": 560,
+        "syndrome": 560
+      },
+      {
+        "support_mask": 1072,
+        "syndrome": 1072
+      },
+      {
+        "support_mask": 2096,
+        "syndrome": 723
+      },
+      {
+        "support_mask": 4144,
+        "syndrome": 1526
+      },
+      {
+        "support_mask": 8240,
+        "syndrome": 351
+      },
+      {
+        "support_mask": 16432,
+        "syndrome": 750
+      },
+      {
+        "support_mask": 32816,
+        "syndrome": 1420
+      },
+      {
+        "support_mask": 65584,
+        "syndrome": 427
+      },
+      {
+        "support_mask": 131120,
+        "syndrome": 774
+      },
+      {
+        "support_mask": 262192,
+        "syndrome": 1628
+      },
+      {
+        "support_mask": 524336,
+        "syndrome": 1547
+      },
+      {
+        "support_mask": 1048624,
+        "syndrome": 1701
+      },
+      {
+        "support_mask": 2097200,
+        "syndrome": 2041
+      },
+      {
+        "support_mask": 4194352,
+        "syndrome": 1345
+      },
+      {
+        "support_mask": 208,
+        "syndrome": 208
+      },
+      {
+        "support_mask": 336,
+        "syndrome": 336
+      },
+      {
+        "support_mask": 592,
+        "syndrome": 592
+      },
+      {
+        "support_mask": 1104,
+        "syndrome": 1104
+      },
+      {
+        "support_mask": 2128,
+        "syndrome": 691
+      },
+      {
+        "support_mask": 4176,
+        "syndrome": 1430
+      },
+      {
+        "support_mask": 8272,
+        "syndrome": 319
+      },
+      {
+        "support_mask": 16464,
+        "syndrome": 654
+      },
+      {
+        "support_mask": 32848,
+        "syndrome": 1516
+      },
+      {
+        "support_mask": 65616,
+        "syndrome": 459
+      },
+      {
+        "support_mask": 131152,
+        "syndrome": 870
+      },
+      {
+        "support_mask": 262224,
+        "syndrome": 1596
+      },
+      {
+        "support_mask": 524368,
+        "syndrome": 1643
+      },
+      {
+        "support_mask": 1048656,
+        "syndrome": 1733
+      },
+      {
+        "support_mask": 2097232,
+        "syndrome": 1945
+      },
+      {
+        "support_mask": 4194384,
+        "syndrome": 1313
+      },
+      {
+        "support_mask": 400,
+        "syndrome": 400
+      },
+      {
+        "support_mask": 656,
+        "syndrome": 656
+      },
+      {
+        "support_mask": 1168,
+        "syndrome": 1168
+      },
+      {
+        "support_mask": 2192,
+        "syndrome": 627
+      },
+      {
+        "support_mask": 4240,
+        "syndrome": 1366
+      },
+      {
+        "support_mask": 8336,
+        "syndrome": 511
+      },
+      {
+        "support_mask": 16528,
+        "syndrome": 590
+      },
+      {
+        "support_mask": 32912,
+        "syndrome": 1324
+      },
+      {
+        "support_mask": 65680,
+        "syndrome": 267
+      },
+      {
+        "support_mask": 131216,
+        "syndrome": 934
+      },
+      {
+        "support_mask": 262288,
+        "syndrome": 1788
+      },
+      {
+        "support_mask": 524432,
+        "syndrome": 1707
+      },
+      {
+        "support_mask": 1048720,
+        "syndrome": 1541
+      },
+      {
+        "support_mask": 2097296,
+        "syndrome": 1881
+      },
+      {
+        "support_mask": 4194448,
+        "syndrome": 1505
+      },
+      {
+        "support_mask": 784,
+        "syndrome": 784
+      },
+      {
+        "support_mask": 1296,
+        "syndrome": 1296
+      },
+      {
+        "support_mask": 2320,
+        "syndrome": 1011
+      },
+      {
+        "support_mask": 4368,
+        "syndrome": 1238
+      },
+      {
+        "support_mask": 8464,
+        "syndrome": 127
+      },
+      {
+        "support_mask": 16656,
+        "syndrome": 974
+      },
+      {
+        "support_mask": 33040,
+        "syndrome": 1196
+      },
+      {
+        "support_mask": 65808,
+        "syndrome": 139
+      },
+      {
+        "support_mask": 131344,
+        "syndrome": 550
+      },
+      {
+        "support_mask": 262416,
+        "syndrome": 1916
+      },
+      {
+        "support_mask": 524560,
+        "syndrome": 1835
+      },
+      {
+        "support_mask": 1048848,
+        "syndrome": 1925
+      },
+      {
+        "support_mask": 2097424,
+        "syndrome": 1753
+      },
+      {
+        "support_mask": 4194576,
+        "syndrome": 1121
+      },
+      {
+        "support_mask": 1552,
+        "syndrome": 1552
+      },
+      {
+        "support_mask": 2576,
+        "syndrome": 243
+      },
+      {
+        "support_mask": 4624,
+        "syndrome": 2006
+      },
+      {
+        "support_mask": 8720,
+        "syndrome": 895
+      },
+      {
+        "support_mask": 16912,
+        "syndrome": 206
+      },
+      {
+        "support_mask": 33296,
+        "syndrome": 1964
+      },
+      {
+        "support_mask": 66064,
+        "syndrome": 907
+      },
+      {
+        "support_mask": 131600,
+        "syndrome": 294
+      },
+      {
+        "support_mask": 262672,
+        "syndrome": 1148
+      },
+      {
+        "support_mask": 524816,
+        "syndrome": 1067
+      },
+      {
+        "support_mask": 1049104,
+        "syndrome": 1157
+      },
+      {
+        "support_mask": 2097680,
+        "syndrome": 1497
+      },
+      {
+        "support_mask": 4194832,
+        "syndrome": 1889
+      },
+      {
+        "support_mask": 3088,
+        "syndrome": 1779
+      },
+      {
+        "support_mask": 5136,
+        "syndrome": 470
+      },
+      {
+        "support_mask": 9232,
+        "syndrome": 1407
+      },
+      {
+        "support_mask": 17424,
+        "syndrome": 1742
+      },
+      {
+        "support_mask": 33808,
+        "syndrome": 428
+      },
+      {
+        "support_mask": 66576,
+        "syndrome": 1419
+      },
+      {
+        "support_mask": 132112,
+        "syndrome": 1830
+      },
+      {
+        "support_mask": 263184,
+        "syndrome": 636
+      },
+      {
+        "support_mask": 525328,
+        "syndrome": 555
+      },
+      {
+        "support_mask": 1049616,
+        "syndrome": 645
+      },
+      {
+        "support_mask": 2098192,
+        "syndrome": 985
+      },
+      {
+        "support_mask": 4195344,
+        "syndrome": 353
+      },
+      {
+        "support_mask": 6160,
+        "syndrome": 1845
+      },
+      {
+        "support_mask": 10256,
+        "syndrome": 924
+      },
+      {
+        "support_mask": 18448,
+        "syndrome": 45
+      },
+      {
+        "support_mask": 34832,
+        "syndrome": 1871
+      },
+      {
+        "support_mask": 67600,
+        "syndrome": 872
+      },
+      {
+        "support_mask": 133136,
+        "syndrome": 453
+      },
+      {
+        "support_mask": 264208,
+        "syndrome": 1183
+      },
+      {
+        "support_mask": 526352,
+        "syndrome": 1224
+      },
+      {
+        "support_mask": 1050640,
+        "syndrome": 1126
+      },
+      {
+        "support_mask": 2099216,
+        "syndrome": 1338
+      },
+      {
+        "support_mask": 4196368,
+        "syndrome": 1922
+      },
+      {
+        "support_mask": 12304,
+        "syndrome": 1209
+      },
+      {
+        "support_mask": 20496,
+        "syndrome": 1800
+      },
+      {
+        "support_mask": 36880,
+        "syndrome": 106
+      },
+      {
+        "support_mask": 69648,
+        "syndrome": 1101
+      },
+      {
+        "support_mask": 135184,
+        "syndrome": 1760
+      },
+      {
+        "support_mask": 266256,
+        "syndrome": 954
+      },
+      {
+        "support_mask": 528400,
+        "syndrome": 1005
+      },
+      {
+        "support_mask": 1052688,
+        "syndrome": 835
+      },
+      {
+        "support_mask": 2101264,
+        "syndrome": 543
+      },
+      {
+        "support_mask": 4198416,
+        "syndrome": 167
+      },
+      {
+        "support_mask": 24592,
+        "syndrome": 929
+      },
+      {
+        "support_mask": 40976,
+        "syndrome": 1219
+      },
+      {
+        "support_mask": 73744,
+        "syndrome": 228
+      },
+      {
+        "support_mask": 139280,
+        "syndrome": 585
+      },
+      {
+        "support_mask": 270352,
+        "syndrome": 1811
+      },
+      {
+        "support_mask": 532496,
+        "syndrome": 1860
+      },
+      {
+        "support_mask": 1056784,
+        "syndrome": 2026
+      },
+      {
+        "support_mask": 2105360,
+        "syndrome": 1718
+      },
+      {
+        "support_mask": 4202512,
+        "syndrome": 1038
+      },
+      {
+        "support_mask": 49168,
+        "syndrome": 1906
+      },
+      {
+        "support_mask": 81936,
+        "syndrome": 853
+      },
+      {
+        "support_mask": 147472,
+        "syndrome": 504
+      },
+      {
+        "support_mask": 278544,
+        "syndrome": 1186
+      },
+      {
+        "support_mask": 540688,
+        "syndrome": 1269
+      },
+      {
+        "support_mask": 1064976,
+        "syndrome": 1115
+      },
+      {
+        "support_mask": 2113552,
+        "syndrome": 1287
+      },
+      {
+        "support_mask": 4210704,
+        "syndrome": 1983
+      },
+      {
+        "support_mask": 98320,
+        "syndrome": 1079
+      },
+      {
+        "support_mask": 163856,
+        "syndrome": 1690
+      },
+      {
+        "support_mask": 294928,
+        "syndrome": 960
+      },
+      {
+        "support_mask": 557072,
+        "syndrome": 919
+      },
+      {
+        "support_mask": 1081360,
+        "syndrome": 825
+      },
+      {
+        "support_mask": 2129936,
+        "syndrome": 613
+      },
+      {
+        "support_mask": 4227088,
+        "syndrome": 221
+      },
+      {
+        "support_mask": 196624,
+        "syndrome": 701
+      },
+      {
+        "support_mask": 327696,
+        "syndrome": 2023
+      },
+      {
+        "support_mask": 589840,
+        "syndrome": 1968
+      },
+      {
+        "support_mask": 1114128,
+        "syndrome": 1822
+      },
+      {
+        "support_mask": 2162704,
+        "syndrome": 1602
+      },
+      {
+        "support_mask": 4259856,
+        "syndrome": 1274
+      },
+      {
+        "support_mask": 393232,
+        "syndrome": 1354
+      },
+      {
+        "support_mask": 655376,
+        "syndrome": 1309
+      },
+      {
+        "support_mask": 1179664,
+        "syndrome": 1459
+      },
+      {
+        "support_mask": 2228240,
+        "syndrome": 1263
+      },
+      {
+        "support_mask": 4325392,
+        "syndrome": 1623
+      },
+      {
+        "support_mask": 786448,
+        "syndrome": 71
+      },
+      {
+        "support_mask": 1310736,
+        "syndrome": 233
+      },
+      {
+        "support_mask": 2359312,
+        "syndrome": 437
+      },
+      {
+        "support_mask": 4456464,
+        "syndrome": 781
+      },
+      {
+        "support_mask": 1572880,
+        "syndrome": 190
+      },
+      {
+        "support_mask": 2621456,
+        "syndrome": 482
+      },
+      {
+        "support_mask": 4718608,
+        "syndrome": 858
+      },
+      {
+        "support_mask": 3145744,
+        "syndrome": 332
+      },
+      {
+        "support_mask": 5242896,
+        "syndrome": 1012
+      },
+      {
+        "support_mask": 6291472,
+        "syndrome": 680
+      },
+      {
+        "support_mask": 224,
+        "syndrome": 224
+      },
+      {
+        "support_mask": 352,
+        "syndrome": 352
+      },
+      {
+        "support_mask": 608,
+        "syndrome": 608
+      },
+      {
+        "support_mask": 1120,
+        "syndrome": 1120
+      },
+      {
+        "support_mask": 2144,
+        "syndrome": 643
+      },
+      {
+        "support_mask": 4192,
+        "syndrome": 1446
+      },
+      {
+        "support_mask": 8288,
+        "syndrome": 271
+      },
+      {
+        "support_mask": 16480,
+        "syndrome": 702
+      },
+      {
+        "support_mask": 32864,
+        "syndrome": 1500
+      },
+      {
+        "support_mask": 65632,
+        "syndrome": 507
+      },
+      {
+        "support_mask": 131168,
+        "syndrome": 854
+      },
+      {
+        "support_mask": 262240,
+        "syndrome": 1548
+      },
+      {
+        "support_mask": 524384,
+        "syndrome": 1627
+      },
+      {
+        "support_mask": 1048672,
+        "syndrome": 1781
+      },
+      {
+        "support_mask": 2097248,
+        "syndrome": 1961
+      },
+      {
+        "support_mask": 4194400,
+        "syndrome": 1297
+      },
+      {
+        "support_mask": 416,
+        "syndrome": 416
+      },
+      {
+        "support_mask": 672,
+        "syndrome": 672
+      },
+      {
+        "support_mask": 1184,
+        "syndrome": 1184
+      },
+      {
+        "support_mask": 2208,
+        "syndrome": 579
+      },
+      {
+        "support_mask": 4256,
+        "syndrome": 1382
+      },
+      {
+        "support_mask": 8352,
+        "syndrome": 463
+      },
+      {
+        "support_mask": 16544,
+        "syndrome": 638
+      },
+      {
+        "support_mask": 32928,
+        "syndrome": 1308
+      },
+      {
+        "support_mask": 65696,
+        "syndrome": 315
+      },
+      {
+        "support_mask": 131232,
+        "syndrome": 918
+      },
+      {
+        "support_mask": 262304,
+        "syndrome": 1740
+      },
+      {
+        "support_mask": 524448,
+        "syndrome": 1691
+      },
+      {
+        "support_mask": 1048736,
+        "syndrome": 1589
+      },
+      {
+        "support_mask": 2097312,
+        "syndrome": 1897
+      },
+      {
+        "support_mask": 4194464,
+        "syndrome": 1489
+      },
+      {
+        "support_mask": 800,
+        "syndrome": 800
+      },
+      {
+        "support_mask": 1312,
+        "syndrome": 1312
+      },
+      {
+        "support_mask": 2336,
+        "syndrome": 963
+      },
+      {
+        "support_mask": 4384,
+        "syndrome": 1254
+      },
+      {
+        "support_mask": 8480,
+        "syndrome": 79
+      },
+      {
+        "support_mask": 16672,
+        "syndrome": 1022
+      },
+      {
+        "support_mask": 33056,
+        "syndrome": 1180
+      },
+      {
+        "support_mask": 65824,
+        "syndrome": 187
+      },
+      {
+        "support_mask": 131360,
+        "syndrome": 534
+      },
+      {
+        "support_mask": 262432,
+        "syndrome": 1868
+      },
+      {
+        "support_mask": 524576,
+        "syndrome": 1819
+      },
+      {
+        "support_mask": 1048864,
+        "syndrome": 1973
+      },
+      {
+        "support_mask": 2097440,
+        "syndrome": 1769
+      },
+      {
+        "support_mask": 4194592,
+        "syndrome": 1105
+      },
+      {
+        "support_mask": 1568,
+        "syndrome": 1568
+      },
+      {
+        "support_mask": 2592,
+        "syndrome": 195
+      },
+      {
+        "support_mask": 4640,
+        "syndrome": 2022
+      },
+      {
+        "support_mask": 8736,
+        "syndrome": 847
+      },
+      {
+        "support_mask": 16928,
+        "syndrome": 254
+      },
+      {
+        "support_mask": 33312,
+        "syndrome": 1948
+      },
+      {
+        "support_mask": 66080,
+        "syndrome": 955
+      },
+      {
+        "support_mask": 131616,
+        "syndrome": 278
+      },
+      {
+        "support_mask": 262688,
+        "syndrome": 1100
+      },
+      {
+        "support_mask": 524832,
+        "syndrome": 1051
+      },
+      {
+        "support_mask": 1049120,
+        "syndrome": 1205
+      },
+      {
+        "support_mask": 2097696,
+        "syndrome": 1513
+      },
+      {
+        "support_mask": 4194848,
+        "syndrome": 1873
+      },
+      {
+        "support_mask": 3104,
+        "syndrome": 1731
+      },
+      {
+        "support_mask": 5152,
+        "syndrome": 486
+      },
+      {
+        "support_mask": 9248,
+        "syndrome": 1359
+      },
+      {
+        "support_mask": 17440,
+        "syndrome": 1790
+      },
+      {
+        "support_mask": 33824,
+        "syndrome": 412
+      },
+      {
+        "support_mask": 66592,
+        "syndrome": 1467
+      },
+      {
+        "support_mask": 132128,
+        "syndrome": 1814
+      },
+      {
+        "support_mask": 263200,
+        "syndrome": 588
+      },
+      {
+        "support_mask": 525344,
+        "syndrome": 539
+      },
+      {
+        "support_mask": 1049632,
+        "syndrome": 693
+      },
+      {
+        "support_mask": 2098208,
+        "syndrome": 1001
+      },
+      {
+        "support_mask": 4195360,
+        "syndrome": 337
+      },
+      {
+        "support_mask": 6176,
+        "syndrome": 1797
+      },
+      {
+        "support_mask": 10272,
+        "syndrome": 940
+      },
+      {
+        "support_mask": 18464,
+        "syndrome": 29
+      },
+      {
+        "support_mask": 34848,
+        "syndrome": 1919
+      },
+      {
+        "support_mask": 67616,
+        "syndrome": 856
+      },
+      {
+        "support_mask": 133152,
+        "syndrome": 501
+      },
+      {
+        "support_mask": 264224,
+        "syndrome": 1199
+      },
+      {
+        "support_mask": 526368,
+        "syndrome": 1272
+      },
+      {
+        "support_mask": 1050656,
+        "syndrome": 1110
+      },
+      {
+        "support_mask": 2099232,
+        "syndrome": 1290
+      },
+      {
+        "support_mask": 4196384,
+        "syndrome": 1970
+      },
+      {
+        "support_mask": 12320,
+        "syndrome": 1161
+      },
+      {
+        "support_mask": 20512,
+        "syndrome": 1848
+      },
+      {
+        "support_mask": 36896,
+        "syndrome": 90
+      },
+      {
+        "support_mask": 69664,
+        "syndrome": 1149
+      },
+      {
+        "support_mask": 135200,
+        "syndrome": 1744
+      },
+      {
+        "support_mask": 266272,
+        "syndrome": 906
+      },
+      {
+        "support_mask": 528416,
+        "syndrome": 989
+      },
+      {
+        "support_mask": 1052704,
+        "syndrome": 883
+      },
+      {
+        "support_mask": 2101280,
+        "syndrome": 559
+      },
+      {
+        "support_mask": 4198432,
+        "syndrome": 151
+      },
+      {
+        "support_mask": 24608,
+        "syndrome": 913
+      },
+      {
+        "support_mask": 40992,
+        "syndrome": 1267
+      },
+      {
+        "support_mask": 73760,
+        "syndrome": 212
+      },
+      {
+        "support_mask": 139296,
+        "syndrome": 633
+      },
+      {
+        "support_mask": 270368,
+        "syndrome": 1827
+      },
+      {
+        "support_mask": 532512,
+        "syndrome": 1908
+      },
+      {
+        "support_mask": 1056800,
+        "syndrome": 2010
+      },
+      {
+        "support_mask": 2105376,
+        "syndrome": 1670
+      },
+      {
+        "support_mask": 4202528,
+        "syndrome": 1086
+      },
+      {
+        "support_mask": 49184,
+        "syndrome": 1858
+      },
+      {
+        "support_mask": 81952,
+        "syndrome": 869
+      },
+      {
+        "support_mask": 147488,
+        "syndrome": 456
+      },
+      {
+        "support_mask": 278560,
+        "syndrome": 1170
+      },
+      {
+        "support_mask": 540704,
+        "syndrome": 1221
+      },
+      {
+        "support_mask": 1064992,
+        "syndrome": 1131
+      },
+      {
+        "support_mask": 2113568,
+        "syndrome": 1335
+      },
+      {
+        "support_mask": 4210720,
+        "syndrome": 1935
+      },
+      {
+        "support_mask": 98336,
+        "syndrome": 1031
+      },
+      {
+        "support_mask": 163872,
+        "syndrome": 1706
+      },
+      {
+        "support_mask": 294944,
+        "syndrome": 1008
+      },
+      {
+        "support_mask": 557088,
+        "syndrome": 935
+      },
+      {
+        "support_mask": 1081376,
+        "syndrome": 777
+      },
+      {
+        "support_mask": 2129952,
+        "syndrome": 597
+      },
+      {
+        "support_mask": 4227104,
+        "syndrome": 237
+      },
+      {
+        "support_mask": 196640,
+        "syndrome": 653
+      },
+      {
+        "support_mask": 327712,
+        "syndrome": 2007
+      },
+      {
+        "support_mask": 589856,
+        "syndrome": 1920
+      },
+      {
+        "support_mask": 1114144,
+        "syndrome": 1838
+      },
+      {
+        "support_mask": 2162720,
+        "syndrome": 1650
+      },
+      {
+        "support_mask": 4259872,
+        "syndrome": 1226
+      },
+      {
+        "support_mask": 393248,
+        "syndrome": 1402
+      },
+      {
+        "support_mask": 655392,
+        "syndrome": 1325
+      },
+      {
+        "support_mask": 1179680,
+        "syndrome": 1411
+      },
+      {
+        "support_mask": 2228256,
+        "syndrome": 1247
+      },
+      {
+        "support_mask": 4325408,
+        "syndrome": 1639
+      },
+      {
+        "support_mask": 786464,
+        "syndrome": 119
+      },
+      {
+        "support_mask": 1310752,
+        "syndrome": 217
+      },
+      {
+        "support_mask": 2359328,
+        "syndrome": 389
+      },
+      {
+        "support_mask": 4456480,
+        "syndrome": 829
+      },
+      {
+        "support_mask": 1572896,
+        "syndrome": 142
+      },
+      {
+        "support_mask": 2621472,
+        "syndrome": 466
+      },
+      {
+        "support_mask": 4718624,
+        "syndrome": 874
+      },
+      {
+        "support_mask": 3145760,
+        "syndrome": 380
+      },
+      {
+        "support_mask": 5242912,
+        "syndrome": 964
+      },
+      {
+        "support_mask": 6291488,
+        "syndrome": 664
+      },
+      {
+        "support_mask": 448,
+        "syndrome": 448
+      },
+      {
+        "support_mask": 704,
+        "syndrome": 704
+      },
+      {
+        "support_mask": 1216,
+        "syndrome": 1216
+      },
+      {
+        "support_mask": 2240,
+        "syndrome": 547
+      },
+      {
+        "support_mask": 4288,
+        "syndrome": 1286
+      },
+      {
+        "support_mask": 8384,
+        "syndrome": 431
+      },
+      {
+        "support_mask": 16576,
+        "syndrome": 542
+      },
+      {
+        "support_mask": 32960,
+        "syndrome": 1404
+      },
+      {
+        "support_mask": 65728,
+        "syndrome": 347
+      },
+      {
+        "support_mask": 131264,
+        "syndrome": 1014
+      },
+      {
+        "support_mask": 262336,
+        "syndrome": 1708
+      },
+      {
+        "support_mask": 524480,
+        "syndrome": 1787
+      },
+      {
+        "support_mask": 1048768,
+        "syndrome": 1621
+      },
+      {
+        "support_mask": 2097344,
+        "syndrome": 1801
+      },
+      {
+        "support_mask": 4194496,
+        "syndrome": 1457
+      },
+      {
+        "support_mask": 832,
+        "syndrome": 832
+      },
+      {
+        "support_mask": 1344,
+        "syndrome": 1344
+      },
+      {
+        "support_mask": 2368,
+        "syndrome": 931
+      },
+      {
+        "support_mask": 4416,
+        "syndrome": 1158
+      },
+      {
+        "support_mask": 8512,
+        "syndrome": 47
+      },
+      {
+        "support_mask": 16704,
+        "syndrome": 926
+      },
+      {
+        "support_mask": 33088,
+        "syndrome": 1276
+      },
+      {
+        "support_mask": 65856,
+        "syndrome": 219
+      },
+      {
+        "support_mask": 131392,
+        "syndrome": 630
+      },
+      {
+        "support_mask": 262464,
+        "syndrome": 1836
+      },
+      {
+        "support_mask": 524608,
+        "syndrome": 1915
+      },
+      {
+        "support_mask": 1048896,
+        "syndrome": 2005
+      },
+      {
+        "support_mask": 2097472,
+        "syndrome": 1673
+      },
+      {
+        "support_mask": 4194624,
+        "syndrome": 1073
+      },
+      {
+        "support_mask": 1600,
+        "syndrome": 1600
+      },
+      {
+        "support_mask": 2624,
+        "syndrome": 163
+      },
+      {
+        "support_mask": 4672,
+        "syndrome": 1926
+      },
+      {
+        "support_mask": 8768,
+        "syndrome": 815
+      },
+      {
+        "support_mask": 16960,
+        "syndrome": 158
+      },
+      {
+        "support_mask": 33344,
+        "syndrome": 2044
+      },
+      {
+        "support_mask": 66112,
+        "syndrome": 987
+      },
+      {
+        "support_mask": 131648,
+        "syndrome": 374
+      },
+      {
+        "support_mask": 262720,
+        "syndrome": 1068
+      },
+      {
+        "support_mask": 524864,
+        "syndrome": 1147
+      },
+      {
+        "support_mask": 1049152,
+        "syndrome": 1237
+      },
+      {
+        "support_mask": 2097728,
+        "syndrome": 1417
+      },
+      {
+        "support_mask": 4194880,
+        "syndrome": 1841
+      },
+      {
+        "support_mask": 3136,
+        "syndrome": 1699
+      },
+      {
+        "support_mask": 5184,
+        "syndrome": 390
+      },
+      {
+        "support_mask": 9280,
+        "syndrome": 1327
+      },
+      {
+        "support_mask": 17472,
+        "syndrome": 1694
+      },
+      {
+        "support_mask": 33856,
+        "syndrome": 508
+      },
+      {
+        "support_mask": 66624,
+        "syndrome": 1499
+      },
+      {
+        "support_mask": 132160,
+        "syndrome": 1910
+      },
+      {
+        "support_mask": 263232,
+        "syndrome": 556
+      },
+      {
+        "support_mask": 525376,
+        "syndrome": 635
+      },
+      {
+        "support_mask": 1049664,
+        "syndrome": 725
+      },
+      {
+        "support_mask": 2098240,
+        "syndrome": 905
+      },
+      {
+        "support_mask": 4195392,
+        "syndrome": 305
+      },
+      {
+        "support_mask": 6208,
+        "syndrome": 1893
+      },
+      {
+        "support_mask": 10304,
+        "syndrome": 972
+      },
+      {
+        "support_mask": 18496,
+        "syndrome": 125
+      },
+      {
+        "support_mask": 34880,
+        "syndrome": 1823
+      },
+      {
+        "support_mask": 67648,
+        "syndrome": 824
+      },
+      {
+        "support_mask": 133184,
+        "syndrome": 405
+      },
+      {
+        "support_mask": 264256,
+        "syndrome": 1231
+      },
+      {
+        "support_mask": 526400,
+        "syndrome": 1176
+      },
+      {
+        "support_mask": 1050688,
+        "syndrome": 1078
+      },
+      {
+        "support_mask": 2099264,
+        "syndrome": 1386
+      },
+      {
+        "support_mask": 4196416,
+        "syndrome": 2002
+      },
+      {
+        "support_mask": 12352,
+        "syndrome": 1257
+      },
+      {
+        "support_mask": 20544,
+        "syndrome": 1880
+      },
+      {
+        "support_mask": 36928,
+        "syndrome": 58
+      },
+      {
+        "support_mask": 69696,
+        "syndrome": 1053
+      },
+      {
+        "support_mask": 135232,
+        "syndrome": 1712
+      },
+      {
+        "support_mask": 266304,
+        "syndrome": 1002
+      },
+      {
+        "support_mask": 528448,
+        "syndrome": 957
+      },
+      {
+        "support_mask": 1052736,
+        "syndrome": 787
+      },
+      {
+        "support_mask": 2101312,
+        "syndrome": 591
+      },
+      {
+        "support_mask": 4198464,
+        "syndrome": 247
+      },
+      {
+        "support_mask": 24640,
+        "syndrome": 1009
+      },
+      {
+        "support_mask": 41024,
+        "syndrome": 1171
+      },
+      {
+        "support_mask": 73792,
+        "syndrome": 180
+      },
+      {
+        "support_mask": 139328,
+        "syndrome": 537
+      },
+      {
+        "support_mask": 270400,
+        "syndrome": 1859
+      },
+      {
+        "support_mask": 532544,
+        "syndrome": 1812
+      },
+      {
+        "support_mask": 1056832,
+        "syndrome": 1978
+      },
+      {
+        "support_mask": 2105408,
+        "syndrome": 1766
+      },
+      {
+        "support_mask": 4202560,
+        "syndrome": 1118
+      },
+      {
+        "support_mask": 49216,
+        "syndrome": 1826
+      },
+      {
+        "support_mask": 81984,
+        "syndrome": 773
+      },
+      {
+        "support_mask": 147520,
+        "syndrome": 424
+      },
+      {
+        "support_mask": 278592,
+        "syndrome": 1266
+      },
+      {
+        "support_mask": 540736,
+        "syndrome": 1189
+      },
+      {
+        "support_mask": 1065024,
+        "syndrome": 1035
+      },
+      {
+        "support_mask": 2113600,
+        "syndrome": 1367
+      },
+      {
+        "support_mask": 4210752,
+        "syndrome": 2031
+      },
+      {
+        "support_mask": 98368,
+        "syndrome": 1127
+      },
+      {
+        "support_mask": 163904,
+        "syndrome": 1738
+      },
+      {
+        "support_mask": 294976,
+        "syndrome": 912
+      },
+      {
+        "support_mask": 557120,
+        "syndrome": 967
+      },
+      {
+        "support_mask": 1081408,
+        "syndrome": 873
+      },
+      {
+        "support_mask": 2129984,
+        "syndrome": 565
+      },
+      {
+        "support_mask": 4227136,
+        "syndrome": 141
+      },
+      {
+        "support_mask": 196672,
+        "syndrome": 749
+      },
+      {
+        "support_mask": 327744,
+        "syndrome": 1975
+      },
+      {
+        "support_mask": 589888,
+        "syndrome": 2016
+      },
+      {
+        "support_mask": 1114176,
+        "syndrome": 1870
+      },
+      {
+        "support_mask": 2162752,
+        "syndrome": 1554
+      },
+      {
+        "support_mask": 4259904,
+        "syndrome": 1194
+      },
+      {
+        "support_mask": 393280,
+        "syndrome": 1306
+      },
+      {
+        "support_mask": 655424,
+        "syndrome": 1357
+      },
+      {
+        "support_mask": 1179712,
+        "syndrome": 1507
+      },
+      {
+        "support_mask": 2228288,
+        "syndrome": 1215
+      },
+      {
+        "support_mask": 4325440,
+        "syndrome": 1543
+      },
+      {
+        "support_mask": 786496,
+        "syndrome": 23
+      },
+      {
+        "support_mask": 1310784,
+        "syndrome": 185
+      },
+      {
+        "support_mask": 2359360,
+        "syndrome": 485
+      },
+      {
+        "support_mask": 4456512,
+        "syndrome": 861
+      },
+      {
+        "support_mask": 1572928,
+        "syndrome": 238
+      },
+      {
+        "support_mask": 2621504,
+        "syndrome": 434
+      },
+      {
+        "support_mask": 4718656,
+        "syndrome": 778
+      },
+      {
+        "support_mask": 3145792,
+        "syndrome": 284
+      },
+      {
+        "support_mask": 5242944,
+        "syndrome": 932
+      },
+      {
+        "support_mask": 6291520,
+        "syndrome": 760
+      },
+      {
+        "support_mask": 896,
+        "syndrome": 896
+      },
+      {
+        "support_mask": 1408,
+        "syndrome": 1408
+      },
+      {
+        "support_mask": 2432,
+        "syndrome": 867
+      },
+      {
+        "support_mask": 4480,
+        "syndrome": 1094
+      },
+      {
+        "support_mask": 8576,
+        "syndrome": 239
+      },
+      {
+        "support_mask": 16768,
+        "syndrome": 862
+      },
+      {
+        "support_mask": 33152,
+        "syndrome": 1084
+      },
+      {
+        "support_mask": 65920,
+        "syndrome": 27
+      },
+      {
+        "support_mask": 131456,
+        "syndrome": 694
+      },
+      {
+        "support_mask": 262528,
+        "syndrome": 2028
+      },
+      {
+        "support_mask": 524672,
+        "syndrome": 1979
+      },
+      {
+        "support_mask": 1048960,
+        "syndrome": 1813
+      },
+      {
+        "support_mask": 2097536,
+        "syndrome": 1609
+      },
+      {
+        "support_mask": 4194688,
+        "syndrome": 1265
+      },
+      {
+        "support_mask": 1664,
+        "syndrome": 1664
+      },
+      {
+        "support_mask": 2688,
+        "syndrome": 99
+      },
+      {
+        "support_mask": 4736,
+        "syndrome": 1862
+      },
+      {
+        "support_mask": 8832,
+        "syndrome": 1007
+      },
+      {
+        "support_mask": 17024,
+        "syndrome": 94
+      },
+      {
+        "support_mask": 33408,
+        "syndrome": 1852
+      },
+      {
+        "support_mask": 66176,
+        "syndrome": 795
+      },
+      {
+        "support_mask": 131712,
+        "syndrome": 438
+      },
+      {
+        "support_mask": 262784,
+        "syndrome": 1260
+      },
+      {
+        "support_mask": 524928,
+        "syndrome": 1211
+      },
+      {
+        "support_mask": 1049216,
+        "syndrome": 1045
+      },
+      {
+        "support_mask": 2097792,
+        "syndrome": 1353
+      },
+      {
+        "support_mask": 4194944,
+        "syndrome": 2033
+      },
+      {
+        "support_mask": 3200,
+        "syndrome": 1635
+      },
+      {
+        "support_mask": 5248,
+        "syndrome": 326
+      },
+      {
+        "support_mask": 9344,
+        "syndrome": 1519
+      },
+      {
+        "support_mask": 17536,
+        "syndrome": 1630
+      },
+      {
+        "support_mask": 33920,
+        "syndrome": 316
+      },
+      {
+        "support_mask": 66688,
+        "syndrome": 1307
+      },
+      {
+        "support_mask": 132224,
+        "syndrome": 1974
+      },
+      {
+        "support_mask": 263296,
+        "syndrome": 748
+      },
+      {
+        "support_mask": 525440,
+        "syndrome": 699
+      },
+      {
+        "support_mask": 1049728,
+        "syndrome": 533
+      },
+      {
+        "support_mask": 2098304,
+        "syndrome": 841
+      },
+      {
+        "support_mask": 4195456,
+        "syndrome": 497
+      },
+      {
+        "support_mask": 6272,
+        "syndrome": 1957
+      },
+      {
+        "support_mask": 10368,
+        "syndrome": 780
+      },
+      {
+        "support_mask": 18560,
+        "syndrome": 189
+      },
+      {
+        "support_mask": 34944,
+        "syndrome": 2015
+      },
+      {
+        "support_mask": 67712,
+        "syndrome": 1016
+      },
+      {
+        "support_mask": 133248,
+        "syndrome": 341
+      },
+      {
+        "support_mask": 264320,
+        "syndrome": 1039
+      },
+      {
+        "support_mask": 526464,
+        "syndrome": 1112
+      },
+      {
+        "support_mask": 1050752,
+        "syndrome": 1270
+      },
+      {
+        "support_mask": 2099328,
+        "syndrome": 1450
+      },
+      {
+        "support_mask": 4196480,
+        "syndrome": 1810
+      },
+      {
+        "support_mask": 12416,
+        "syndrome": 1065
+      },
+      {
+        "support_mask": 20608,
+        "syndrome": 1944
+      },
+      {
+        "support_mask": 36992,
+        "syndrome": 250
+      },
+      {
+        "support_mask": 69760,
+        "syndrome": 1245
+      },
+      {
+        "support_mask": 135296,
+        "syndrome": 1648
+      },
+      {
+        "support_mask": 266368,
+        "syndrome": 810
+      },
+      {
+        "support_mask": 528512,
+        "syndrome": 893
+      },
+      {
+        "support_mask": 1052800,
+        "syndrome": 979
+      },
+      {
+        "support_mask": 2101376,
+        "syndrome": 655
+      },
+      {
+        "support_mask": 4198528,
+        "syndrome": 55
+      },
+      {
+        "support_mask": 24704,
+        "syndrome": 817
+      },
+      {
+        "support_mask": 41088,
+        "syndrome": 1107
+      },
+      {
+        "support_mask": 73856,
+        "syndrome": 116
+      },
+      {
+        "support_mask": 139392,
+        "syndrome": 729
+      },
+      {
+        "support_mask": 270464,
+        "syndrome": 1923
+      },
+      {
+        "support_mask": 532608,
+        "syndrome": 2004
+      },
+      {
+        "support_mask": 1056896,
+        "syndrome": 1914
+      },
+      {
+        "support_mask": 2105472,
+        "syndrome": 1574
+      },
+      {
+        "support_mask": 4202624,
+        "syndrome": 1182
+      },
+      {
+        "support_mask": 49280,
+        "syndrome": 2018
+      },
+      {
+        "support_mask": 82048,
+        "syndrome": 965
+      },
+      {
+        "support_mask": 147584,
+        "syndrome": 360
+      },
+      {
+        "support_mask": 278656,
+        "syndrome": 1074
+      },
+      {
+        "support_mask": 540800,
+        "syndrome": 1125
+      },
+      {
+        "support_mask": 1065088,
+        "syndrome": 1227
+      },
+      {
+        "support_mask": 2113664,
+        "syndrome": 1431
+      },
+      {
+        "support_mask": 4210816,
+        "syndrome": 1839
+      },
+      {
+        "support_mask": 98432,
+        "syndrome": 1191
+      },
+      {
+        "support_mask": 163968,
+        "syndrome": 1546
+      },
+      {
+        "support_mask": 295040,
+        "syndrome": 848
+      },
+      {
+        "support_mask": 557184,
+        "syndrome": 775
+      },
+      {
+        "support_mask": 1081472,
+        "syndrome": 937
+      },
+      {
+        "support_mask": 2130048,
+        "syndrome": 757
+      },
+      {
+        "support_mask": 4227200,
+        "syndrome": 77
+      },
+      {
+        "support_mask": 196736,
+        "syndrome": 557
+      },
+      {
+        "support_mask": 327808,
+        "syndrome": 1911
+      },
+      {
+        "support_mask": 589952,
+        "syndrome": 1824
+      },
+      {
+        "support_mask": 1114240,
+        "syndrome": 1934
+      },
+      {
+        "support_mask": 2162816,
+        "syndrome": 1746
+      },
+      {
+        "support_mask": 4259968,
+        "syndrome": 1130
+      },
+      {
+        "support_mask": 393344,
+        "syndrome": 1498
+      },
+      {
+        "support_mask": 655488,
+        "syndrome": 1421
+      },
+      {
+        "support_mask": 1179776,
+        "syndrome": 1315
+      },
+      {
+        "support_mask": 2228352,
+        "syndrome": 1151
+      },
+      {
+        "support_mask": 4325504,
+        "syndrome": 1735
+      },
+      {
+        "support_mask": 786560,
+        "syndrome": 215
+      },
+      {
+        "support_mask": 1310848,
+        "syndrome": 121
+      },
+      {
+        "support_mask": 2359424,
+        "syndrome": 293
+      },
+      {
+        "support_mask": 4456576,
+        "syndrome": 925
+      },
+      {
+        "support_mask": 1572992,
+        "syndrome": 46
+      },
+      {
+        "support_mask": 2621568,
+        "syndrome": 370
+      },
+      {
+        "support_mask": 4718720,
+        "syndrome": 970
+      },
+      {
+        "support_mask": 3145856,
+        "syndrome": 476
+      },
+      {
+        "support_mask": 5243008,
+        "syndrome": 868
+      },
+      {
+        "support_mask": 6291584,
+        "syndrome": 568
+      },
+      {
+        "support_mask": 1792,
+        "syndrome": 1792
+      },
+      {
+        "support_mask": 2816,
+        "syndrome": 483
+      },
+      {
+        "support_mask": 4864,
+        "syndrome": 1734
+      },
+      {
+        "support_mask": 8960,
+        "syndrome": 623
+      },
+      {
+        "support_mask": 17152,
+        "syndrome": 478
+      },
+      {
+        "support_mask": 33536,
+        "syndrome": 1724
+      },
+      {
+        "support_mask": 66304,
+        "syndrome": 667
+      },
+      {
+        "support_mask": 131840,
+        "syndrome": 54
+      },
+      {
+        "support_mask": 262912,
+        "syndrome": 1388
+      },
+      {
+        "support_mask": 525056,
+        "syndrome": 1339
+      },
+      {
+        "support_mask": 1049344,
+        "syndrome": 1429
+      },
+      {
+        "support_mask": 2097920,
+        "syndrome": 1225
+      },
+      {
+        "support_mask": 4195072,
+        "syndrome": 1649
+      },
+      {
+        "support_mask": 3328,
+        "syndrome": 2019
+      },
+      {
+        "support_mask": 5376,
+        "syndrome": 198
+      },
+      {
+        "support_mask": 9472,
+        "syndrome": 1135
+      },
+      {
+        "support_mask": 17664,
+        "syndrome": 2014
+      },
+      {
+        "support_mask": 34048,
+        "syndrome": 188
+      },
+      {
+        "support_mask": 66816,
+        "syndrome": 1179
+      },
+      {
+        "support_mask": 132352,
+        "syndrome": 1590
+      },
+      {
+        "support_mask": 263424,
+        "syndrome": 876
+      },
+      {
+        "support_mask": 525568,
+        "syndrome": 827
+      },
+      {
+        "support_mask": 1049856,
+        "syndrome": 917
+      },
+      {
+        "support_mask": 2098432,
+        "syndrome": 713
+      },
+      {
+        "support_mask": 4195584,
+        "syndrome": 113
+      },
+      {
+        "support_mask": 6400,
+        "syndrome": 1573
+      },
+      {
+        "support_mask": 10496,
+        "syndrome": 652
+      },
+      {
+        "support_mask": 18688,
+        "syndrome": 317
+      },
+      {
+        "support_mask": 35072,
+        "syndrome": 1631
+      },
+      {
+        "support_mask": 67840,
+        "syndrome": 632
+      },
+      {
+        "support_mask": 133376,
+        "syndrome": 213
+      },
+      {
+        "support_mask": 264448,
+        "syndrome": 1423
+      },
+      {
+        "support_mask": 526592,
+        "syndrome": 1496
+      },
+      {
+        "support_mask": 1050880,
+        "syndrome": 1398
+      },
+      {
+        "support_mask": 2099456,
+        "syndrome": 1066
+      },
+      {
+        "support_mask": 4196608,
+        "syndrome": 1682
+      },
+      {
+        "support_mask": 12544,
+        "syndrome": 1449
+      },
+      {
+        "support_mask": 20736,
+        "syndrome": 1560
+      },
+      {
+        "support_mask": 37120,
+        "syndrome": 378
+      },
+      {
+        "support_mask": 69888,
+        "syndrome": 1373
+      },
+      {
+        "support_mask": 135424,
+        "syndrome": 2032
+      },
+      {
+        "support_mask": 266496,
+        "syndrome": 682
+      },
+      {
+        "support_mask": 528640,
+        "syndrome": 765
+      },
+      {
+        "support_mask": 1052928,
+        "syndrome": 595
+      },
+      {
+        "support_mask": 2101504,
+        "syndrome": 783
+      },
+      {
+        "support_mask": 4198656,
+        "syndrome": 439
+      },
+      {
+        "support_mask": 24832,
+        "syndrome": 689
+      },
+      {
+        "support_mask": 41216,
+        "syndrome": 1491
+      },
+      {
+        "support_mask": 73984,
+        "syndrome": 500
+      },
+      {
+        "support_mask": 139520,
+        "syndrome": 857
+      },
+      {
+        "support_mask": 270592,
+        "syndrome": 1539
+      },
+      {
+        "support_mask": 532736,
+        "syndrome": 1620
+      },
+      {
+        "support_mask": 1057024,
+        "syndrome": 1786
+      },
+      {
+        "support_mask": 2105600,
+        "syndrome": 1958
+      },
+      {
+        "support_mask": 4202752,
+        "syndrome": 1310
+      },
+      {
+        "support_mask": 49408,
+        "syndrome": 1634
+      },
+      {
+        "support_mask": 82176,
+        "syndrome": 581
+      },
+      {
+        "support_mask": 147712,
+        "syndrome": 232
+      },
+      {
+        "support_mask": 278784,
+        "syndrome": 1458
+      },
+      {
+        "support_mask": 540928,
+        "syndrome": 1509
+      },
+      {
+        "support_mask": 1065216,
+        "syndrome": 1355
+      },
+      {
+        "support_mask": 2113792,
+        "syndrome": 1047
+      },
+      {
+        "support_mask": 4210944,
+        "syndrome": 1711
+      },
+      {
+        "support_mask": 98560,
+        "syndrome": 1319
+      },
+      {
+        "support_mask": 164096,
+        "syndrome": 1930
+      },
+      {
+        "support_mask": 295168,
+        "syndrome": 720
+      },
+      {
+        "support_mask": 557312,
+        "syndrome": 647
+      },
+      {
+        "support_mask": 1081600,
+        "syndrome": 553
+      },
+      {
+        "support_mask": 2130176,
+        "syndrome": 885
+      },
+      {
+        "support_mask": 4227328,
+        "syndrome": 461
+      },
+      {
+        "support_mask": 196864,
+        "syndrome": 941
+      },
+      {
+        "support_mask": 327936,
+        "syndrome": 1783
+      },
+      {
+        "support_mask": 590080,
+        "syndrome": 1696
+      },
+      {
+        "support_mask": 1114368,
+        "syndrome": 1550
+      },
+      {
+        "support_mask": 2162944,
+        "syndrome": 1874
+      },
+      {
+        "support_mask": 4260096,
+        "syndrome": 1514
+      },
+      {
+        "support_mask": 393472,
+        "syndrome": 1114
+      },
+      {
+        "support_mask": 655616,
+        "syndrome": 1037
+      },
+      {
+        "support_mask": 1179904,
+        "syndrome": 1187
+      },
+      {
+        "support_mask": 2228480,
+        "syndrome": 1535
+      },
+      {
+        "support_mask": 4325632,
+        "syndrome": 1863
+      },
+      {
+        "support_mask": 786688,
+        "syndrome": 343
+      },
+      {
+        "support_mask": 1310976,
+        "syndrome": 505
+      },
+      {
+        "support_mask": 2359552,
+        "syndrome": 165
+      },
+      {
+        "support_mask": 4456704,
+        "syndrome": 541
+      },
+      {
+        "support_mask": 1573120,
+        "syndrome": 430
+      },
+      {
+        "support_mask": 2621696,
+        "syndrome": 242
+      },
+      {
+        "support_mask": 4718848,
+        "syndrome": 586
+      },
+      {
+        "support_mask": 3145984,
+        "syndrome": 92
+      },
+      {
+        "support_mask": 5243136,
+        "syndrome": 740
+      },
+      {
+        "support_mask": 6291712,
+        "syndrome": 952
+      },
+      {
+        "support_mask": 3584,
+        "syndrome": 1251
+      },
+      {
+        "support_mask": 5632,
+        "syndrome": 966
+      },
+      {
+        "support_mask": 9728,
+        "syndrome": 1903
+      },
+      {
+        "support_mask": 17920,
+        "syndrome": 1246
+      },
+      {
+        "support_mask": 34304,
+        "syndrome": 956
+      },
+      {
+        "support_mask": 67072,
+        "syndrome": 1947
+      },
+      {
+        "support_mask": 132608,
+        "syndrome": 1334
+      },
+      {
+        "support_mask": 263680,
+        "syndrome": 108
+      },
+      {
+        "support_mask": 525824,
+        "syndrome": 59
+      },
+      {
+        "support_mask": 1050112,
+        "syndrome": 149
+      },
+      {
+        "support_mask": 2098688,
+        "syndrome": 457
+      },
+      {
+        "support_mask": 4195840,
+        "syndrome": 881
+      },
+      {
+        "support_mask": 6656,
+        "syndrome": 1317
+      },
+      {
+        "support_mask": 10752,
+        "syndrome": 396
+      },
+      {
+        "support_mask": 18944,
+        "syndrome": 573
+      },
+      {
+        "support_mask": 35328,
+        "syndrome": 1375
+      },
+      {
+        "support_mask": 68096,
+        "syndrome": 376
+      },
+      {
+        "support_mask": 133632,
+        "syndrome": 981
+      },
+      {
+        "support_mask": 264704,
+        "syndrome": 1679
+      },
+      {
+        "support_mask": 526848,
+        "syndrome": 1752
+      },
+      {
+        "support_mask": 1051136,
+        "syndrome": 1654
+      },
+      {
+        "support_mask": 2099712,
+        "syndrome": 1834
+      },
+      {
+        "support_mask": 4196864,
+        "syndrome": 1426
+      },
+      {
+        "support_mask": 12800,
+        "syndrome": 1705
+      },
+      {
+        "support_mask": 20992,
+        "syndrome": 1304
+      },
+      {
+        "support_mask": 37376,
+        "syndrome": 634
+      },
+      {
+        "support_mask": 70144,
+        "syndrome": 1629
+      },
+      {
+        "support_mask": 135680,
+        "syndrome": 1264
+      },
+      {
+        "support_mask": 266752,
+        "syndrome": 426
+      },
+      {
+        "support_mask": 528896,
+        "syndrome": 509
+      },
+      {
+        "support_mask": 1053184,
+        "syndrome": 339
+      },
+      {
+        "support_mask": 2101760,
+        "syndrome": 15
+      },
+      {
+        "support_mask": 4198912,
+        "syndrome": 695
+      },
+      {
+        "support_mask": 25088,
+        "syndrome": 433
+      },
+      {
+        "support_mask": 41472,
+        "syndrome": 1747
+      },
+      {
+        "support_mask": 74240,
+        "syndrome": 756
+      },
+      {
+        "support_mask": 139776,
+        "syndrome": 89
+      },
+      {
+        "support_mask": 270848,
+        "syndrome": 1283
+      },
+      {
+        "support_mask": 532992,
+        "syndrome": 1364
+      },
+      {
+        "support_mask": 1057280,
+        "syndrome": 1530
+      },
+      {
+        "support_mask": 2105856,
+        "syndrome": 1190
+      },
+      {
+        "support_mask": 4203008,
+        "syndrome": 1566
+      },
+      {
+        "support_mask": 49664,
+        "syndrome": 1378
+      },
+      {
+        "support_mask": 82432,
+        "syndrome": 325
+      },
+      {
+        "support_mask": 147968,
+        "syndrome": 1000
+      },
+      {
+        "support_mask": 279040,
+        "syndrome": 1714
+      },
+      {
+        "support_mask": 541184,
+        "syndrome": 1765
+      },
+      {
+        "support_mask": 1065472,
+        "syndrome": 1611
+      },
+      {
+        "support_mask": 2114048,
+        "syndrome": 1815
+      },
+      {
+        "support_mask": 4211200,
+        "syndrome": 1455
+      },
+      {
+        "support_mask": 98816,
+        "syndrome": 1575
+      },
+      {
+        "support_mask": 164352,
+        "syndrome": 1162
+      },
+      {
+        "support_mask": 295424,
+        "syndrome": 464
+      },
+      {
+        "support_mask": 557568,
+        "syndrome": 391
+      },
+      {
+        "support_mask": 1081856,
+        "syndrome": 297
+      },
+      {
+        "support_mask": 2130432,
+        "syndrome": 117
+      },
+      {
+        "support_mask": 4227584,
+        "syndrome": 717
+      },
+      {
+        "support_mask": 197120,
+        "syndrome": 173
+      },
+      {
+        "support_mask": 328192,
+        "syndrome": 1527
+      },
+      {
+        "support_mask": 590336,
+        "syndrome": 1440
+      },
+      {
+        "support_mask": 1114624,
+        "syndrome": 1294
+      },
+      {
+        "support_mask": 2163200,
+        "syndrome": 1106
+      },
+      {
+        "support_mask": 4260352,
+        "syndrome": 1770
+      },
+      {
+        "support_mask": 393728,
+        "syndrome": 1882
+      },
+      {
+        "support_mask": 655872,
+        "syndrome": 1805
+      },
+      {
+        "support_mask": 1180160,
+        "syndrome": 1955
+      },
+      {
+        "support_mask": 2228736,
+        "syndrome": 1791
+      },
+      {
+        "support_mask": 4325888,
+        "syndrome": 1095
+      },
+      {
+        "support_mask": 786944,
+        "syndrome": 599
+      },
+      {
+        "support_mask": 1311232,
+        "syndrome": 761
+      },
+      {
+        "support_mask": 2359808,
+        "syndrome": 933
+      },
+      {
+        "support_mask": 4456960,
+        "syndrome": 285
+      },
+      {
+        "support_mask": 1573376,
+        "syndrome": 686
+      },
+      {
+        "support_mask": 2621952,
+        "syndrome": 1010
+      },
+      {
+        "support_mask": 4719104,
+        "syndrome": 330
+      },
+      {
+        "support_mask": 3146240,
+        "syndrome": 860
+      },
+      {
+        "support_mask": 5243392,
+        "syndrome": 484
+      },
+      {
+        "support_mask": 6291968,
+        "syndrome": 184
+      },
+      {
+        "support_mask": 7168,
+        "syndrome": 805
+      },
+      {
+        "support_mask": 11264,
+        "syndrome": 1932
+      },
+      {
+        "support_mask": 19456,
+        "syndrome": 1085
+      },
+      {
+        "support_mask": 35840,
+        "syndrome": 863
+      },
+      {
+        "support_mask": 68608,
+        "syndrome": 1912
+      },
+      {
+        "support_mask": 134144,
+        "syndrome": 1493
+      },
+      {
+        "support_mask": 265216,
+        "syndrome": 143
+      },
+      {
+        "support_mask": 527360,
+        "syndrome": 216
+      },
+      {
+        "support_mask": 1051648,
+        "syndrome": 118
+      },
+      {
+        "support_mask": 2100224,
+        "syndrome": 298
+      },
+      {
+        "support_mask": 4197376,
+        "syndrome": 914
+      },
+      {
+        "support_mask": 13312,
+        "syndrome": 169
+      },
+      {
+        "support_mask": 21504,
+        "syndrome": 792
+      },
+      {
+        "support_mask": 37888,
+        "syndrome": 1146
+      },
+      {
+        "support_mask": 70656,
+        "syndrome": 93
+      },
+      {
+        "support_mask": 136192,
+        "syndrome": 752
+      },
+      {
+        "support_mask": 267264,
+        "syndrome": 1962
+      },
+      {
+        "support_mask": 529408,
+        "syndrome": 2045
+      },
+      {
+        "support_mask": 1053696,
+        "syndrome": 1875
+      },
+      {
+        "support_mask": 2102272,
+        "syndrome": 1551
+      },
+      {
+        "support_mask": 4199424,
+        "syndrome": 1207
+      },
+      {
+        "support_mask": 25600,
+        "syndrome": 1969
+      },
+      {
+        "support_mask": 41984,
+        "syndrome": 211
+      },
+      {
+        "support_mask": 74752,
+        "syndrome": 1268
+      },
+      {
+        "support_mask": 140288,
+        "syndrome": 1625
+      },
+      {
+        "support_mask": 271360,
+        "syndrome": 771
+      },
+      {
+        "support_mask": 533504,
+        "syndrome": 852
+      },
+      {
+        "support_mask": 1057792,
+        "syndrome": 1018
+      },
+      {
+        "support_mask": 2106368,
+        "syndrome": 678
+      },
+      {
+        "support_mask": 4203520,
+        "syndrome": 30
+      },
+      {
+        "support_mask": 50176,
+        "syndrome": 866
+      },
+      {
+        "support_mask": 82944,
+        "syndrome": 1861
+      },
+      {
+        "support_mask": 148480,
+        "syndrome": 1512
+      },
+      {
+        "support_mask": 279552,
+        "syndrome": 178
+      },
+      {
+        "support_mask": 541696,
+        "syndrome": 229
+      },
+      {
+        "support_mask": 1065984,
+        "syndrome": 75
+      },
+      {
+        "support_mask": 2114560,
+        "syndrome": 279
+      },
+      {
+        "support_mask": 4211712,
+        "syndrome": 943
+      },
+      {
+        "support_mask": 99328,
+        "syndrome": 39
+      },
+      {
+        "support_mask": 164864,
+        "syndrome": 650
+      },
+      {
+        "support_mask": 295936,
+        "syndrome": 2000
+      },
+      {
+        "support_mask": 558080,
+        "syndrome": 1927
+      },
+      {
+        "support_mask": 1082368,
+        "syndrome": 1833
+      },
+      {
+        "support_mask": 2130944,
+        "syndrome": 1653
+      },
+      {
+        "support_mask": 4228096,
+        "syndrome": 1229
+      },
+      {
+        "support_mask": 197632,
+        "syndrome": 1709
+      },
+      {
+        "support_mask": 328704,
+        "syndrome": 1015
+      },
+      {
+        "support_mask": 590848,
+        "syndrome": 928
+      },
+      {
+        "support_mask": 1115136,
+        "syndrome": 782
+      },
+      {
+        "support_mask": 2163712,
+        "syndrome": 594
+      },
+      {
+        "support_mask": 4260864,
+        "syndrome": 234
+      },
+      {
+        "support_mask": 394240,
+        "syndrome": 346
+      },
+      {
+        "support_mask": 656384,
+        "syndrome": 269
+      },
+      {
+        "support_mask": 1180672,
+        "syndrome": 419
+      },
+      {
+        "support_mask": 2229248,
+        "syndrome": 255
+      },
+      {
+        "support_mask": 4326400,
+        "syndrome": 583
+      },
+      {
+        "support_mask": 787456,
+        "syndrome": 1111
+      },
+      {
+        "support_mask": 1311744,
+        "syndrome": 1273
+      },
+      {
+        "support_mask": 2360320,
+        "syndrome": 1445
+      },
+      {
+        "support_mask": 4457472,
+        "syndrome": 1821
+      },
+      {
+        "support_mask": 1573888,
+        "syndrome": 1198
+      },
+      {
+        "support_mask": 2622464,
+        "syndrome": 1522
+      },
+      {
+        "support_mask": 4719616,
+        "syndrome": 1866
+      },
+      {
+        "support_mask": 3146752,
+        "syndrome": 1372
+      },
+      {
+        "support_mask": 5243904,
+        "syndrome": 2020
+      },
+      {
+        "support_mask": 6292480,
+        "syndrome": 1720
+      },
+      {
+        "support_mask": 14336,
+        "syndrome": 1610
+      },
+      {
+        "support_mask": 22528,
+        "syndrome": 1531
+      },
+      {
+        "support_mask": 38912,
+        "syndrome": 665
+      },
+      {
+        "support_mask": 71680,
+        "syndrome": 1726
+      },
+      {
+        "support_mask": 137216,
+        "syndrome": 1043
+      },
+      {
+        "support_mask": 268288,
+        "syndrome": 329
+      },
+      {
+        "support_mask": 530432,
+        "syndrome": 286
+      },
+      {
+        "support_mask": 1054720,
+        "syndrome": 432
+      },
+      {
+        "support_mask": 2103296,
+        "syndrome": 236
+      },
+      {
+        "support_mask": 4200448,
+        "syndrome": 596
+      },
+      {
+        "support_mask": 26624,
+        "syndrome": 338
+      },
+      {
+        "support_mask": 43008,
+        "syndrome": 1584
+      },
+      {
+        "support_mask": 75776,
+        "syndrome": 535
+      },
+      {
+        "support_mask": 141312,
+        "syndrome": 186
+      },
+      {
+        "support_mask": 272384,
+        "syndrome": 1504
+      },
+      {
+        "support_mask": 534528,
+        "syndrome": 1463
+      },
+      {
+        "support_mask": 1058816,
+        "syndrome": 1305
+      },
+      {
+        "support_mask": 2107392,
+        "syndrome": 1093
+      },
+      {
+        "support_mask": 4204544,
+        "syndrome": 1789
+      },
+      {
+        "support_mask": 51200,
+        "syndrome": 1409
+      },
+      {
+        "support_mask": 83968,
+        "syndrome": 422
+      },
+      {
+        "support_mask": 149504,
+        "syndrome": 779
+      },
+      {
+        "support_mask": 280576,
+        "syndrome": 1617
+      },
+      {
+        "support_mask": 542720,
+        "syndrome": 1542
+      },
+      {
+        "support_mask": 1067008,
+        "syndrome": 1704
+      },
+      {
+        "support_mask": 2115584,
+        "syndrome": 2036
+      },
+      {
+        "support_mask": 4212736,
+        "syndrome": 1356
+      },
+      {
+        "support_mask": 100352,
+        "syndrome": 1732
+      },
+      {
+        "support_mask": 165888,
+        "syndrome": 1129
+      },
+      {
+        "support_mask": 296960,
+        "syndrome": 307
+      },
+      {
+        "support_mask": 559104,
+        "syndrome": 356
+      },
+      {
+        "support_mask": 1083392,
+        "syndrome": 458
+      },
+      {
+        "support_mask": 2131968,
+        "syndrome": 150
+      },
+      {
+        "support_mask": 4229120,
+        "syndrome": 558
+      },
+      {
+        "support_mask": 198656,
+        "syndrome": 78
+      },
+      {
+        "support_mask": 329728,
+        "syndrome": 1300
+      },
+      {
+        "support_mask": 591872,
+        "syndrome": 1347
+      },
+      {
+        "support_mask": 1116160,
+        "syndrome": 1517
+      },
+      {
+        "support_mask": 2164736,
+        "syndrome": 1201
+      },
+      {
+        "support_mask": 4261888,
+        "syndrome": 1545
+      },
+      {
+        "support_mask": 395264,
+        "syndrome": 1977
+      },
+      {
+        "support_mask": 657408,
+        "syndrome": 2030
+      },
+      {
+        "support_mask": 1181696,
+        "syndrome": 1856
+      },
+      {
+        "support_mask": 2230272,
+        "syndrome": 1564
+      },
+      {
+        "support_mask": 4327424,
+        "syndrome": 1188
+      },
+      {
+        "support_mask": 788480,
+        "syndrome": 692
+      },
+      {
+        "support_mask": 1312768,
+        "syndrome": 538
+      },
+      {
+        "support_mask": 2361344,
+        "syndrome": 838
+      },
+      {
+        "support_mask": 4458496,
+        "syndrome": 510
+      },
+      {
+        "support_mask": 1574912,
+        "syndrome": 589
+      },
+      {
+        "support_mask": 2623488,
+        "syndrome": 785
+      },
+      {
+        "support_mask": 4720640,
+        "syndrome": 425
+      },
+      {
+        "support_mask": 3147776,
+        "syndrome": 959
+      },
+      {
+        "support_mask": 5244928,
+        "syndrome": 263
+      },
+      {
+        "support_mask": 6293504,
+        "syndrome": 91
+      },
+      {
+        "support_mask": 28672,
+        "syndrome": 1655
+      },
+      {
+        "support_mask": 45056,
+        "syndrome": 277
+      },
+      {
+        "support_mask": 77824,
+        "syndrome": 1330
+      },
+      {
+        "support_mask": 143360,
+        "syndrome": 1951
+      },
+      {
+        "support_mask": 274432,
+        "syndrome": 709
+      },
+      {
+        "support_mask": 536576,
+        "syndrome": 658
+      },
+      {
+        "support_mask": 1060864,
+        "syndrome": 572
+      },
+      {
+        "support_mask": 2109440,
+        "syndrome": 864
+      },
+      {
+        "support_mask": 4206592,
+        "syndrome": 472
+      },
+      {
+        "support_mask": 53248,
+        "syndrome": 676
+      },
+      {
+        "support_mask": 86016,
+        "syndrome": 1667
+      },
+      {
+        "support_mask": 151552,
+        "syndrome": 1070
+      },
+      {
+        "support_mask": 282624,
+        "syndrome": 372
+      },
+      {
+        "support_mask": 544768,
+        "syndrome": 291
+      },
+      {
+        "support_mask": 1069056,
+        "syndrome": 397
+      },
+      {
+        "support_mask": 2117632,
+        "syndrome": 209
+      },
+      {
+        "support_mask": 4214784,
+        "syndrome": 617
+      },
+      {
+        "support_mask": 102400,
+        "syndrome": 481
+      },
+      {
+        "support_mask": 167936,
+        "syndrome": 844
+      },
+      {
+        "support_mask": 299008,
+        "syndrome": 1558
+      },
+      {
+        "support_mask": 561152,
+        "syndrome": 1601
+      },
+      {
+        "support_mask": 1085440,
+        "syndrome": 1775
+      },
+      {
+        "support_mask": 2134016,
+        "syndrome": 1971
+      },
+      {
+        "support_mask": 4231168,
+        "syndrome": 1291
+      },
+      {
+        "support_mask": 200704,
+        "syndrome": 1899
+      },
+      {
+        "support_mask": 331776,
+        "syndrome": 561
+      },
+      {
+        "support_mask": 593920,
+        "syndrome": 614
+      },
+      {
+        "support_mask": 1118208,
+        "syndrome": 712
+      },
+      {
+        "support_mask": 2166784,
+        "syndrome": 916
+      },
+      {
+        "support_mask": 4263936,
+        "syndrome": 300
+      },
+      {
+        "support_mask": 397312,
+        "syndrome": 156
+      },
+      {
+        "support_mask": 659456,
+        "syndrome": 203
+      },
+      {
+        "support_mask": 1183744,
+        "syndrome": 101
+      },
+      {
+        "support_mask": 2232320,
+        "syndrome": 313
+      },
+      {
+        "support_mask": 4329472,
+        "syndrome": 897
+      },
+      {
+        "support_mask": 790528,
+        "syndrome": 1425
+      },
+      {
+        "support_mask": 1314816,
+        "syndrome": 1343
+      },
+      {
+        "support_mask": 2363392,
+        "syndrome": 1123
+      },
+      {
+        "support_mask": 4460544,
+        "syndrome": 1755
+      },
+      {
+        "support_mask": 1576960,
+        "syndrome": 1384
+      },
+      {
+        "support_mask": 2625536,
+        "syndrome": 1076
+      },
+      {
+        "support_mask": 4722688,
+        "syndrome": 1676
+      },
+      {
+        "support_mask": 3149824,
+        "syndrome": 1178
+      },
+      {
+        "support_mask": 5246976,
+        "syndrome": 1570
+      },
+      {
+        "support_mask": 6295552,
+        "syndrome": 1918
+      },
+      {
+        "support_mask": 57344,
+        "syndrome": 1549
+      },
+      {
+        "support_mask": 90112,
+        "syndrome": 554
+      },
+      {
+        "support_mask": 155648,
+        "syndrome": 135
+      },
+      {
+        "support_mask": 286720,
+        "syndrome": 1501
+      },
+      {
+        "support_mask": 548864,
+        "syndrome": 1418
+      },
+      {
+        "support_mask": 1073152,
+        "syndrome": 1316
+      },
+      {
+        "support_mask": 2121728,
+        "syndrome": 1144
+      },
+      {
+        "support_mask": 4218880,
+        "syndrome": 1728
+      },
+      {
+        "support_mask": 106496,
+        "syndrome": 1352
+      },
+      {
+        "support_mask": 172032,
+        "syndrome": 2021
+      },
+      {
+        "support_mask": 303104,
+        "syndrome": 703
+      },
+      {
+        "support_mask": 565248,
+        "syndrome": 744
+      },
+      {
+        "support_mask": 1089536,
+        "syndrome": 582
+      },
+      {
+        "support_mask": 2138112,
+        "syndrome": 794
+      },
+      {
+        "support_mask": 4235264,
+        "syndrome": 418
+      },
+      {
+        "support_mask": 204800,
+        "syndrome": 962
+      },
+      {
+        "support_mask": 335872,
+        "syndrome": 1688
+      },
+      {
+        "support_mask": 598016,
+        "syndrome": 1743
+      },
+      {
+        "support_mask": 1122304,
+        "syndrome": 1633
+      },
+      {
+        "support_mask": 2170880,
+        "syndrome": 1853
+      },
+      {
+        "support_mask": 4268032,
+        "syndrome": 1413
+      },
+      {
+        "support_mask": 401408,
+        "syndrome": 1077
+      },
+      {
+        "support_mask": 663552,
+        "syndrome": 1122
+      },
+      {
+        "support_mask": 1187840,
+        "syndrome": 1228
+      },
+      {
+        "support_mask": 2236416,
+        "syndrome": 1424
+      },
+      {
+        "support_mask": 4333568,
+        "syndrome": 1832
+      },
+      {
+        "support_mask": 794624,
+        "syndrome": 312
+      },
+      {
+        "support_mask": 1318912,
+        "syndrome": 406
+      },
+      {
+        "support_mask": 2367488,
+        "syndrome": 202
+      },
+      {
+        "support_mask": 4464640,
+        "syndrome": 626
+      },
+      {
+        "support_mask": 1581056,
+        "syndrome": 449
+      },
+      {
+        "support_mask": 2629632,
+        "syndrome": 157
+      },
+      {
+        "support_mask": 4726784,
+        "syndrome": 549
+      },
+      {
+        "support_mask": 3153920,
+        "syndrome": 51
+      },
+      {
+        "support_mask": 5251072,
+        "syndrome": 651
+      },
+      {
+        "support_mask": 6299648,
+        "syndrome": 983
+      },
+      {
+        "support_mask": 114688,
+        "syndrome": 1785
+      },
+      {
+        "support_mask": 180224,
+        "syndrome": 1108
+      },
+      {
+        "support_mask": 311296,
+        "syndrome": 270
+      },
+      {
+        "support_mask": 573440,
+        "syndrome": 345
+      },
+      {
+        "support_mask": 1097728,
+        "syndrome": 503
+      },
+      {
+        "support_mask": 2146304,
+        "syndrome": 171
+      },
+      {
+        "support_mask": 4243456,
+        "syndrome": 531
+      },
+      {
+        "support_mask": 212992,
+        "syndrome": 115
+      },
+      {
+        "support_mask": 344064,
+        "syndrome": 1321
+      },
+      {
+        "support_mask": 606208,
+        "syndrome": 1406
+      },
+      {
+        "support_mask": 1130496,
+        "syndrome": 1488
+      },
+      {
+        "support_mask": 2179072,
+        "syndrome": 1164
+      },
+      {
+        "support_mask": 4276224,
+        "syndrome": 1588
+      },
+      {
+        "support_mask": 409600,
+        "syndrome": 1924
+      },
+      {
+        "support_mask": 671744,
+        "syndrome": 2003
+      },
+      {
+        "support_mask": 1196032,
+        "syndrome": 1917
+      },
+      {
+        "support_mask": 2244608,
+        "syndrome": 1569
+      },
+      {
+        "support_mask": 4341760,
+        "syndrome": 1177
+      },
+      {
+        "support_mask": 802816,
+        "syndrome": 649
+      },
+      {
+        "support_mask": 1327104,
+        "syndrome": 551
+      },
+      {
+        "support_mask": 2375680,
+        "syndrome": 891
+      },
+      {
+        "support_mask": 4472832,
+        "syndrome": 451
+      },
+      {
+        "support_mask": 1589248,
+        "syndrome": 624
+      },
+      {
+        "support_mask": 2637824,
+        "syndrome": 812
+      },
+      {
+        "support_mask": 4734976,
+        "syndrome": 404
+      },
+      {
+        "support_mask": 3162112,
+        "syndrome": 898
+      },
+      {
+        "support_mask": 5259264,
+        "syndrome": 314
+      },
+      {
+        "support_mask": 6307840,
+        "syndrome": 102
+      },
+      {
+        "support_mask": 229376,
+        "syndrome": 1809
+      },
+      {
+        "support_mask": 360448,
+        "syndrome": 587
+      },
+      {
+        "support_mask": 622592,
+        "syndrome": 540
+      },
+      {
+        "support_mask": 1146880,
+        "syndrome": 690
+      },
+      {
+        "support_mask": 2195456,
+        "syndrome": 1006
+      },
+      {
+        "support_mask": 4292608,
+        "syndrome": 342
+      },
+      {
+        "support_mask": 425984,
+        "syndrome": 230
+      },
+      {
+        "support_mask": 688128,
+        "syndrome": 177
+      },
+      {
+        "support_mask": 1212416,
+        "syndrome": 31
+      },
+      {
+        "support_mask": 2260992,
+        "syndrome": 323
+      },
+      {
+        "support_mask": 4358144,
+        "syndrome": 1019
+      },
+      {
+        "support_mask": 819200,
+        "syndrome": 1515
+      },
+      {
+        "support_mask": 1343488,
+        "syndrome": 1349
+      },
+      {
+        "support_mask": 2392064,
+        "syndrome": 1049
+      },
+      {
+        "support_mask": 4489216,
+        "syndrome": 1697
+      },
+      {
+        "support_mask": 1605632,
+        "syndrome": 1298
+      },
+      {
+        "support_mask": 2654208,
+        "syndrome": 1102
+      },
+      {
+        "support_mask": 4751360,
+        "syndrome": 1782
+      },
+      {
+        "support_mask": 3178496,
+        "syndrome": 1248
+      },
+      {
+        "support_mask": 5275648,
+        "syndrome": 1624
+      },
+      {
+        "support_mask": 6324224,
+        "syndrome": 1796
+      },
+      {
+        "support_mask": 458752,
+        "syndrome": 1217
+      },
+      {
+        "support_mask": 720896,
+        "syndrome": 1174
+      },
+      {
+        "support_mask": 1245184,
+        "syndrome": 1080
+      },
+      {
+        "support_mask": 2293760,
+        "syndrome": 1380
+      },
+      {
+        "support_mask": 4390912,
+        "syndrome": 2012
+      },
+      {
+        "support_mask": 851968,
+        "syndrome": 460
+      },
+      {
+        "support_mask": 1376256,
+        "syndrome": 354
+      },
+      {
+        "support_mask": 2424832,
+        "syndrome": 62
+      },
+      {
+        "support_mask": 4521984,
+        "syndrome": 646
+      },
+      {
+        "support_mask": 1638400,
+        "syndrome": 309
+      },
+      {
+        "support_mask": 2686976,
+        "syndrome": 105
+      },
+      {
+        "support_mask": 4784128,
+        "syndrome": 721
+      },
+      {
+        "support_mask": 3211264,
+        "syndrome": 199
+      },
+      {
+        "support_mask": 5308416,
+        "syndrome": 639
+      },
+      {
+        "support_mask": 6356992,
+        "syndrome": 803
+      },
+      {
+        "support_mask": 917504,
+        "syndrome": 865
+      },
+      {
+        "support_mask": 1441792,
+        "syndrome": 975
+      },
+      {
+        "support_mask": 2490368,
+        "syndrome": 659
+      },
+      {
+        "support_mask": 4587520,
+        "syndrome": 43
+      },
+      {
+        "support_mask": 1703936,
+        "syndrome": 920
+      },
+      {
+        "support_mask": 2752512,
+        "syndrome": 708
+      },
+      {
+        "support_mask": 4849664,
+        "syndrome": 124
+      },
+      {
+        "support_mask": 3276800,
+        "syndrome": 618
+      },
+      {
+        "support_mask": 5373952,
+        "syndrome": 210
+      },
+      {
+        "support_mask": 6422528,
+        "syndrome": 398
+      },
+      {
+        "support_mask": 1835008,
+        "syndrome": 1730
+      },
+      {
+        "support_mask": 2883584,
+        "syndrome": 1950
+      },
+      {
+        "support_mask": 4980736,
+        "syndrome": 1318
+      },
+      {
+        "support_mask": 3407872,
+        "syndrome": 1840
+      },
+      {
+        "support_mask": 5505024,
+        "syndrome": 1416
+      },
+      {
+        "support_mask": 6553600,
+        "syndrome": 1236
+      },
+      {
+        "support_mask": 3670016,
+        "syndrome": 1895
+      },
+      {
+        "support_mask": 5767168,
+        "syndrome": 1503
+      },
+      {
+        "support_mask": 6815744,
+        "syndrome": 1155
+      },
+      {
+        "support_mask": 7340032,
+        "syndrome": 1069
+      }
+    ]
+  },
+  "multiplication_certificate": {
+    "nonzero_multiples": 4095,
+    "max_degree": 22,
+    "weight_distribution": {
+      "7": 253,
+      "8": 506,
+      "11": 1288,
+      "12": 1288,
+      "15": 506,
+      "16": 253,
+      "23": 1
+    },
+    "minimum_nonzero_weight": 7
+  },
+  "shape": {
+    "d": 23,
+    "m": 2048,
+    "layer_size": [
+      1,
+      23,
+      253,
+      1771
+    ],
+    "boundary": [
+      0,
+      2,
+      4,
+      26
+    ],
+    "height": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "C": 1104,
+    "t": 1771,
+    "V": 10893720,
+    "Rsort": 42764084,
+    "Q": 46114816,
+    "rounded_rhs": 1636,
+    "rounded_remainder": 204,
+    "rounded_margin": -532,
+    "V_failure_threshold": 8718336
+  },
+  "two_element_quotient_axis_weight": {
+    "8": 506,
+    "12": 1288,
+    "16": 253
+  },
+  "moment_identity_check": {
+    "sample_axis": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "degree": [
+      {
+        "degree": 1,
+        "direct": 70104,
+        "from_axis_power": 70104
+      },
+      {
+        "degree": 2,
+        "direct": 2679040,
+        "from_axis_power": 2679040
+      },
+      {
+        "degree": 3,
+        "direct": 110683728,
+        "from_axis_power": 110683728
+      },
+      {
+        "degree": 4,
+        "direct": 4856295808,
+        "from_axis_power": 4856295808
+      },
+      {
+        "degree": 5,
+        "direct": 223621173744,
+        "from_axis_power": 223621173744
+      },
+      {
+        "degree": 6,
+        "direct": 10715649929920,
+        "from_axis_power": 10715649929920
+      },
+      {
+        "degree": 7,
+        "direct": 530922499561488,
+        "from_axis_power": 530922499561488
+      },
+      {
+        "degree": 8,
+        "direct": 27062346237891328,
+        "from_axis_power": 27062346237891328
+      }
+    ]
+  },
+  "cyclic_obstruction": {
+    "group_order": 2048,
+    "moment": [
+      {
+        "degree": 1,
+        "complete_group_moment_mod_2048": 1024,
+        "linear_coefficient": 254,
+        "P_modulus": 1024,
+        "P_residue": 512,
+        "v2_P_lower_bound": 9
+      },
+      {
+        "degree": 2,
+        "complete_group_moment_mod_2048": 1024,
+        "linear_coefficient": 232,
+        "P_modulus": 256,
+        "P_residue": 128,
+        "v2_P_lower_bound": 7
+      },
+      {
+        "degree": 3,
+        "complete_group_moment_mod_2048": 0,
+        "linear_coefficient": 190,
+        "P_modulus": 1024,
+        "P_residue": 0,
+        "v2_P_lower_bound": 10
+      },
+      {
+        "degree": 4,
+        "complete_group_moment_mod_2048": 1024,
+        "linear_coefficient": 112,
+        "P_modulus": 128,
+        "P_residue": 64,
+        "v2_P_lower_bound": 6
+      },
+      {
+        "degree": 5,
+        "complete_group_moment_mod_2048": 0,
+        "linear_coefficient": -26,
+        "P_modulus": 1024,
+        "P_residue": 0,
+        "v2_P_lower_bound": 10
+      },
+      {
+        "degree": 6,
+        "complete_group_moment_mod_2048": 1024,
+        "linear_coefficient": -248,
+        "P_modulus": 256,
+        "P_residue": 128,
+        "v2_P_lower_bound": 7
+      },
+      {
+        "degree": 7,
+        "complete_group_moment_mod_2048": 0,
+        "linear_coefficient": -530,
+        "P_modulus": 1024,
+        "P_residue": 0,
+        "v2_P_lower_bound": 10
+      },
+      {
+        "degree": 8,
+        "complete_group_moment_mod_2048": 1024,
+        "linear_coefficient": -608,
+        "P_modulus": 64,
+        "P_residue": 32,
+        "v2_P_lower_bound": 5
+      }
+    ],
+    "final_congruence": "P_8 is divisible by 32; P_8 equals the number of odd axes modulo 32.",
+    "conclusion": "All 23 axis labels would be even, contradicting a complete cyclic transversal."
+  },
+  "all_checks_passed": true,
+  "cpu_seconds": 0.014153000000000002,
+  "source_sha256": "7b14c1896d8e3cdfd5dc6efabc0c794f266ad35b9dab71ba0aa2e1dcef4fbb11"
+}

@@ -26,6 +26,10 @@
 | 生成元交理想的双向覆盖递归、逐缺口树补偿；严格恢复既有组合证书的失败样本 | [`local-cover.md`](../work/local-cover.md)、[`review-local-cover.md`](../work/review-local-cover.md)；仍为充分条件 |
 | 跨目标进位的整数消去、纤维端点压缩与保留环境坐标的切片递推 | [`carry-allocation.md`](../work/carry-allocation.md)；包含未用位置、负误差与跨方向转移不可省略的真实例 |
 | 任意最小生成元模数的纤维恒等式；最大模数的等价回绕计数及无限等号族 | [`generator-modulus.md`](../work/generator-modulus.md)；最大模数候选本身仍未证明 |
+| 最大模数的精确层分解及任意维混合进位族；逐层非负与独立分解松弛的无界失败 | [`max-modulus-structure.md`](../work/max-modulus-structure.md)、[`factorization-coherence.md`](../work/factorization-coherence.md)、[`review-factorization-coherence.md`](../work/review-factorization-coherence.md) |
+| 跨方向祖先槽运输的精确 Hall 缺额式与单顶点容量限制 | [`carry-transport.md`](../work/carry-transport.md)；全部下闭子域的统一预算仍未证明 |
+| 二十三维平方自由三次球的非循环反例及全部循环标签的八阶矩排除 | [`cubic-shadow.md`](../work/cubic-shadow.md)、[`review-cubic-shadow.md`](../work/review-cubic-shadow.md)；不否定循环候选或 Wilf |
+| 四生成元共振无限族的 Wilf 证明、旧权预算无界损失、五生成元交理想极小基数无界性及完整树目标公式 | [`cover-loss.md`](../work/cover-loss.md)；[`local-cover-boundary.md`](../work/local-cover-boundary.md)、[`review-local-cover-boundary.md`](../work/review-local-cover-boundary.md) 独立区分默认选树与完整优化 |
 
 联合证书的具体形式为：给定半群 \(S\) 和 genus 上限 \(G\ge g(S)\)，令
 
@@ -160,6 +164,30 @@ S_n=\langle5n-3,6n-4,6n-3\rangle
 
 十四点实际例进一步说明容量需要跨方向转移：唯一非零的正纤维剩余为 \(1\)，该纤维顶点却为极大点，所在方向没有几何容量；全部 \(C=28\) 来自其他方向。于是同方向逐纤维支付已经失败，一般仍需证明 \(\sum\Psi\le m-1-r+C\)，或使用实际商项 \(K\) 的相应界。证明、反例闭式与定向核验见 [`carry-allocation.md`](../work/carry-allocation.md)。
 
+### 跨方向运输的精确缺额
+
+把每个纤维顶点的正 \(\Psi\) 项汇总为需求 \(p(t)\)，负 \(\Psi\) 的绝对总量记为 \(n_\Psi\)，另设公共池 \(A=m-1-r+n_\Psi\)。每个满足 \(y+e_i\notin B\) 的原边界方向提供 \(y_i+1\) 份槽，每份有 \(1\le\ell\le h_B(y)\) 层；只允许支付满足 \(y\le t\)、\(\ell\le|t-y|\) 的需求。方向可以改变，祖先和层数限制必须保留。
+
+对下闭 \(D\subseteq B\)，令
+
+\[
+C_D^B=\sum_{y\in D}b_B(y)h_D(y),
+\qquad
+\Delta=\max_{D\text{ 下闭}}\bigl(p(D)-C_D^B\bigr).
+\]
+
+槽网络的最小未匹配数恰为 \(\Delta\)，加上公共池后恰为 \(\max(0,\Delta-A)\)。因此所定义的运输模型完全支付，当且仅当 \(\Delta\le A\)。这里始终保留原域的 \(b_B\)，不能换成 \(b_D\)；\(D=B\) 仅恢复 \(H\le C\)，其余子域提出了更强要求。
+
+模标签双射还强制单个坐标极大点的容量。若 \(Z=\{j:t_j=0\}\)、\(M_t=\{i:t+e_i\text{ 是极小禁点}\}\)，则
+
+\[
+|M_t|\le|B\cap\mathbb N^Z|,
+\qquad
+C_{\downarrow t}^B\ge\sum_{i\notin M_t}(t_i+1).
+\]
+
+满支撑时右端至少为 \(|t|+d-1-\max_i t_i\)。多个顶点可共享槽，故不能直接相加这些界。十四点型截断无限族已解析满足该运输证书；三个指定实例的 63 个整数运输原子也均核验通过，其中 83 点例使用非实际目标 \(r=22\)。三个实例均没有未匹配需求，尚未数值触及非空最坏割及公共池配送；一般结论依靠 Hall 证明，普遍预算仍未知。详见 [`carry-transport.md`](../work/carry-transport.md)。
+
 ## 差集兼容与商群矩
 
 差集注入不仅提供大小约束。当某个已证单射集 \(X\) 恰有 \(m\) 个点时，它与 \(B\) 都遍历群标签，因此向量总和之差 \(s(X)-s(B)\) 必落入 \(\ker\phi\)。把这些关系连同 \(m\mathbb Z^d\) 和 \(2s(B)\) 生成的格记为 \(L\)，必有
@@ -188,6 +216,29 @@ B_d=\{x\in\mathbb N^d:|x|\le3,\ x_1x_2=0\},\quad d\ge4
 \]
 
 这些全部模矩等价于每个商标签频数模 \(p\) 都为 \(q\)。当 \(q<p\) 时，非负性与总数使它们进一步等价于精确均匀频数；\(q\ge p\) 时不能这样推断。对十七点例，一、二阶矩直接给出轴标签与三次点碰撞；十八点例还需最后的精确纤维计数。矩约束与核格互补，但尚未统一控制 \(V\)、\(C-H\) 或 \(K-H\)。完整推导见 [`quotient-moment.md`](../work/quotient-moment.md)。
+
+### 高维非循环边界
+
+任意有限阿贝尔群版本的全维三次条件 \(C\ge t\)，以及取整排序条件 \(C\ge\lfloor(Q-R_{\rm sort})/m\rfloor\)，均已被严格否定。取
+
+\[
+B=\{x\in\{0,1\}^{23}:|x|\le3\},
+\qquad |B|=2048.
+\]
+
+以 \(T^i\bmod(T^{11}+T^9+T^7+T^6+T^5+T+1)\)、\(0\le i\le22\) 为轴标签，在商环的加法群 \(\mathbb F_2^{11}\) 中，这 2048 个点恰好遍历全部标签。完整标签与独立多项式计算均已核验，且
+
+\[
+C=1104<1771=t,
+\qquad
+\left\lfloor\frac{Q-R_{\rm sort}}{2048}\right\rfloor=1636>C.
+\]
+
+这个布尔形状还自动通过全部单个 Minkowski 差集基数测试：若 \(A+D\subseteq B\)，逐坐标反射给出 \(|A-D|=|A+D|\le|B|\)。因此仅靠这类测试不能排除它，也不能证明已被该构造否定的阿贝尔群加强式。
+
+同一形状却不可能完整标记循环群 \(\mathbb Z/2048\mathbb Z\)。假设循环轴标签为 \(u_i\)，记 \(P_k=\sum_i u_i^k\)。前七阶子集和矩逐阶强制 \(64\mid P_k\)，第八阶强制 \(32\mid P_8\)。但 \(P_8\bmod32\) 等于奇数标签数，后者最多为 23，故全部标签为偶数，违背满射。证明对分母先乘六整数化，再使用整除性，未把偶数当作模数下的单位。
+
+因此非循环反例不能成为真实 Apéry 反例，循环群专属的两项候选仍未判定。后续必须使用循环群或更具体的半群结构；不能把三维的阿贝尔群定理外推到全维。完整构造、八阶矩证明及独立复核见 [`cubic-shadow.md`](../work/cubic-shadow.md)、[`review-cubic-shadow.md`](../work/review-cubic-shadow.md)。
 
 ## 固定 multiplicity 的有限约化
 
@@ -372,6 +423,50 @@ H_a=g-U_a,\qquad K_a=d|L|-U_a.}
 
 无限等号族 \(S=m\mathbb N\cup[km,\infty)\)、\(m\ge2,k\ge1\)，在最大模数 \(a=(k+1)m-1\) 下有 \(K_a=H_a=0\)。两阶段定向 gluing 检查完成 \(1300+2848\) 次 canonical 评估，未找到 \(H_a>0\)；次数含坐标次序和重复半群。另有 \(\langle8,10,12,14,15\rangle\) 满足 \(U_a=g=13\)、\(K_a=W=23>0\)，故候选取等号不迫使 Wilf 取等号。完整证明、量词说明、三例独立有限闭包重构与计算范围见 [`generator-modulus.md`](../work/generator-modulus.md)。
 
+### 层结构与分解兼容性
+
+对每个正阈值 \(\theta=c-ja\)、\(j\in\mathbb N\)，令 \(N_\theta=\#\{y\in B_a:\lambda\cdot y<\theta\}\)、\(B_\theta=\sum_{\lambda\cdot y<\theta}b(y)\)、\(\ell_\theta=\min(a,\theta)\)。加权回绕和缺口数有精确层分解
+
+\[
+U_a=\sum_\theta(dN_\theta-B_\theta),\qquad
+g=\sum_\theta(\ell_\theta-N_\theta),\qquad
+U_a-g=\sum_\theta(eN_\theta-B_\theta-\ell_\theta).
+\]
+
+已证明任意 \(d\ge2\) 维的混合进位族满足候选。取 \(L_i\ge2\)、\(q=L_d\ge3\)、\(\beta_i=\prod_{j<i}L_j\)、\(B_0=\beta_d\)，以及 \(a=qB_0-1\)、\(\lambda_i=a-\beta_i\)。这些生成元均最小，Apéry 形状是边长 \(L_i\) 的方盒删去最高角，每个分解唯一。若 \(h_0=\sum_{i<d}(L_i-1)\)，则
+
+\[
+U_a-g=B_0-h_0-1\ge0
+\]
+
+对全部次序成立。固定四生成元子族
+
+\[
+S_t=\langle4t-1,4t+1,4t+2,4t+3\rangle,\qquad t\ge2,
+\]
+
+有 \(U_a-g=1\)，但在 \(\theta=a+5\) 层的余量为 \(9-4t\to-\infty\)（\(t\ge3\)）。因此即使分解唯一，也必须跨层补偿。详见 [`max-modulus-structure.md`](../work/max-modulus-structure.md)。
+
+分解选择也不能逐个独立松弛。对
+
+\[
+S_q=\langle4q,5q,6q,7q,7q+1\rangle,\qquad q\ge2,
+\]
+
+若在每个实际 Apéry 值上分别最小化回绕成本，忽略共同下闭截面要求，则得到
+
+\[
+U_{\rm ind}=2q^2+3q-1-\left\lfloor\frac{q+2}{4}\right\rfloor,
+\qquad
+g-U_{\rm ind}
+=\frac{3q^2-7q+2}{2}+\left\lfloor\frac{q+2}{4}\right\rfloor
+\longrightarrow\infty.
+\]
+
+最小实例 \(q=2\) 有 \(U_{\rm ind}=12<g=13\)，但全部 28 个下闭截面都满足 \(U_a\ge13\)。要在值 32 上选用零成本分解 \(4\cdot8\)，就必须同时在值 24 上选用 \(3\cdot8\)，其增加的成本抵消了独立优化所得节省。24 个坐标次序只产生其中 13 个不同 lex 截面；没有把其余截面断言为不可能由任何单项式次序得到。无限族公式、完整小例分类和独立复核见 [`factorization-coherence.md`](../work/factorization-coherence.md)、[`review-factorization-coherence.md`](../work/review-factorization-coherence.md)。
+
+另一次固定预算、排除其余生成元公因数大于一的定向检查完成 30,526 次 canonical 评估，约 26.003 CPU 秒，未找到 \(H_a>0\)。保存例 \(\langle40,45,46,47\rangle\) 有 \(U_a=g=167\)、\(K_a=W=202\)，经独立成员闭包与纤维重构核验。统计包含重复半群和不同次序，见 [`max-modulus-adversary.md`](../work/max-modulus-adversary.md)；不能据此判定一般候选。
+
 ## 终点残余与缺口覆盖
 
 对 \(S\ne\mathbb N\)，记全 Apéry 图的精确商权递推为 \(L_q^A\)，其未捕获项为 \(T=K-L_q^A\)。令 \(k_w=\lfloor(M-w)/m\rfloor\)、\(f_*\) 为最小 pseudo-Frobenius 元素、\(h_*=\lfloor(F-f_*)/m\rfloor\)，并令 \(n_f=|S\cap[0,f]|\)、\(n=|L|\)。独立证明得到锐界
@@ -421,6 +516,45 @@ v_r(Q)=\max_{p\in Q}(p+a_{[r-p]_m}).
 
 新的独立实现先完成全部局部上下界与证书，再构造真实覆盖作审计，复现上述补偿且逐条见证一致。仅知道局部分支交非空仍不够：同一 \(S\) 的缺口 \(1100\) 有两个大小均为二、交为一点的支持，局部权 LP 只能给二，真实并为三。完整交理想计数缩小了损失，但没有统一迫使新证书对所有半群为非负。完整证明与独立审查见 [`local-cover.md`](../work/local-cover.md)、[`review-local-cover.md`](../work/review-local-cover.md)。
 
+### 完整树目标的边界
+
+默认最大旧交集权树的升级证书并不总是非负。新实例
+
+\[
+S=\langle181,349,350,363\rangle,
+\qquad(c,g,|L|,W)=(4369,2900,1469,1507)
+\]
+
+的默认树权为 27578、局部补偿为 329，常数项为 \(-28029\)，故证书为 \(-122\)。删除边 \((4084,4097)\)、加入 \((4032,4368)\) 后，树权降至 27519，补偿升至 562，证书变为 \(52>0\)。这只否定了默认选树策略的普遍成功，既未穷尽所有旧最大权树，也没有否定优化全部树后的证书。独立重构在构造真实覆盖前先完成递归，复现两棵树的全部补偿；见 [`local-cover-boundary.md`](../work/local-cover-boundary.md)、[`review-local-cover-boundary.md`](../work/review-local-cover-boundary.md)。
+
+令 \(\Phi(T)=\sum_x\max\{\ell(x)-1,k_T(x)\}\)，则完整目标的损失精确为
+
+\[
+O-\Phi(T)=
+\sum_{x\in G}\min\{d(x)-\ell(x),\operatorname{comp}(T[C(x)])-1\}.
+\]
+
+只有局部计数不精确且同一支持在树上不连通，才留下误差。\(\Phi\) 是边集上的单调超模函数，故最大化旧线性树权并不等价于最大化它。对 type 至多三，任何树的损失都为零；type 为四时，若 \(w_i\) 统计支持为 \(\operatorname{PF}\setminus\{f_i\}\)、\(\ell=2\) 的缺口，则最优树损失为 \(\min_iw_i\)。
+
+包含上述失败样本的共振族本身已经全部证明 Wilf。对 \(r\ge4\)，令
+
+\[
+m=r^2+r-1,\qquad
+S_r=\langle m,2m-r,2m-r+1,2m+1\rangle.
+\]
+
+显式 Apéry 与 PF 公式给出
+
+\[
+c=2r^3-2r+1,\quad
+g=\frac{4r^3-7r+3}{3},\quad
+W=\frac{2r^3+10r-3}{3}>0.
+\]
+
+其中旧非负单集权预算即使用完整局部 LP 和精确子计数，累计损失仍至少为 \((r-5)(r-4)\)，随参数无界。这个结论不能外推成升级后的二阶交计数或优化树证书失败。
+
+另已证明未来极小集合满足 \(Y_x^{\min}(p,q)=(x+\operatorname{Min}_{\preceq_S}((p+S)\cap(q+S)))\cap G\)。其大小在 \(e\le3\) 时至多为 3，却在固定 \(e=5\) 的真实无限族中无界。这排除了只用 embedding dimension 限制交基大小的捷径；基数大不自动造成数值误差大，因为子支持截断与重叠仍可消去误差。全部证明、正误差分解与六组固定核验见 [`cover-loss.md`](../work/cover-loss.md)。
+
 ## 计算边界
 
 | 范围 | 本轮实际核验 | 不能据此声称 |
@@ -447,6 +581,13 @@ v_r(Q)=\max_{p\in Q}(p+a_{[r-p]_m}).
 | 交理想局部覆盖 | 四例共 73,363 个非空交判据；独立成员实现复现 \(S_{89}\) 的全部 157 份补偿见证 | 四例通过意味着新覆盖证书普遍成立 |
 | 跨目标消去与切片 | 两个无限族的八个参数例、两个既有真实例及不完整子集诊断；精确式全部通过 | 可以删去未用位置、负误差或仅在同方向支付 |
 | 最大生成元模数 | 七个固定半群的 38 个模数，及 \(1300+2848\) 次定向 gluing canonical 核验；约 13.662 秒 | 评估对应互异半群，或最大模数的 \(U_a\ge g\) 已证明 |
+| 非循环三次球 | 全部 2048 个标签及 4095 个非零倍式核验；独立长除与完整标签重建通过 | 得到了循环标签或 Wilf 反例；循环排除由八阶矩证明 |
+| 跨方向运输 | 三个指定实例的 63 个整数原子全部复核；83 点例目标为 22 | 已数值覆盖非空最坏割、公共池或负池配送，以及一般 Hall 预算 |
+| 最大模数层结构 | 15 个指定实例的唯一分解、层数及混合进位公式通过 | 逐层非负；固定四生成元族已有无界单层亏损 |
+| 分解兼容性 | 八个指定族参数、最小例全部 28 个下闭截面及 24 个坐标次序通过 | 独立选择分解有效，或坐标 lex 列表等于全部单项式次序截面 |
+| 最大模数定向对抗 | 30,526 次 canonical 评估，约 26.003 CPU 秒；保存等号例独立重构通过 | 评估均为不同半群或已排除所有候选失败 |
+| 新局部覆盖边界 | 共振参数检查四例即停止；默认证书 \(-122\)，固定实例一次换边后 \(52\)；搜索及后处理共约 1.903 秒 | 所有旧最大权树失败、所有树失败，或过滤范围被穷尽 |
+| 覆盖损失无限族 | 六个固定参数检查 46 个旧权损失点与 17 个排序路径断裂点；约 0.0074 秒 | 旧权损失或交基基数无界意味着升级证书的数值损失无界 |
 
 所有正式结果附脚本、命令与机器可读输出。两种覆盖边界搜索合计约 6 秒，截断反例发现约 0.012 秒。关键证书以精确整数、独立加法闭包或有理计算复核；一轮暴露点搜索使用 SciPy 线性规划作为筛选工具，不作为证明。没有重跑输入论文需要大规模集群的范围。证明复核采用独立推导和不同算法；本轮未做 Lean 形式化。
 
@@ -454,7 +595,7 @@ v_r(Q)=\max_{p\in Q}(p+a_{[r-p]_m}).
 
 最有信息增益的问题仍是半群结构如何强制 \(K\ge H\)。相关分解把问题定位为高次移位误差之和如何受几何层数、未用正进位位置和负进位共同控制；\(C\ge J\) 与 \(C\ge J'\) 均已否定，不再要求普遍逐项支付。次数至多二、以及 \(d\le3\) 的三次形状已完整覆盖；后续几何反例搜索至少同时满足未覆盖次数与维数、\(C\ge2\) 和 \(R_{\min}+m(C+1)\le Q\)。现有 48 秒启发式搜索没有满足该筛选的样本，不构成证明。
 
-本批把这些问题具体化为四个可继续检验的机制：饱和差集与 Hall 紧集产生的核关系能否统一控制取整几何量；纤维压缩后能否保留未用位置和负误差并完成跨方向支付；交理想递归对多个不可比较未来缺口的损失如何受控；最大生成元最小性能否强制 \(U_a\ge g\)。目前只建立了各自的精确式、必要条件或局部证书，没有将任一路线的有限成功解释成一般正性。
+本批进一步收紧了四条路线的要求。高维非循环构造已否定两个阿贝尔群加强式，后续需使用循环群矩、核指数或真实成本结构；祖先运输已精确化为全部下闭子域的 Hall 预算，单顶点界不足以处理共享槽；局部覆盖必须优化完整超模树目标并控制交估计的正误差，默认旧最大权树已经失败；最大模数候选必须同时保留下闭分解兼容性与层间补偿，两个独立松弛均有无界失败。各条一般正性仍未证明。
 
 终点残余的上界本身不能替代补偿下界。固定 \(m\) 窗口内的统一排除也是独立方向；亏损锐常数本身不能再提高，后续必须利用其他结构。
 

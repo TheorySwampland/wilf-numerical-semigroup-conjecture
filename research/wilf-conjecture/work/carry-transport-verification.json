@@ -1,0 +1,1857 @@
+{
+  "scope": "Three fixed certificates only; no enumeration or random search.",
+  "candidate": "Layered ancestor transport using original boundary multiplicity.",
+  "source_sha256": "aadb7157e7fd09742f5c64ab3e56d2b71095890b22ad1d00ab5bd6b3c522e574",
+  "elapsed_seconds": 0.009276374999899417,
+  "all_certificates_pass": true,
+  "case": [
+    {
+      "m": 14,
+      "weights": [
+        22,
+        23,
+        57,
+        61,
+        62,
+        63
+      ],
+      "target": 13,
+      "actual_maximum_target": 13,
+      "target_is_actual_maximum": true,
+      "dimension": 6,
+      "C": 28,
+      "actual_K": 36,
+      "G": 1,
+      "H": 1,
+      "positive_Psi_mass": 1,
+      "negative_Psi_mass": 0,
+      "root_pool_L0": 0,
+      "free_pool_A": 0,
+      "nonzero_fiber": [
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "Psi": 1
+        }
+      ],
+      "supply_node_count": 7,
+      "allowed_supply_tip_edge_count": 6,
+      "maximum_geometric_integer_flow": 1,
+      "minimum_cut_capacity": 1,
+      "maximum_lower_ideal_deficit": 0,
+      "min_cut_ideal": [],
+      "min_cut_ideal_demand": 0,
+      "min_cut_ideal_capacity_with_original_boundary": 0,
+      "geometric_transport_atom": [
+        {
+          "source": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "free_pool_delivery": [],
+      "free_pool_used": 0,
+      "unmatched_after_free_pool": 0,
+      "candidate_holds": true
+    },
+    {
+      "m": 20,
+      "weights": [
+        32,
+        33,
+        81,
+        82,
+        83,
+        87,
+        88,
+        89,
+        90,
+        91,
+        94,
+        95
+      ],
+      "target": 19,
+      "actual_maximum_target": 19,
+      "target_is_actual_maximum": true,
+      "dimension": 12,
+      "C": 70,
+      "actual_K": 90,
+      "G": 1,
+      "H": 1,
+      "positive_Psi_mass": 1,
+      "negative_Psi_mass": 0,
+      "root_pool_L0": 0,
+      "free_pool_A": 0,
+      "nonzero_fiber": [
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "Psi": 1
+        }
+      ],
+      "supply_node_count": 7,
+      "allowed_supply_tip_edge_count": 6,
+      "maximum_geometric_integer_flow": 1,
+      "minimum_cut_capacity": 1,
+      "maximum_lower_ideal_deficit": 0,
+      "min_cut_ideal": [],
+      "min_cut_ideal_demand": 0,
+      "min_cut_ideal_capacity_with_original_boundary": 0,
+      "geometric_transport_atom": [
+        {
+          "source": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "free_pool_delivery": [],
+      "free_pool_used": 0,
+      "unmatched_after_free_pool": 0,
+      "candidate_holds": true
+    },
+    {
+      "m": 83,
+      "weights": [
+        558,
+        580,
+        823,
+        161,
+        817,
+        559
+      ],
+      "target": 22,
+      "actual_maximum_target": 79,
+      "target_is_actual_maximum": false,
+      "dimension": 6,
+      "C": 760,
+      "actual_K": 4197,
+      "G": 61,
+      "H": 1,
+      "positive_Psi_mass": 61,
+      "negative_Psi_mass": 0,
+      "root_pool_L0": 60,
+      "free_pool_A": 60,
+      "nonzero_fiber": [
+        {
+          "axis": 1,
+          "tip": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 1,
+          "tip": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 1,
+          "tip": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            3,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 1,
+          "tip": [
+            2,
+            0,
+            0,
+            2,
+            0,
+            1
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            2,
+            0,
+            2
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            2,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            3,
+            0,
+            2
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            4,
+            0,
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            5,
+            0,
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            6,
+            0,
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            7,
+            0,
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            8,
+            0,
+            0
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            0,
+            0,
+            8,
+            0,
+            1
+          ],
+          "Psi": 8
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            0,
+            0,
+            4,
+            0,
+            2
+          ],
+          "Psi": 4
+        },
+        {
+          "axis": 4,
+          "tip": [
+            1,
+            0,
+            0,
+            8,
+            0,
+            0
+          ],
+          "Psi": 7
+        },
+        {
+          "axis": 4,
+          "tip": [
+            1,
+            0,
+            0,
+            7,
+            0,
+            1
+          ],
+          "Psi": 4
+        },
+        {
+          "axis": 4,
+          "tip": [
+            2,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 6,
+          "tip": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 6,
+          "tip": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            3
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 6,
+          "tip": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            3
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 6,
+          "tip": [
+            0,
+            0,
+            0,
+            3,
+            0,
+            3
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 6,
+          "tip": [
+            0,
+            0,
+            0,
+            4,
+            0,
+            2
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 6,
+          "tip": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 6,
+          "tip": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 6,
+          "tip": [
+            1,
+            0,
+            0,
+            2,
+            0,
+            2
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 6,
+          "tip": [
+            1,
+            0,
+            0,
+            3,
+            0,
+            2
+          ],
+          "Psi": 1
+        }
+      ],
+      "supply_node_count": 201,
+      "allowed_supply_tip_edge_count": 809,
+      "maximum_geometric_integer_flow": 61,
+      "minimum_cut_capacity": 61,
+      "maximum_lower_ideal_deficit": 0,
+      "min_cut_ideal": [],
+      "min_cut_ideal_demand": 0,
+      "min_cut_ideal_capacity_with_original_boundary": 0,
+      "geometric_transport_atom": [
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            3
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            3
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 3,
+          "tip": [
+            0,
+            0,
+            0,
+            3,
+            0,
+            3
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 3,
+          "tip": [
+            0,
+            0,
+            0,
+            3,
+            0,
+            3
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 3,
+          "tip": [
+            0,
+            0,
+            0,
+            4,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 4,
+          "tip": [
+            0,
+            0,
+            0,
+            4,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 4,
+          "tip": [
+            0,
+            0,
+            0,
+            4,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 4,
+          "tip": [
+            0,
+            0,
+            0,
+            4,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 5,
+          "tip": [
+            0,
+            0,
+            0,
+            4,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 5,
+          "tip": [
+            0,
+            0,
+            0,
+            8,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 5,
+          "tip": [
+            0,
+            0,
+            0,
+            8,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 6,
+          "tip": [
+            0,
+            0,
+            0,
+            8,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 6,
+          "tip": [
+            0,
+            0,
+            0,
+            8,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 6,
+          "tip": [
+            0,
+            0,
+            0,
+            8,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 7,
+          "tip": [
+            0,
+            0,
+            0,
+            8,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 7,
+          "tip": [
+            0,
+            0,
+            0,
+            8,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 7,
+          "tip": [
+            0,
+            0,
+            0,
+            8,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 8,
+          "tip": [
+            1,
+            0,
+            0,
+            7,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 8,
+          "tip": [
+            1,
+            0,
+            0,
+            7,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 8,
+          "tip": [
+            1,
+            0,
+            0,
+            7,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            1,
+            0,
+            0,
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            1,
+            0,
+            0,
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 3,
+          "tip": [
+            1,
+            0,
+            0,
+            3,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 3,
+          "tip": [
+            1,
+            0,
+            0,
+            3,
+            0,
+            2
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            4,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            5,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            6,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            1,
+            0,
+            0,
+            7,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            1,
+            0,
+            0,
+            7,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 3,
+          "tip": [
+            2,
+            0,
+            0,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 3,
+          "tip": [
+            2,
+            0,
+            0,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            1,
+            0,
+            0,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 3,
+          "tip": [
+            1,
+            0,
+            0,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 4,
+          "tip": [
+            1,
+            0,
+            0,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 5,
+          "tip": [
+            1,
+            0,
+            0,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 6,
+          "tip": [
+            1,
+            0,
+            0,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 7,
+          "tip": [
+            1,
+            0,
+            0,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            2,
+            0,
+            0,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            2,
+            0,
+            0,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "axis": 5,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            2,
+            0,
+            0,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 3,
+          "tip": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "source": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 4,
+          "tip": [
+            2,
+            0,
+            0,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 2,
+          "tip": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 3,
+          "tip": [
+            3,
+            0,
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            1,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            3,
+            0,
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axis": 2,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "source": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axis": 3,
+          "copy": 0,
+          "level": 1,
+          "tip": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "free_pool_delivery": [],
+      "free_pool_used": 0,
+      "unmatched_after_free_pool": 0,
+      "candidate_holds": true
+    }
+  ]
+}
