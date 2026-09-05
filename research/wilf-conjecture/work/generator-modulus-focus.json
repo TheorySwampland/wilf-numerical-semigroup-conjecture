@@ -1,0 +1,48 @@
+{
+  "scope": "focused gluing neighborhood; fixed low-W bases; no random proposals",
+  "seconds_limit": 8.0,
+  "checked": 2848,
+  "attempted": 2124,
+  "best": {
+    "modulus": 15,
+    "weights": [
+      8,
+      10,
+      12,
+      14
+    ],
+    "M": 36,
+    "c": 22,
+    "g": 13,
+    "n": 9,
+    "e": 5,
+    "R": 315,
+    "Q": 315,
+    "K": 23,
+    "H": 0,
+    "W": 23,
+    "max_degree": 3,
+    "U": 13,
+    "U_minus_g": 0,
+    "base_generators": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "q": 2,
+    "offset": 1,
+    "generators": [
+      8,
+      10,
+      12,
+      14,
+      15
+    ]
+  },
+  "counterexample": null,
+  "stopped_on_time": false,
+  "elapsed_seconds": 3.657,
+  "script_sha256": "1ee6dc41512190e9a5bae14d492ade7fa4a2e56527de2b693575cd277aa5a12e",
+  "helper_sha256": "b0ab3184b928a39c6ef430b6812dc153ca3abbc7a6bf979a36236358ef5b77a2"
+}

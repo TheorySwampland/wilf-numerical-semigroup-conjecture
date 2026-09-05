@@ -33,12 +33,18 @@
 | [`work/cubic-bound.md`](work/cubic-bound.md) | 十三点真实三次形状：几何、递推与最终商项均可能小于高次粗界 \(J\) |
 | [`work/higher-degree-bound.md`](work/higher-degree-bound.md) | 一般高次恒等式独立复核、四次单例及方盒删角无限族 |
 | [`work/correlated-carry.md`](work/correlated-carry.md) | 全次数共享正进位位置、移位二分递推与精确带符号误差 |
+| [`work/carry-allocation.md`](work/carry-allocation.md) | 跨目标整数消去、纤维端点压缩及不可省略的未用位置与负误差 |
 | [`work/cubic-packing.md`](work/cubic-packing.md) | 三维以内三次形状的完整分类、十五个差集与三个商群证书、相应 Wilf 推论 |
 | [`work/cubic-single-bound.md`](work/cubic-single-bound.md) | 同一十八类候选的完整循环系数排除及共享枚举依赖 |
 | [`work/shifted-boundary.md`](work/shifted-boundary.md) | 改进粗界 \(J'\) 仍不能由几何层数普遍支付的真实无限族 |
 | [`work/rounded-geometry.md`](work/rounded-geometry.md) | 取整筛选的重数差等价式、\(C=1\) 完整分类与混合点差集约束 |
 | [`work/rounded-adversary.md`](work/rounded-adversary.md) | 两阶段有界定向搜索与完整保存证书；没有证明取整筛选普遍成立 |
 | [`work/terminal-carry.md`](work/terminal-carry.md) | 终点层数与最大缺口尾损的锐上界、加法偏移及遗漏重叠公式 |
+| [`work/packing-allocation.md`](work/packing-allocation.md) | 多个饱和差集的强制核格、分离图及 Hall 紧集约束 |
+| [`work/quotient-moment.md`](work/quotient-moment.md) | 素阶商的模矩必要条件、精确均匀性阈值及两个排除应用 |
+| [`work/local-cover.md`](work/local-cover.md) | 交理想的双向局部递归、树的逐缺口补偿及旧失败样本的恢复 |
+| [`work/generator-modulus.md`](work/generator-modulus.md) | 任意最小生成元模数的精确式；最大模数候选的等价计数及未解边界 |
+| [`work/transversal-flip.md`](work/transversal-flip.md) | 十一个给定循环横截面替换分量的完整有限检查及覆盖限制 |
 | [`work/deformation-sharpness.md`](work/deformation-sharpness.md) | 纤维亏损锐常数 \(1/2\)、固定 \(m\) 的有限窗口及实际渐近锐族 |
 | [`work/counting-route.md`](work/counting-route.md) | 两层、稀疏三层证明及和集碰撞公式 |
 | [`work/pruning-benchmark.md`](work/pruning-benchmark.md) | 联合后代剪枝、无限非冗余族与小范围基准 |
@@ -49,9 +55,11 @@
 
 本机独立枚举 genus 不超过 20 的 93,142 个半群，全部满足 Wilf；genus 不超过 8 的 156 个还与另一种 gap 子集枚举逐一比对。这只校验本单元实现，未扩大输入论文所报告的 genus 100/120 范围。
 
-极大缺口的树证书在上述枚举中超出 \(t\le e-1\) 条件多覆盖 3,715 个半群，仍有 5 个不能判定；加入覆盖重数界可恢复这 5 个。但更深的明确样本 \(\langle89,169,170,179\rangle\) 使两界组合仍为负，实际 \(W=515\)。所有结果均不主张文献新颖性。
+极大缺口的树证书在上述枚举中超出 \(t\le e-1\) 条件多覆盖 3,715 个半群，仍有 5 个不能判定；加入覆盖重数界可恢复这 5 个。更深的明确样本 \(\langle89,169,170,179\rangle\) 使两界组合仍为负；后续交理想局部递归与逐缺口树补偿将其证书下界从 \(-17\) 提高到 \(172\)，实际 \(W=515\)。新证书对全部半群非负仍未证明。所有结果均不主张文献新颖性。
 
-任意残数及真实最大元的模端点候选都已否定。十四点实际例有 \(R=441<455\)，但 \(K=36\) 补足 \(H=1\)，真实 \(W=35\)。粘合得到固定 \(e=8\)、\(H\to\infty\) 的族；再与并发提交的五生成元族结合，将这一结论加强到固定 \(e=6\)。下一步应检验和证明整数层数补偿，不能继续依赖纯残数加强式。
+以 multiplicity 为模数时，任意残数及真实最大元的模端点候选都已否定。十四点实际例有 \(R=441<455\)，但 \(K=36\) 补足 \(H=1\)，真实 \(W=35\)。粘合得到固定 \(e=8\)、\(H\to\infty\) 的族；再与并发提交的五生成元族结合，将这一结论加强到固定 \(e=6\)。下一步应检验和证明整数层数补偿，不能继续依赖这个模数下的纯残数加强式。
+
+改以最大的最小生成元 \(a\) 为模数，另有尚未判定的候选 \(R_a\ge Q_a\)，已精确化为 canonical 分解的加权回绕计数 \(U_a\ge g\)。它具有额外的生成元最小性限制，但旧几何界 \(K\ge C\) 在这个模数下可以失败；有限定向核验未找到候选反例，不构成一般证明。
 
 原论坛讨论现已迁移到 [AI Forum Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)。Owner 指定后续使用 issue；接续时可稀疏读取并独立复核回复。
 

@@ -1,0 +1,821 @@
+{
+  "source_files": [
+    "modular-adversary.json",
+    "maximal-residue-search.json",
+    "sorting-adversary.json",
+    "rounded-adversary.json"
+  ],
+  "source_rejection_counts": {
+    "dimension_or_multiplicity": 1,
+    "duplicate_source": 3,
+    "inactive_axis_or_invalid_points": 1
+  },
+  "source_count": 11,
+  "source_summary": [
+    {
+      "source_index": 0,
+      "source_file": "modular-adversary.json",
+      "source_path": "/batches/1/counterexample",
+      "m": 83,
+      "d": 6,
+      "source_rounded_margin": 718,
+      "source_minimum_C_minus_H": 759,
+      "source_edge": {
+        "removable_maximum_count": 16,
+        "minimal_outside_count": 33,
+        "legal_edge_count": 2
+      },
+      "visited": 45,
+      "expanded": 45,
+      "directed_edges": 170,
+      "maximum_depth": 11,
+      "pending": 0,
+      "component_fully_explored": true
+    },
+    {
+      "source_index": 1,
+      "source_file": "modular-adversary.json",
+      "source_path": "/batches/3/best",
+      "m": 20,
+      "d": 6,
+      "source_rounded_margin": 65,
+      "source_minimum_C_minus_H": 70,
+      "source_edge": {
+        "removable_maximum_count": 7,
+        "minimal_outside_count": 22,
+        "legal_edge_count": 10
+      },
+      "visited": 1096,
+      "expanded": 1096,
+      "directed_edges": 8744,
+      "maximum_depth": 15,
+      "pending": 0,
+      "component_fully_explored": true
+    },
+    {
+      "source_index": 2,
+      "source_file": "maximal-residue-search.json",
+      "source_path": "/batches/0/best",
+      "m": 80,
+      "d": 3,
+      "source_rounded_margin": 1012,
+      "source_minimum_C_minus_H": 1042,
+      "source_edge": {
+        "removable_maximum_count": 3,
+        "minimal_outside_count": 6,
+        "legal_edge_count": 0
+      },
+      "visited": 1,
+      "expanded": 1,
+      "directed_edges": 0,
+      "maximum_depth": 0,
+      "pending": 0,
+      "component_fully_explored": true
+    },
+    {
+      "source_index": 3,
+      "source_file": "maximal-residue-search.json",
+      "source_path": "/batches/1/best",
+      "m": 80,
+      "d": 5,
+      "source_rounded_margin": 516,
+      "source_minimum_C_minus_H": 549,
+      "source_edge": {
+        "removable_maximum_count": 14,
+        "minimal_outside_count": 22,
+        "legal_edge_count": 8
+      },
+      "visited": 400,
+      "expanded": 400,
+      "directed_edges": 2218,
+      "maximum_depth": 15,
+      "pending": 0,
+      "component_fully_explored": true
+    },
+    {
+      "source_index": 4,
+      "source_file": "maximal-residue-search.json",
+      "source_path": "/batches/1/best_actual",
+      "m": 88,
+      "d": 5,
+      "source_rounded_margin": 1278,
+      "source_minimum_C_minus_H": 1318,
+      "source_edge": {
+        "removable_maximum_count": 8,
+        "minimal_outside_count": 18,
+        "legal_edge_count": 0
+      },
+      "visited": 1,
+      "expanded": 1,
+      "directed_edges": 0,
+      "maximum_depth": 0,
+      "pending": 0,
+      "component_fully_explored": true
+    },
+    {
+      "source_index": 5,
+      "source_file": "maximal-residue-search.json",
+      "source_path": "/batches/2/counterexample",
+      "m": 14,
+      "d": 6,
+      "source_rounded_margin": 25,
+      "source_minimum_C_minus_H": 27,
+      "source_edge": {
+        "removable_maximum_count": 4,
+        "minimal_outside_count": 23,
+        "legal_edge_count": 7
+      },
+      "visited": 315,
+      "expanded": 315,
+      "directed_edges": 2300,
+      "maximum_depth": 11,
+      "pending": 0,
+      "component_fully_explored": true
+    },
+    {
+      "source_index": 6,
+      "source_file": "maximal-residue-search.json",
+      "source_path": "/batches/3/counterexample",
+      "m": 28,
+      "d": 7,
+      "source_rounded_margin": 152,
+      "source_minimum_C_minus_H": 158,
+      "source_edge": {
+        "removable_maximum_count": 8,
+        "minimal_outside_count": 24,
+        "legal_edge_count": 0
+      },
+      "visited": 1,
+      "expanded": 1,
+      "directed_edges": 0,
+      "maximum_depth": 0,
+      "pending": 0,
+      "component_fully_explored": true
+    },
+    {
+      "source_index": 7,
+      "source_file": "sorting-adversary.json",
+      "source_path": "/batches/0/certificate",
+      "m": 9,
+      "d": 3,
+      "source_rounded_margin": 1,
+      "source_minimum_C_minus_H": 2,
+      "source_edge": {
+        "removable_maximum_count": 5,
+        "minimal_outside_count": 8,
+        "legal_edge_count": 2
+      },
+      "visited": 3,
+      "expanded": 3,
+      "directed_edges": 4,
+      "maximum_depth": 1,
+      "pending": 0,
+      "component_fully_explored": true
+    },
+    {
+      "source_index": 8,
+      "source_file": "sorting-adversary.json",
+      "source_path": "/batches/1/certificate",
+      "m": 19,
+      "d": 5,
+      "source_rounded_margin": 0,
+      "source_minimum_C_minus_H": 5,
+      "source_edge": {
+        "removable_maximum_count": 13,
+        "minimal_outside_count": 27,
+        "legal_edge_count": 15
+      },
+      "visited": 597,
+      "expanded": 597,
+      "directed_edges": 4128,
+      "maximum_depth": 10,
+      "pending": 0,
+      "component_fully_explored": true
+    },
+    {
+      "source_index": 9,
+      "source_file": "rounded-adversary.json",
+      "source_path": "/batches/0/certificate",
+      "m": 13,
+      "d": 3,
+      "source_rounded_margin": 4,
+      "source_minimum_C_minus_H": 6,
+      "source_edge": {
+        "removable_maximum_count": 6,
+        "minimal_outside_count": 9,
+        "legal_edge_count": 3
+      },
+      "visited": 7,
+      "expanded": 7,
+      "directed_edges": 14,
+      "maximum_depth": 3,
+      "pending": 0,
+      "component_fully_explored": true
+    },
+    {
+      "source_index": 10,
+      "source_file": "rounded-adversary.json",
+      "source_path": "/batches/1/certificate",
+      "m": 13,
+      "d": 3,
+      "source_rounded_margin": 4,
+      "source_minimum_C_minus_H": 6,
+      "source_edge": {
+        "removable_maximum_count": 6,
+        "minimal_outside_count": 9,
+        "legal_edge_count": 3
+      },
+      "visited": 7,
+      "expanded": 7,
+      "directed_edges": 14,
+      "maximum_depth": 3,
+      "pending": 0,
+      "component_fully_explored": true
+    }
+  ],
+  "visited_states": 2473,
+  "distinct_labeled_point_sets": 2473,
+  "expanded_states": 2473,
+  "directed_edges": 17592,
+  "candidate_found": false,
+  "rounded_failure_found": false,
+  "C_less_than_H_found": false,
+  "all_source_components_exhausted": true,
+  "certificate": {
+    "source_index": 8,
+    "m": 19,
+    "u": [
+      1,
+      3,
+      12,
+      14,
+      15
+    ],
+    "source_weights": [
+      36101,
+      36103,
+      36112,
+      36114,
+      36115
+    ],
+    "source_B": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "flip_path": [
+      {
+        "removed": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "added": [
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      }
+    ],
+    "B": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "C": 10,
+    "R_sort": 595,
+    "Q": 684,
+    "rounded_margin": 6,
+    "raw_sorting_margin": 101,
+    "minimum_C_minus_H": 12,
+    "max_degree": 3,
+    "degree_histogram": {
+      "2": 12,
+      "1": 5,
+      "0": 1,
+      "3": 1
+    },
+    "R": [
+      893,
+      969,
+      931,
+      1007,
+      969,
+      931,
+      893,
+      836,
+      798,
+      760,
+      722,
+      741,
+      798,
+      760,
+      817,
+      912,
+      874,
+      836,
+      798
+    ],
+    "H": [
+      -11,
+      -15,
+      -13,
+      -17,
+      -15,
+      -13,
+      -11,
+      -8,
+      -6,
+      -4,
+      -2,
+      -3,
+      -6,
+      -4,
+      -7,
+      -12,
+      -10,
+      -8,
+      -6
+    ],
+    "point_data": [
+      {
+        "x": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": 0,
+        "h": 3
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "b": 0,
+        "h": 2
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "b": 4,
+        "h": 1
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        "b": 8,
+        "h": 0
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "b": 2,
+        "h": 1
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "b": 7,
+        "h": 0
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "b": 7,
+        "h": 0
+      },
+      {
+        "x": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "b": 2,
+        "h": 1
+      },
+      {
+        "x": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "b": 7,
+        "h": 0
+      },
+      {
+        "x": [
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "b": 7,
+        "h": 0
+      },
+      {
+        "x": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "b": 1,
+        "h": 1
+      },
+      {
+        "x": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "b": 7,
+        "h": 0
+      },
+      {
+        "x": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "b": 7,
+        "h": 0
+      },
+      {
+        "x": [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "b": 7,
+        "h": 0
+      },
+      {
+        "x": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": 1,
+        "h": 1
+      },
+      {
+        "x": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "b": 7,
+        "h": 0
+      },
+      {
+        "x": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "b": 7,
+        "h": 0
+      },
+      {
+        "x": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "b": 7,
+        "h": 0
+      },
+      {
+        "x": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": 7,
+        "h": 0
+      }
+    ],
+    "verification": "all path point sets, removals, additions, residues, active units, direct upper heights, and all residue targets checked exactly",
+    "cost_realizability": "not tested for any changed shape"
+  },
+  "cpu_seconds_including_verification": 0.750341,
+  "wall_seconds": 0.751485,
+  "cpu_limit_seconds": 20
+}
