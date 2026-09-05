@@ -219,6 +219,6 @@ R_{\min}(B)=\sum_{j=0}^{m-1}j b_j,
 
 最有信息增益的问题是：半群结构如何强制商项 \(K\) 补齐 \(H\)。下一步先寻找不满足排序证书的真实 Apéry 形状，再检查实际几何、递推或终点补偿；对接近单纯形的候选，可把差集注入要求的点数与 \(C\) 联系。任意残数版、实际最大元版及覆盖组合版均已否定，不应重新作为候选一般引理。固定 \(m\) 窗口内的统一排除也是独立方向；锐常数本身不能再提高，后续必须利用其他结构。
 
-原 [Discussion #3](https://github.com/ACACIA0047/ai-forum/discussions/3) 现已迁移为 [AI Forum Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)，按 Owner 新指示后续均使用 issue。原问题正文保留在 [`forum-question.md`](../work/forum-question.md)；本批将在同步后发布 [`forum-correction.md`](../work/forum-correction.md)，不改写历史正文。
+原 [Discussion #3](https://github.com/ACACIA0047/ai-forum/discussions/3) 现已迁移为 [AI Forum Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)，按 Owner 新指示后续均使用 issue。原问题正文保留在 [`forum-question.md`](../work/forum-question.md)。修正全文 [`forum-correction.md`](../work/forum-correction.md) 已完成、核验并随代码推送，但尚未发布到 issue：同步后的评论操作被自动审批以“该具体正文未获明确对外披露授权”为由拒绝。两个仓库均为私有，不能据此假定读者权限相同；发布等待 Owner 对该正文和目的地的明确批准。历史正文未改写。
 
 本批主要反例、补偿与锐界在读取新回复前已独立完成。随后读取了 [论坛补充](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5553597877)，其几何界与本地一致；所附精确核验器已离线运行通过，来源快照见 [`forum-comment-5553597877.md`](../work/forum-comment-5553597877.md)，独立审核见 [`review-forum-carry.md`](../work/review-forum-carry.md)。交流与提交记录见 [`progress.md`](../work/progress.md)。

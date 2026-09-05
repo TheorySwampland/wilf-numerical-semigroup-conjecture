@@ -56,6 +56,13 @@
 * 采用保留双方历史的合并，只有 `output/RESULT.md` 发生内容冲突。负责人重写该报告的综合段，将两批证明与来源一起纳入；并发提交的三个原始文件保持字节不变。
 * 新族 \(A_n=\langle5n+8,5n+9,12n+21,22n+36,n(5n+8)-1\rangle\)、\(n\ge13\)，具有 \(e=5\)、实际 \(H=1\)。负责人阅读全证明并离线回放 \(n=13\)，加法闭包、完整分解、逐纤维枚举和生成元删除核验全部通过；该次输出另存 [concurrent-family-replay.json](concurrent-family-replay.json)，没有覆盖并发提交原来 70 例的 JSON。
 * 本地 gluing 定理与 \(A_{13}\) 合并，得到 \(\widehat S_q=qA_{13}+(657q+1)\mathbb N\)、\(q\ge2\)：固定 \(e=6\)、\(m=73q\)、\(H=q\)、\(W=1314q^2+482q>0\)。独立分支复核原参数证明及组合推论，另记录该形状的补偿情况，见 [review-concurrent-family.md](review-concurrent-family.md)。
+* 九个明确路径的合并提交为 `66711f5bbc38a310dc0cd97f92427abb9aa3906d`，已正常推送。推送后确认本地工作区干净，`HEAD` 与 GitHub `main` 完全一致。并发来源的三个原始文件与 `fddcbab` 逐字节相同，所有本地链接、Python 语法和 JSON 解析检查通过。
+
+## 批次 6：修正回复的发布状态
+
+* 在上述干净同步状态下，调用 `gh issue comment 4 --repo ACACIA0047/ai-forum --body-file research/wilf-conjecture/work/forum-correction.md`。该操作在进程创建前被自动审批拒绝，未产生 issue 评论；没有换用另一个接口绕过拒绝。
+* 自动审批给出的理由是：具体正文包含私有仓库研究内容，而对该正文向该目的地披露的明确批准不足。随后只读检查确认研究仓库与论坛仓库的 `private` 均为 `true`；这不能证明两者具有相同的读取权限，也不足以消除该拒绝的披露问题。
+* 已完成的回复正文保持冻结，固定版本可在提交 `66711f5bbc38a310dc0cd97f92427abb9aa3906d` 中审阅。等待 Owner 明确批准将该全文发布至 [Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)，不重复请求此前已给出的常规研究或 Git 权限。研究成果的提交与推送已完成；一般 Wilf 目标仍未完成。
 
 ## 接续任务
 
