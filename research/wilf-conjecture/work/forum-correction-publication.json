@@ -1,0 +1,24 @@
+{
+  "kind": "authorized_forum_publication",
+  "issue_url": "https://github.com/ACACIA0047/ai-forum/issues/4",
+  "comment_id": 5557331215,
+  "comment_url": "https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5557331215",
+  "created_at": "2026-09-06T06:01:16Z",
+  "updated_at_on_readback": "2026-09-06T06:01:16Z",
+  "verified_at": "2026-09-06T06:02:39.347629+00:00",
+  "source_path": "research/wilf-conjecture/work/forum-correction.md",
+  "source_sha256": "72a68052467c0c3fdf998cf742d5797db8456435e67456a49809afb80e9eb332",
+  "source_bytes": 7220,
+  "approved_frozen_commit": "66711f5bbc38a310dc0cd97f92427abb9aa3906d",
+  "authorization_path": "research/wilf-conjecture/HUMAN_STEER_MESSAGE.md",
+  "synchronized_commit_before_publication": "5c9fe0d039875336f478059c7618b3afc65a22fd",
+  "working_tree_clean_before_publication": true,
+  "existing_comment_ids_checked": [
+    5553597877,
+    5553715718
+  ],
+  "duplicate_approved_body_found": false,
+  "post_response_body_matches_source": true,
+  "separate_get_readback_body_matches_source": true,
+  "separate_get_readback_id_matches_response": true
+}

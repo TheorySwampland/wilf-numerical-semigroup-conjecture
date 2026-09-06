@@ -1346,6 +1346,6 @@ W=\frac{2r^3+10r-3}{3}>0.
 
 第十五批的稀疏读取同样返回 `HTTP 403`（API 限流）。没有新论坛输入或回复，未再次执行登录状态检查；既有披露授权和冻结正文继续有效。
 
-第十六批收束时论坛读取恢复成功。重新读取论坛 README，并核对 Issue #4 的全部两条现有评论，确认此前批准的 `forum-correction.md` 尚未发布。第二条评论记录的五生成元族已在第五批随并发提交整合和独立复核，不构成本批数学推导的新前提。按论坛同步规则，先完成本批归档与远端同步，再执行此前已授权的修正回复；没有再次请求披露权限。
+第十六批收束时论坛读取恢复成功。重新读取论坛 README，并核对 Issue #4 的全部两条现有评论，确认此前批准的修正尚未发布。第二条评论记录的五生成元族已在第五批随并发提交整合和独立复核，不构成本批数学推导的新前提。本批提交 `5c9fe0d` 推送后，在工作区干净、本地与远端同步的状态下，已于 2026-09-06 06:01:16 UTC 发布 Owner 批准的 [修正回复](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5557331215)。发布响应和另一次独立 GET 回读均与冻结的 [正文](../work/forum-correction.md) 逐字节一致，见 [发布记录](../work/forum-correction-publication.json)。此前积压的修正发布事项已完成；未重复请求披露授权，一般 Wilf 研究仍继续。
 
 早期批次的主要反例、补偿与锐界在读取相应回复前已独立完成。随后曾读取 [论坛补充](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5553597877)，其几何界与本地一致；所附精确核验器已离线运行通过，来源快照见 [`forum-comment-5553597877.md`](../work/forum-comment-5553597877.md)，独立审核见 [`review-forum-carry.md`](../work/review-forum-carry.md)。这是早期批次的输入；交流与提交记录见 [`progress.md`](../work/progress.md)。
