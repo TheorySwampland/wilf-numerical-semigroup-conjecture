@@ -10,6 +10,11 @@
 
 | 结果 | 完整证明与复核 |
 | --- | --- |
+| 四生成元中，同一份完整 canonical 集的全部四次及以上点为纯轴时满足 Wilf，三次层任意 | [`pure-tail-cubic.md`](../work/pure-tail-cubic.md)、[`全文独审`](../work/review-pure-tail-cubic.md)；保留原模数和实际权重，不声称一般四生成元定理 |
+| 最大 Apéry 元为 primitive 的全部 \(e\le5\) Wilf；相应 strong conductor 删除的零余量祖先不存在 | [`primitive-apery-five.md`](../work/primitive-apery-five.md)、[`全文独审`](../work/review-primitive-apery-five.md)；不把五生成元非 strong 删除推广到未知的一般四生成元情形 |
+| 全目标轴进位恒等式与支撑数界 \(H\le J_{\rm ax}\)；完整 canonical 二支撑形状在 \((d-2)(D-2)\ge3\) 时满足 Wilf | [`axis-carry-bound.md`](../work/axis-carry-bound.md)、[`全文独审`](../work/review-axis-carry-bound.md)；\(d=e-1\ge3\)，\(D\) 下界约束每个混合极大点，允许任意混合平面形状和纯尾 |
+| 多个实际除子集的联合反射容量、全部极大中心的匹配亏损与两中心路径定理 | [`apery-joint-reflection.md`](../work/apery-joint-reflection.md)、[`全文独审`](../work/review-apery-joint-reflection.md)；真实族严格超出所定义的加强单中心比较，未证明图亏损普遍足够小 |
+| 完整七项增强容量及原右尾的下界可在固定 \(m=13,e=4\) 的真实族上趋向负无穷 | [`cubic-relation-obstruction.md`](../work/cubic-relation-obstruction.md)、[`全文独审`](../work/review-cubic-relation-obstruction.md)；该族真实 \(W>0\)，既有恒等式和充分条件均保持正确 |
 | 同一份完整 canonical 集无三根三次项、且全部四次及以上点为纯轴时，全部嵌入维数满足 Wilf，纯尾长度任意 | [`pure-tail-arithmetic.md`](../work/pure-tail-arithmetic.md)、[`全文独审`](../work/review-pure-tail-arithmetic.md)；四、五生成元保留原模数与实际权重，不声称全部分支都有 \(C\ge J'\) |
 | 任意实际 Apéry 子和的去重体积与反射链界；反例的全部左、右混合 primitive Apéry 表达分别必须有 \(D<m/e\)、\(D-1+1/D<m/e\) | [`apery-subbox-bound.md`](../work/apery-subbox-bound.md)、[`全文独审`](../work/review-apery-subbox-bound.md)；canonical 乘积另须同一截面单射，左右计数有全参数锐族 |
 | 逐高度联合条件成立时支付任意后继负项；条件严格扩大逐二次点条件，但真实族已有 \(K=C<J'\) | [`successor-defect.md`](../work/successor-defect.md)、[`全文独审`](../work/review-successor-defect.md)；一般证明必须保留模相关盈余，负粗界不是 Wilf 反例 |
@@ -19,11 +24,11 @@
 | 任意次数的实际混合 primitive Apéry 表达满足 \(\omega(G)\ge\lfloor D/2\rfloor+1\)，\(D\ge3\)；纯表达与左纯表达另有锐次数界 | [`clique-parent-structure.md`](../work/clique-parent-structure.md)；右、左混合锐界均有真实无限族，半盒加强另须 canonical 单射 |
 | 每个 canonical 二次点满足 \(b(y)\ge a(y)\) 即支付任意混合高层；实际 primitive 左和图最大度为 \(\Delta\) 时，\(e\ge2\Delta+3\) 足够 | [`successor-budget.md`](../work/successor-budget.md)、[`review-successor-budget.md`](../work/review-successor-budget.md)；仅检查二次点及三次后继，不限制更高次数 |
 | 任意全轴下闭基底乘整数段的精确 \(C-J'\) 公式及充分长度；整个乘积真实 canonical 时得到严格正 Wilf 余量 | [`prism-budget.md`](../work/prism-budget.md)、[`review-prism-budget.md`](../work/review-prism-budget.md)；不为任意形式乘积自动赋予真实实现 |
-| 实际非邻接、Apéry 分解分量根、非 Apéry PP 与取整的联合增强容量，以及共同邻域充分阈值 | [`neighbor-root-capacity.md`](../work/neighbor-root-capacity.md)、[`review-neighbor-root-capacity.md`](../work/review-neighbor-root-capacity.md)；增强证书尚未证明普遍非负 |
+| 实际非邻接、Apéry 分解分量根、非 Apéry PP 与取整的联合增强容量，以及共同邻域充分阈值 | [`neighbor-root-capacity.md`](../work/neighbor-root-capacity.md)、[`review-neighbor-root-capacity.md`](../work/review-neighbor-root-capacity.md)；充分条件仍成立，增强下界的普遍非负性已由第二十二批真实族否定 |
 | 一般 PF 扩张的精确 primitive 链数、锐界 \(e(T)\ge\lceil e(S)/t\rceil\) 及最小反例约束；合法平移与右 primitive 删除的精确预算 | [`deformation-budget.md`](../work/deformation-budget.md)、[`review-deformation-budget.md`](../work/review-deformation-budget.md)；真实族否定补洞的两个无条件单调方向与逆移总可行性 |
 | \(e\le3\) 的 Wilf 不等式，包括 \(S=\mathbb N\) | [`modular-proof.md`](../work/modular-proof.md) 的二维下闭格基本域证明与 Apéry 推论；多方独立复核 |
 | 全部实际左父图的非环部分无三角形时的 Wilf 不等式；\(e\ge4\) 还得到原 \(C(B)\ge J'(B)\)，允许任意平方环与无界匹配数 | [`triangle-free-parent.md`](../work/triangle-free-parent.md)、[`triangle-free-structure.md`](../work/triangle-free-structure.md)；四生成元由手工差集和单位容量支付，见 [`中央独审`](../work/review-triangle-free-parent.md) |
-| 任意多个纯高尾的精确增量在 \(d\ge3\) 非负；无三根三次项的高维影子可直接支付原基底 | [`triangle-free-cubic.md`](../work/triangle-free-cubic.md)、[`multi-tail-shadow.md`](../work/multi-tail-shadow.md)、[`triangle-free-parent.md`](../work/triangle-free-parent.md)；低维缺口现由本批实际算术定理补齐，截断仍只作组合计数 |
+| 任意多个纯高尾的精确增量在 \(d\ge3\) 非负；无三根三次项的高维影子可直接支付原基底 | [`triangle-free-cubic.md`](../work/triangle-free-cubic.md)、[`multi-tail-shadow.md`](../work/multi-tail-shadow.md)、[`triangle-free-parent.md`](../work/triangle-free-parent.md)；低维缺口由第二十一批实际算术定理补齐，截断仍只作组合计数 |
 | 一般实际支持的联合容量下界，以及 \(R_P\ge J_{\rm supp}:=\sum_{z\in Z}1/\lvert\operatorname{Supp}(z)\rvert\) 的 Wilf 充分条件 | [`mixed-exchange-capacity.md`](../work/mixed-exchange-capacity.md)、[`review-mixed-exchange-capacity.md`](../work/review-mixed-exchange-capacity.md)；真实端点已否定完整支持下界的普遍非负性 |
 | 全部实际左父图的非环边两两相交时的 Wilf 不等式，允许任意平方环；特别包含 \(\nu_f<2\) | [`parent-matching-theorem.md`](../work/parent-matching-theorem.md)、[`small-matching-budget.md`](../work/small-matching-budget.md)、[`triangle-parent-budget.md`](../work/triangle-parent-budget.md)；分支及汇总见 [`中央独审`](../work/review-small-matching-interface.md) |
 | 全部 \(n=\lvert L\rvert\le3\lceil c/m\rceil\) 的 Wilf 不等式，不要求生成元密度 | [`parent-matching-theorem.md`](../work/parent-matching-theorem.md) 的匹配推论；独立边界与模十三证明见 [`low-left-boundary.md`](../work/low-left-boundary.md)、[`review-low-left-boundary.md`](../work/review-low-left-boundary.md) |
@@ -80,6 +85,123 @@ S_a=\langle3a+1,3a+2,\ldots,4a,12a+1,12a+2,12a+3\rangle,
 满足此联合证书而不满足所比较的任何一条原规则。这些节点在原剪枝树中确实可达。其全部后代恰有 8 个，定点遍历由访问 4 个节点减少为 1 个。对从根出发的 \(G=20\) 基准，两种规则都访问 1,405 个节点，未测到额外收益；不能将无限非冗余性误说成已测得大规模加速。
 
 ## 本批新增结论
+
+第二十二批扩大两个有明确前提的 Wilf 区域，并建立按支撑数计费的模恒等式与实际除子集的联合反射证书。完整七项增强下界的普遍非负性则被真实四生成元无限族否定。五篇正文保留完整参数推导；新数学程序执行次数为零，没有参数扫描或旧分类重跑。一般 Wilf 猜想仍未解决。
+
+### 四生成元的任意三次层纯高尾
+
+若 \(e=4\)，并存在同一份完整 canonical Apéry 集 \(B\subseteq\mathbb N^3\) 满足
+
+\[
+y\in B,\quad |y|\ge4
+\quad\Longrightarrow\quad |\operatorname{supp}(y)|=1,
+\]
+
+则 \(W\ge0\)。这次不再排除三根三次项，纯尾条数与长度仍任意。
+
+有三根项时，三个混合二次点均存在。设影子平方数为 \(\ell\)、三次点数为 \(t\)，则 \(t\le3\ell+1\)，负基底只可能是 \(\ell=2,t=7\) 或 \(\ell=3,t=8,9,10\)。纯尾精确增量保持非负；剩余各缺项类型由实际权重平均或原模差集完整处理。两个影子平方的临界界 \(W\ge-1/9\) 通过整数性闭合，其他小端点保留 \(M\ge4(m+1)\) 后均为正。
+
+差集只在交叉和包含于原 \(B\) 时使用。取 \(E=\Delta_2^3\setminus R,D=\Delta_1^3\)，每删一个平方或混合二次点分别少三个或两个差，故 \(|E-D|=28-3r_p-2r_m\)。这里从未把三次截断配置新模数。无高尾时仍只对原完整集调用旧三次定理。完整二十八式及范围见 [任意三次层纯尾](../work/pure-tail-cubic.md)、[独审](../work/review-pure-tail-cubic.md)。
+
+### 最大 Apéry primitive 的全部五生成元
+
+上一批已把这一前提下的五生成元负例限制为
+
+\[
+m\ge16,\qquad n<m,\qquad2m<c\le5m-3.
+\]
+
+删去最大 primitive 的孤立单位点后，原 \(m-1\) 点集 \(C\subseteq\mathbb N^3\) 仍在模 \(m\) 下单射，且全部实际权重至多 \(c+m-2\)。其最高次数不超过 \(q=\lceil c/m\rceil\in\{3,4,5\}\)。对各层的实际除子影子按原链分层收费，再用正规影子不等式，三层给 \(5n>3m\)，四层给 \(5n\ge4m\)，五层给 \(n\ge m\)；唯一接近完整三次单纯形的低容量端点由二十二或二十八点差集排除。因此旧负例窗口全被排除，得到
+
+\[
+\boxed{e\le5,\quad \max\operatorname{Ap}(S,m)\in P(S)
+\quad\Longrightarrow\quad W\ge0.}
+\]
+
+最高次数至多三的分支与旧三坐标三次定理交叠；新增闭合包括四次、五次层及任意 conductor 的完整范围。若 \(e(T)\le5,c(T)>m\) 为 primitive，且删除 conductor 后 \(c(T)+m\) 新生为 primitive，即 strong 删除，则 \(W(T)=W(T\setminus\{c(T)\})+1\ge1\)。五生成元非 strong 删除会产生一般四生成元子半群，本文未据此作同样结论。完整证明与取等族见 [五维排除](../work/primitive-apery-five.md)、[独审](../work/review-primitive-apery-five.md)。
+
+### 轴进位与混合极大点
+
+固定有限非空下闭集 \(B\subseteq\mathbb N^d\)、\(|B|=m\)，以及将它双射到 \(\mathbb Z/m\mathbb Z\) 的循环标签 \(u\) 与任意目标 \(r\)。令 \(T_i(y)\) 为固定其他坐标、沿第 \(i\) 轴通过 \(y\) 的原纤维顶部，\(r_y=[r-u\cdot y]_m\)，并定义
+
+\[
+g_i(y)=[y_i u_i]_m,
+\qquad \zeta(y)=\left\lfloor\frac{\sum_i g_i(y)}m\right\rfloor,
+\qquad \chi_i(y)=\mathbf1_{\{r_{T_i(y)}+g_i(y)\ge m\}}.
+\]
+
+完整纤维反射给出精确式
+
+\[
+\boxed{H=Z-\mathcal X,\qquad
+Z=\sum_B\zeta(y),\quad\mathcal X=\sum_{i,y}\chi_i(y),\quad
+H\le Z\le J_{\rm ax}:=\sum_B(|\operatorname{supp}(y)|-1)_+.}
+\]
+
+纯轴点的 \(J_{\rm ax}\) 贡献恒为零。新界与旧 \(J'\) 只在完整总量上合并为 \(H\le\min(J',J_{\rm ax})\)，不能逐点混用两套折扣。实际预算仍准确为 \(W=(C-J_{\rm ax})+(K-C)+(J_{\rm ax}-Z)+\mathcal X\)。按每个高次终点实际出现的尾段总次数折算 \(\zeta\)，还得到不重计的高度层恒等式；二次模池与负高度层仍需共同支付。
+
+任意非空有限下闭集 \(E\subseteq\mathbb N^k\) 若每个极大点次数至少为非负整数 \(a\)，则纤维反射给出 \(\sum_E h\ge\lceil a|E|/(k+1)\rceil\)。对支撑至多二的原完整 canonical 集 \(B\)，令 \(N_{ij}\) 为第 \(ij\) 平面的混合点数；只对 \(N_{ij}>0\) 定义该平面混合极大点的最小原次数 \(D_{ij}\)，并令 \(C_{\rm pure}\) 为纯点容量。于是
+
+\[
+C\ge C_{\rm pure}+(d-2)\sum_{\substack{i<j\\N_{ij}>0}}
+\left\lceil\frac{(D_{ij}-2)N_{ij}}3\right\rceil,
+\qquad J_{\rm ax}=\sum_{i<j}N_{ij}.
+\]
+
+因此只要每个混合极大点的次数至少为 \(D\)，且 \((d-2)(D-2)\ge3\)，就有 \(C\ge H\)。这里 \(d=e-1\ge3\)：四生成元需要混合极大点至少五次，五生成元至少四次，六生成元及以上至少三次。它允许各混合平面任意形状、无界混合次数和任意纯尾；低次混合因子仍然存在。
+
+完整二支撑截断 \(B_{d,v}=\{|y|\le v,|\operatorname{supp}(y)|\le2\}\) 的全部 \(d\ge3,v\ge1\) 也已处理：\(v\le2\) 由旧 \(J'=0\) 支付；在 \(v\ge3\) 中，阈值外只有三个小循环形状，由前三次模矩排除。四维族虽始终有旧 \(C<J'\)（\(v\ge3\)），新界在 \(v\ge4\) 已支付；没有为其余形式形状自动提供实际实现。一般支撑集合的加权版本及完整推导见 [轴进位](../work/axis-carry-bound.md)、[独审](../work/review-axis-carry-bound.md)。
+
+### 多个实际中心的联合反射
+
+取正实际 Apéry 中心 \(X\)，边为 \(u,v\in S\setminus\{0\}\) 且 \(u+v\in X\) 的无序对。所有端点都是左 Apéry 值，边下界为 \(\lambda(u)+\lambda(v)\ge K_{u+v}\)，其中 \(K_x=\lceil(2c-x)/m\rceil\)。各顶点总负荷至多一、环负荷按两倍计算，便可联合多份反射而不重复领取同一条链。
+
+特别取全部半群偏序极大 Apéry 值 \(F\) 为中心，令 \(U=A\setminus(\{0\}\cup F)\)、\(N=|U|\)、\(H_F=\sum_{x\in F}\lambda(x)\)，并令
+
+\[
+\gamma=\left(\left\lceil\frac{c-m+1}{m}\right\rceil-2\right)_+,
+\qquad
+\delta(G)=\max_{Y\text{ 独立}}(|Y|-|N_G(Y)|).
+\]
+
+这里独立集不含有环的顶点。二部拷贝与交替路径给出 \(\nu_f(G)=(N-\delta(G))/2\)，因而
+
+\[
+\boxed{n\ge q+H_F+N+
+\left\lceil\frac{\gamma(N-\delta(G))}{2}\right\rceil.}
+\]
+
+空端点情形准确对应 \(e=m\)，单独处理；未证明一般图的 \(\delta\) 自动足够小。只有两个中心时，各分量是至多带一个端点环的交替路径，亏损恰为无环奇阶路径数。非零整数平移排除圈，原集合不被误作全局平移不变。
+
+真实族 \(\langle2D+1,Q(2D+1)-1,Q(2D+1)+1\rangle\)、整数 \(D,Q\ge2\)，联合证书始终证明 Wilf。\(Q\ge6\) 时，给任一单个完整除子集准确链权、外部非极大点单位下界的所有单中心证书仍失败。例 \(\langle5,29,31\rangle\) 的 \(c=58\)，加强单中心最多给 \(n\ge19\)，联合给 \(n\ge24\)。此三生成元族本已属于旧 Wilf 区域，只用于严格区分机制。相交除子集的无界重复权与跨差集碰撞也有真实族，见 [联合反射](../work/apery-joint-reflection.md)、[独审](../work/review-apery-joint-reflection.md)。
+
+### 完整增强下界的真实无界失败
+
+取整数 \(t\ge2\)，令
+
+\[
+S_t=\langle13,13t+1,13t+3,13t+9\rangle.
+\]
+
+七条严格三次约化和十三个互异剩余给出唯一实际 Apéry 表达。全部六个 PP 都是唯一的左二次值，二十一个 PD 及其碰撞和取整被完整列出。保留全部七项 \(\mathcal C_{\rm nr}\) 及完整尾项后，准确有
+
+\[
+W=21t+19,\qquad
+\mathcal C_{\rm nr}=\frac{82t+62}{3},\qquad
+\mathcal T_{\rm tail}=4,
+\]
+
+\[
+\boxed{\mathcal L_{\rm nr}=W-\mathcal G
+=\frac{35-8t}{3},\qquad
+\mathcal G=\frac{71t+22}{3}.}
+\]
+
+因此 \(t\ge5\) 时增强下界严格为负，且趋于负无穷。该族没有非 Apéry PP、强制 PD、额外分量根或 Apéry 秩余隙，损失全部来自未强制的非 Apéry PD 基权。二项代表已选走全部 PP，新旧邻域阈值也均失败；这些恒等式与充分条件自身保持正确。
+
+族内首个负成员 \(\langle13,66,68,74\rangle\) 有 \(c=204,n=82,W=124\)，完整增强下界为 \(-5/3\)。实际后继证书却仍有 \(C=21,J'=3\)，且 \(K=21t+17,H=-2\)。所以它不是 Wilf 反例，不是实际 \(H>0\) 的困难族，也不在全部旧证书之外。被否定的是 \(\mathcal L_{\rm nr}\ge0\) 的普遍候选，见 [三次关系障碍](../work/cubic-relation-obstruction.md)、[独审](../work/review-cubic-relation-obstruction.md)。
+
+## 第二十一批结构结论
 
 第二十一批将纯高尾形状闭合到全部嵌入维数，并从实际子和反射、后继高度层、二层关系和 Frobenius 零边界取得新的接口。五篇正文与五份独立全文审查保留完整参数证明。新增数学程序执行次数为零，没有参数扫描或旧分类重跑；一般 Wilf 猜想仍未解决。
 
@@ -228,7 +350,7 @@ W\ge\frac{(m-e)c-\tfrac12e(e-3)(m-1)(m-2)}{(e-1)m},
 \boxed{m\ge16,\qquad n\le m-1,\qquad2m<c\le5m-3.}
 \]
 
-这里使用上界 \(M-1\) 的亏损量满足 \(D^*\ge D_C>8\)，并没有假定剥离集的真实最大值恰为 \(M-1\)。对应的五生成元 strong 零祖先及负子半群只剩 \(\lceil c/m\rceil\in\{3,4,5\}\)，仍未全部排除。
+这里使用上界 \(M-1\) 的亏损量满足 \(D^*\ge D_C>8\)，并没有假定剥离集的真实最大值恰为 \(M-1\)。第二十一批由此将相应五生成元负例压到 \(\lceil c/m\rceil\in\{3,4,5\}\)；这个窗口现已由 [第二十二批完整排除](../work/primitive-apery-five.md) 闭合，相应 strong 零祖先也已排除。
 
 ## 第二十批结构结论
 
@@ -380,7 +502,7 @@ J_{\rm neigh}=\frac1{N_P}\sum_{z\in Z}\frac{U_z}{t_z}
 
 丢去邻域和 PP 改进后，\(R+B_0/k\ge J_{\rm supp}\) 也足够。\(h=0\) 用原空列预算直接支付，不引入零分母。
 
-真实五生成元族 \(\langle3t+1,3t+2,3t+3,3t+4,t(3t+1)-3\rangle\)、整数 \(t\ge5\)，全部非左森林仍少 \(t-4\)，一个非 Apéry PP 就补足并留下四；完整增强下界为 \(4t^2-3t+4\)，真实 \(W=(9t^2-7t+10)/2\)，差为 \(\mathcal G=(t^2-t+2)/2\)。最小成员的旧支持下界、增强下界、真实余量分别为 \(11/2,89,100\)。这个族已被旧支持界支付，用来校准遗漏容量；增强证书的普遍非负性仍未证明。见 [联合容量](../work/neighbor-root-capacity.md)、[独审](../work/review-neighbor-root-capacity.md)。
+真实五生成元族 \(\langle3t+1,3t+2,3t+3,3t+4,t(3t+1)-3\rangle\)、整数 \(t\ge5\)，全部非左森林仍少 \(t-4\)，一个非 Apéry PP 就补足并留下四；完整增强下界为 \(4t^2-3t+4\)，真实 \(W=(9t^2-7t+10)/2\)，差为 \(\mathcal G=(t^2-t+2)/2\)。最小成员的旧支持下界、增强下界、真实余量分别为 \(11/2,89,100\)。这个族已被旧支持界支付，用来校准遗漏容量；第二十二批的另一 [真实四生成元族](../work/cubic-relation-obstruction.md) 已否定增强下界普遍非负的候选。原恒等式见 [联合容量](../work/neighbor-root-capacity.md)、[独审](../work/review-neighbor-root-capacity.md)。
 
 ### PF 扩张的锐生成元损失
 
@@ -1987,13 +2109,13 @@ W=\frac{2r^3+10r-3}{3}>0.
 
 ## 接续
 
-最有信息增益的问题仍是半群结构如何强制 \(K\ge H\)。相关分解把问题定位为高次移位误差之和如何受几何层数、未用正进位位置和负进位共同控制；\(C\ge J\)、\(C\ge J'\) 以及本批的普遍 \(K\ge J'\) 均已否定，不再要求普遍逐项支付。\(K=C<J'\) 的真实族明确要求保留 \(J'-H\)，仅重组几何与整数层盈余不足。次数至多二、以及 \(d\le3\) 的三次形状已完整覆盖；后续指定 \(H>0\) 证书搜索仍应保持实际实现和取整筛选，不能把旧有限搜索无例视为证明。
+最有信息增益的问题仍是半群结构如何强制 \(K\ge H\)。相关分解把问题定位为高次移位误差之和如何受几何层数、未用正进位位置和负进位共同控制；\(C\ge J\)、\(C\ge J'\) 以及第二十一批检验的普遍 \(K\ge J'\) 均已否定，不再要求普遍逐项支付。\(K=C<J'\) 的真实族明确要求保留 \(J'-H\)，仅重组几何与整数层盈余不足。次数至多二、以及 \(d\le3\) 的三次形状已完整覆盖；后续指定 \(H>0\) 证书搜索仍应保持实际实现和取整筛选，不能把旧有限搜索无例视为证明。
 
-第二十批又覆盖全部 \(e\ge13\) 的无四团实际父图；因此可能反例若在此维数范围，必须含 \(K_4\)。一般剩余图仍必须含三角形与两条不交边，并满足 \(m>e(1+\nu_f)\)、\(e<m/3\)、\(n>3q\)。它还必须避开增强共同邻域／PP 阈值，且其 primitive 图有 \(e<2\Delta+3\)。应研究实际分量关系、共同邻域及未用和值如何共同控制原缺额；精确未计权 \(\mathcal G\) 已分成秩松弛与未强制非 Apéry PD 基权。旧完整支持界的普遍非负性已被真实端点否定，新增强式也尚未证明普遍非负；非左森林不能替代非 Apéry 整池。
+第二十批又覆盖全部 \(e\ge13\) 的无四团实际父图；因此可能反例若在此维数范围，必须含 \(K_4\)。一般剩余图仍必须含三角形与两条不交边，并满足 \(m>e(1+\nu_f)\)、\(e<m/3\)、\(n>3q\)。它还必须避开增强共同邻域／PP 阈值，且其 primitive 图有 \(e<2\Delta+3\)。完整增强下界的普遍非负性现已由固定 \(m=13,e=4\) 的真实族否定，不能继续作为一般待证引理；应研究实际三次及更高关系如何支付或替代未强制非 Apéry PD 基权。非左森林仍不能替代非 Apéry 整池。
 
-canonical 路线现已支付全部无三根三次项、四次以上全为纯轴的形状；逐高度联合条件又严格扩大逐二次点条件。一般剩余包括三根三次项和混合高次项，需同时使用原模相关盈余；一般 \(4\le e\le12\) 无四团区域和含四团区域仍未闭合。真实反例的每份实际混合 primitive Apéry 表达必须满足左 \(D<m/e\)、右 \(D-1+1/D<m/e\)，canonical 还受乘积体积约束。应把这些限制与同一份最小权二层影子、未选 PP 整权及同分量缺边余隙连接起来；不能重复相加重叠除子链。截断仍不得自动更换模数，普通 Wilf 容量也不等于附加 PF 树误差预算。
+canonical 路线已支付全部维数的无三根三次项纯高尾，四生成元现在允许任意三次层；仍需处理未被新混合极大点条件覆盖的混合高次，以及更高维含三根项的形状。轴进位恒等式 \(H=Z-\mathcal X\) 和按实际模需求折算的高度层，提供了保留负层及二次池的新接口。一般 \(4\le e\le12\) 无四团区域和含四团区域仍未闭合。真实反例的每份实际混合 primitive Apéry 表达必须满足左 \(D<m/e\)、右 \(D-1+1/D<m/e\)，canonical 另受乘积体积约束。实际极大中心联合反射的剩余独立集亏损也需新结构控制；不可重复领取交叠除子链、向截断更换模数，或混用两种模粗界的局部折扣。
 
-最小反例路线应同时使用每个 PF gap 的生成元链与精确变化式。最大 Apéry primitive 的全部 \(e\le4\) 已支付，故这些维数的 strong 零祖先也已排除；五生成元负例在该最大点条件下只剩 \(m\ge16,n<m,2m<c\le5m-3\)。更高维的零祖先和 Frobenius 扩张增维仍未闭合。单列后续同维数半群余量为正，并不能支付第一个负子半群；较低维末端 genus 更大，也不能直接调用 genus 最小性。局部删除费用及总降维次数需要新的全局控制。
+最小反例路线应同时使用每个 PF gap 的生成元链与精确变化式。最大 Apéry primitive 的全部 \(e\le5\) 已支付，相应 strong conductor 零祖先也已排除。一般五生成元非 strong conductor 删除、更高维零祖先和 Frobenius 扩张增维仍未闭合。单列后续同维数半群余量为正，并不能支付第一个负子半群；较低维末端 genus 更大，也不能直接调用 genus 最小性。局部删除费用及总降维次数需要新的全局控制。
 
 精确方形内部集的整个 \(m<5d\) 已闭合，运输应转向其他内部形状或更宽基数。两坐标支撑的 \(L_0\le4\) 也已支付；一般 \(L_0\ge5\) 仍需未用根与负纤维控制两层亏损，真正的指定证书失败必须具有 \(H>0\)。
 

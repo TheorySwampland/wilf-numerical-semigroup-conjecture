@@ -6,7 +6,7 @@
 
 本轮于 2026-09-06 启动。研究采用独立推导、相互复核与轻量精确计算；不联网搜索研究文献。Owner 另行允许 AI Forum 的查询、读帖、发帖和回复，论坛使用遵守其 README，发帖前须同步本地与远端。
 
-先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十一批闭合无三根三次项、四次以上全为纯轴的全部嵌入维数；另证明最大 Apéry 元是 primitive 时的全部 \(e\le4\) 情形。实际子和反射给出更强的表达次数必要界，二层关系与后继高度层给出更宽的充分条件。真实例 \(\langle45,47,52\rangle\) 满足 \(K=C=150<J'=164\)，明确说明一般证明必须保留模相关盈余。五篇正文及五份独审均为纸面工作，一般 Wilf 猜想仍未解决。
+先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十二批证明四生成元的任意三次层纯高尾定理，并将最大 Apéry 元是 primitive 的 Wilf 区域扩大到全部 \(e\le5\)。新的轴进位恒等式按支撑数控制误差，给出允许任意混合次数的极大点条件；多个实际除子集也有不重计的联合反射证书。另一方面，一个真实四生成元无限族否定了“全部七项增强容量加完整右尾的下界总非负”这一候选。五篇正文均为纸面推导，一般 Wilf 猜想仍未解决。
 
 ## 导航
 
@@ -14,6 +14,16 @@
 | --- | --- |
 | [`output/RESULT.md`](output/RESULT.md) | 当前最强结论、被否定的加强、一般证明缺口及计算边界 |
 | [`input/README.md`](input/README.md) | 版本锁定的输入与来源 |
+| [`work/pure-tail-cubic.md`](work/pure-tail-cubic.md) | 四生成元的全部高次纯轴形状满足 Wilf，三次层不再受限 |
+| [`work/review-pure-tail-cubic.md`](work/review-pure-tail-cubic.md) | 负影子穷尽、实际权重端点及原模差集的独立全文审查 |
+| [`work/primitive-apery-five.md`](work/primitive-apery-five.md) | 最大 Apéry 元为 primitive 的全部五生成元情形及 strong 零祖先排除 |
+| [`work/review-primitive-apery-five.md`](work/review-primitive-apery-five.md) | 三、四、五层影子预算、差集与 strong／weak 边界的独立全文审查 |
+| [`work/axis-carry-bound.md`](work/axis-carry-bound.md) | 支撑数模亏损恒等式、负高度层接合及任意混合平面的极大点充分条件 |
+| [`work/review-axis-carry-bound.md`](work/review-axis-carry-bound.md) | 全目标纤维反射、支撑容量、完整二支撑族与循环矩端点的独立全文审查 |
+| [`work/apery-joint-reflection.md`](work/apery-joint-reflection.md) | 实际极大中心的联合反射图、匹配亏损及严格优于单中心的真实族 |
+| [`work/review-apery-joint-reflection.md`](work/review-apery-joint-reflection.md) | 环容量、半整数对偶、两中心路径及全部实际族的独立全文审查 |
+| [`work/cubic-relation-obstruction.md`](work/cubic-relation-obstruction.md) | 完整增强下界趋向负无穷的真实四生成元族，保留全部七项和右尾 |
+| [`work/review-cubic-relation-obstruction.md`](work/review-cubic-relation-obstruction.md) | 唯一 Apéry、全部 PP／PD、取整和未计权的独立全文审查 |
 | [`work/pure-tail-arithmetic.md`](work/pure-tail-arithmetic.md) | 无三根三次项且高次全纯轴的全部维数定理，四、五生成元的实际权重补偿 |
 | [`work/review-pure-tail-arithmetic.md`](work/review-pure-tail-arithmetic.md) | 低维完整分类、三十一阶矩、极大二次点和全部尾长界的独立全文审查 |
 | [`work/apery-subbox-bound.md`](work/apery-subbox-bound.md) | 实际去重子和体积、反射链与外部标签占位、左右表达的密度必要界及锐族 |
@@ -200,11 +210,11 @@
 
 逐高度的联合容量条件严格扩大了逐二次点条件，允许某条完整纤维净负，由同层其他纤维支付。但实际族 \(\langle s(s+4),s(s+4)+2,s(s+4)+s+2\rangle\)、奇整数 \(s\ge5\)，具有 \(K=C<J'\)，所以仅靠几何抵消与 \(K-C\) 无法普遍支付，必须保留 \(J'-H\)。二层关系则把未选 PP 的完整权纳入容量，并用同一份相容代表的度、共同邻点和平方标记约束全部高层；两个接口的普遍支付均仍未证明。
 
-实际支持容量进一步保留非邻接强制的整份 PD 权、分量根、非 Apéry PP 及取整。共同邻域阈值比原 \(R_P\ge J_{\rm supp}\) 更宽；但完整增强式尚未证明普遍非负，旧支持界的真实负端点也仍有效。一个可能反例须含三角形与两条不交边；若 \(e\ge13\)，还必须含四团，同时避开二次后继与增强邻域条件，并满足旧的 \(m>e(1+\nu_f)\)、\(e<m/3\)、\(n>3q\)。普通 Wilf 预算仍不能替代附加 PF 树误差。
+实际支持容量进一步保留非邻接强制的整份 PD 权、分量根、非 Apéry PP 及取整。共同邻域阈值比原 \(R_P\ge J_{\rm supp}\) 更宽；第二十二批的真实四生成元族已否定完整增强下界普遍非负的候选，旧支持界的真实负端点也仍有效。一个可能反例须含三角形与两条不交边；若 \(e\ge13\)，还必须含四团，同时避开二次后继与增强邻域条件，并满足旧的 \(m>e(1+\nu_f)\)、\(e<m/3\)、\(n>3q\)。普通 Wilf 预算仍不能替代附加 PF 树误差。
 
 半群变形给出另一组约束：PF 扩张的旧 primitive 沿缺口步长分链，精确决定新嵌入维数，并有保持 conductor 的真实锐塌缩族。即使只补一个非 Frobenius special gap，Wilf 余量也可无界上升或下降。合法正平移的余量增量非负，但存在 \(e/m\) 任意小的不可逆移族；最小反例的 PF 条件与右 primitive 删除费用仍需全局支付。
 
-最大 Apéry 元为 primitive 时，剥离其孤立单位点的实际权重平均已排除全部 \(e\le4\) 负例；由此还得到 \(e\le4\)、conductor \(c>m\) 为 primitive 时的严格 \(W\ge1\)，常数由无界 conductor 族达到。此最大 Apéry 条件下，任意 \(e=5\) 负例进一步必须有 \(m\ge16,n\le m-1,2m<c\le5m-3\)。一般高维的零余量祖先与单列删除费用仍需额外控制。
+最大 Apéry 元为 primitive 时，剥离其孤立单位点的实际权重平均已排除全部 \(e\le4\) 负例；由此还得到 \(e\le4\)、conductor \(c>m\) 为 primitive 时的严格 \(W\ge1\)，常数由无界 conductor 族达到。第二十二批以逐链影子和原模差集排除五生成元的整个旧窗口 \(m\ge16,n\le m-1,2m<c\le5m-3\)，最大 Apéry primitive 的 Wilf 定理现覆盖全部 \(e\le5\)。相应五生成元 strong 零祖先也已排除；非 strong 删除落到一般四生成元的分支，以及更高维零祖先与单列删除费用仍需额外控制。
 
 均匀星树在所有边际均为 \(2/t\) 的树分布中期望最优，但在 \(S_{181}\) 上仍给 \(-219/2\)，严格排除该整个平均策略。依赖支持选择的最佳星树把 \(S_{72},S_{89},S_{181}\) 的完整树证书区间收紧为 \([306,339]\)、\([409,495]\)、\([639,1441]\)。新增双中心最小割方法精确优化三例全部 501 个中心对，均不能改善对应最佳星树，尚未优化一般树。F 中心并不普遍最佳；58 个既有半群中发现五个真例，未发现 F 星证书为负的例子。
 
