@@ -1,0 +1,1058 @@
+{
+  "schema_version": 1,
+  "purpose": "Three fixed examples; no parameter or order search.",
+  "source_file": "ascending-defect-check.py",
+  "source_sha256": "b13b776fdfe4511b01faec1c535388d2658e175d366b65f7571d5ad84bb002a2",
+  "cpu_seconds": 0.000536,
+  "cpu_limit_seconds": 10,
+  "all_assertions_passed": true,
+  "records": [
+    {
+      "generators": [
+        4,
+        6,
+        7
+      ],
+      "m": 4,
+      "a": 7,
+      "c": 10,
+      "g": 5,
+      "M": 16,
+      "gcd_m_a": 1,
+      "gaps": [
+        1,
+        2,
+        3,
+        5,
+        9
+      ],
+      "u_first": 7,
+      "u_ascending": 6,
+      "ascending_margin": 1,
+      "exact_change": -1,
+      "lower_change": -1,
+      "loss_budget": 1,
+      "certificate_passes": true,
+      "predecessor_checks": 15,
+      "columns": [
+        {
+          "residue": 0,
+          "alpha": 0,
+          "end": 20,
+          "length": 5,
+          "arrivals": [
+            0,
+            12
+          ]
+        },
+        {
+          "residue": 1,
+          "alpha": 13,
+          "end": 13,
+          "length": 0,
+          "arrivals": []
+        },
+        {
+          "residue": 2,
+          "alpha": 6,
+          "end": 14,
+          "length": 2,
+          "arrivals": [
+            6
+          ]
+        },
+        {
+          "residue": 3,
+          "alpha": 7,
+          "end": 7,
+          "length": 0,
+          "arrivals": []
+        }
+      ],
+      "transitions": [
+        {
+          "previous": 0,
+          "current": 12,
+          "h": 3,
+          "delta": [
+            2
+          ],
+          "suffix_length": 2,
+          "m_charge_count": 1,
+          "interior_charge_counts": [
+            1
+          ],
+          "positive_length": 2,
+          "negative_length": 0,
+          "p": 6,
+          "q": null,
+          "exact_change": -1,
+          "lower_bound": -1
+        }
+      ],
+      "roots": [
+        {
+          "weight": 0,
+          "rho": [
+            0
+          ],
+          "height": 3
+        },
+        {
+          "weight": 6,
+          "rho": [
+            1
+          ],
+          "height": 2
+        },
+        {
+          "weight": 12,
+          "rho": [
+            2
+          ],
+          "height": 2
+        }
+      ],
+      "apery": [
+        {
+          "weight": 0,
+          "phase": 4,
+          "first": [
+            0,
+            0
+          ],
+          "ascending": [
+            0,
+            0
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 4,
+          "phase": 1,
+          "first": [
+            1,
+            0
+          ],
+          "ascending": [
+            1,
+            0
+          ],
+          "first_fee": 1,
+          "ascending_fee": 1
+        },
+        {
+          "weight": 6,
+          "phase": 3,
+          "first": [
+            0,
+            1
+          ],
+          "ascending": [
+            0,
+            1
+          ],
+          "first_fee": 1,
+          "ascending_fee": 1
+        },
+        {
+          "weight": 8,
+          "phase": 5,
+          "first": [
+            2,
+            0
+          ],
+          "ascending": [
+            2,
+            0
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 10,
+          "phase": 0,
+          "first": [
+            1,
+            1
+          ],
+          "ascending": [
+            1,
+            1
+          ],
+          "first_fee": 2,
+          "ascending_fee": 2
+        },
+        {
+          "weight": 12,
+          "phase": 2,
+          "first": [
+            3,
+            0
+          ],
+          "ascending": [
+            0,
+            2
+          ],
+          "first_fee": 3,
+          "ascending_fee": 2
+        },
+        {
+          "weight": 16,
+          "phase": 6,
+          "first": [
+            4,
+            0
+          ],
+          "ascending": [
+            1,
+            2
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        }
+      ]
+    },
+    {
+      "generators": [
+        6,
+        8,
+        27
+      ],
+      "m": 6,
+      "a": 27,
+      "c": 38,
+      "g": 19,
+      "M": 64,
+      "gcd_m_a": 3,
+      "gaps": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        29,
+        31,
+        37
+      ],
+      "u_first": 26,
+      "u_ascending": 26,
+      "ascending_margin": 7,
+      "exact_change": 0,
+      "lower_change": 0,
+      "loss_budget": 2,
+      "certificate_passes": true,
+      "predecessor_checks": 83,
+      "columns": [
+        {
+          "residue": 0,
+          "alpha": 0,
+          "end": 54,
+          "length": 9,
+          "arrivals": [
+            0,
+            24,
+            48
+          ]
+        },
+        {
+          "residue": 1,
+          "alpha": 43,
+          "end": 43,
+          "length": 0,
+          "arrivals": []
+        },
+        {
+          "residue": 2,
+          "alpha": 8,
+          "end": 62,
+          "length": 9,
+          "arrivals": [
+            8,
+            32,
+            56
+          ]
+        },
+        {
+          "residue": 3,
+          "alpha": 27,
+          "end": 27,
+          "length": 0,
+          "arrivals": []
+        },
+        {
+          "residue": 4,
+          "alpha": 16,
+          "end": 70,
+          "length": 9,
+          "arrivals": [
+            16,
+            40,
+            64
+          ]
+        },
+        {
+          "residue": 5,
+          "alpha": 35,
+          "end": 35,
+          "length": 0,
+          "arrivals": []
+        }
+      ],
+      "transitions": [
+        {
+          "previous": 0,
+          "current": 24,
+          "h": 4,
+          "delta": [
+            3
+          ],
+          "suffix_length": 5,
+          "m_charge_count": 1,
+          "interior_charge_counts": [
+            1
+          ],
+          "positive_length": 3,
+          "negative_length": 0,
+          "p": 8,
+          "q": null,
+          "exact_change": -1,
+          "lower_bound": -1
+        },
+        {
+          "previous": 24,
+          "current": 48,
+          "h": 4,
+          "delta": [
+            3
+          ],
+          "suffix_length": 1,
+          "m_charge_count": 0,
+          "interior_charge_counts": [
+            0
+          ],
+          "positive_length": 3,
+          "negative_length": 0,
+          "p": 8,
+          "q": null,
+          "exact_change": 0,
+          "lower_bound": 0
+        },
+        {
+          "previous": 8,
+          "current": 32,
+          "h": 4,
+          "delta": [
+            3
+          ],
+          "suffix_length": 5,
+          "m_charge_count": 1,
+          "interior_charge_counts": [
+            2
+          ],
+          "positive_length": 3,
+          "negative_length": 0,
+          "p": 8,
+          "q": null,
+          "exact_change": 2,
+          "lower_bound": 2
+        },
+        {
+          "previous": 32,
+          "current": 56,
+          "h": 4,
+          "delta": [
+            3
+          ],
+          "suffix_length": 1,
+          "m_charge_count": 0,
+          "interior_charge_counts": [
+            0
+          ],
+          "positive_length": 3,
+          "negative_length": 0,
+          "p": 8,
+          "q": null,
+          "exact_change": 0,
+          "lower_bound": 0
+        },
+        {
+          "previous": 16,
+          "current": 40,
+          "h": 4,
+          "delta": [
+            3
+          ],
+          "suffix_length": 5,
+          "m_charge_count": 1,
+          "interior_charge_counts": [
+            1
+          ],
+          "positive_length": 3,
+          "negative_length": 0,
+          "p": 8,
+          "q": null,
+          "exact_change": -1,
+          "lower_bound": -1
+        },
+        {
+          "previous": 40,
+          "current": 64,
+          "h": 4,
+          "delta": [
+            3
+          ],
+          "suffix_length": 1,
+          "m_charge_count": 0,
+          "interior_charge_counts": [
+            0
+          ],
+          "positive_length": 3,
+          "negative_length": 0,
+          "p": 8,
+          "q": null,
+          "exact_change": 0,
+          "lower_bound": 0
+        }
+      ],
+      "roots": [
+        {
+          "weight": 0,
+          "rho": [
+            0
+          ],
+          "height": 4
+        },
+        {
+          "weight": 8,
+          "rho": [
+            1
+          ],
+          "height": 4
+        },
+        {
+          "weight": 16,
+          "rho": [
+            2
+          ],
+          "height": 4
+        },
+        {
+          "weight": 24,
+          "rho": [
+            3
+          ],
+          "height": 4
+        },
+        {
+          "weight": 32,
+          "rho": [
+            4
+          ],
+          "height": 4
+        },
+        {
+          "weight": 40,
+          "rho": [
+            5
+          ],
+          "height": 4
+        },
+        {
+          "weight": 48,
+          "rho": [
+            6
+          ],
+          "height": 1
+        },
+        {
+          "weight": 56,
+          "rho": [
+            7
+          ],
+          "height": 1
+        },
+        {
+          "weight": 64,
+          "rho": [
+            8
+          ],
+          "height": 1
+        }
+      ],
+      "apery": [
+        {
+          "weight": 0,
+          "phase": 16,
+          "first": [
+            0,
+            0
+          ],
+          "ascending": [
+            0,
+            0
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 6,
+          "phase": 22,
+          "first": [
+            1,
+            0
+          ],
+          "ascending": [
+            1,
+            0
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 8,
+          "phase": 24,
+          "first": [
+            0,
+            1
+          ],
+          "ascending": [
+            0,
+            1
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 12,
+          "phase": 1,
+          "first": [
+            2,
+            0
+          ],
+          "ascending": [
+            2,
+            0
+          ],
+          "first_fee": 2,
+          "ascending_fee": 2
+        },
+        {
+          "weight": 14,
+          "phase": 3,
+          "first": [
+            1,
+            1
+          ],
+          "ascending": [
+            1,
+            1
+          ],
+          "first_fee": 2,
+          "ascending_fee": 2
+        },
+        {
+          "weight": 16,
+          "phase": 5,
+          "first": [
+            0,
+            2
+          ],
+          "ascending": [
+            0,
+            2
+          ],
+          "first_fee": 2,
+          "ascending_fee": 2
+        },
+        {
+          "weight": 18,
+          "phase": 7,
+          "first": [
+            3,
+            0
+          ],
+          "ascending": [
+            3,
+            0
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 20,
+          "phase": 9,
+          "first": [
+            2,
+            1
+          ],
+          "ascending": [
+            2,
+            1
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 22,
+          "phase": 11,
+          "first": [
+            1,
+            2
+          ],
+          "ascending": [
+            1,
+            2
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 24,
+          "phase": 13,
+          "first": [
+            4,
+            0
+          ],
+          "ascending": [
+            0,
+            3
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 26,
+          "phase": 15,
+          "first": [
+            3,
+            1
+          ],
+          "ascending": [
+            3,
+            1
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 28,
+          "phase": 17,
+          "first": [
+            2,
+            2
+          ],
+          "ascending": [
+            2,
+            2
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 30,
+          "phase": 19,
+          "first": [
+            5,
+            0
+          ],
+          "ascending": [
+            1,
+            3
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 32,
+          "phase": 21,
+          "first": [
+            4,
+            1
+          ],
+          "ascending": [
+            0,
+            4
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 34,
+          "phase": 23,
+          "first": [
+            3,
+            2
+          ],
+          "ascending": [
+            3,
+            2
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 36,
+          "phase": 25,
+          "first": [
+            6,
+            0
+          ],
+          "ascending": [
+            2,
+            3
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 38,
+          "phase": 0,
+          "first": [
+            5,
+            1
+          ],
+          "ascending": [
+            1,
+            4
+          ],
+          "first_fee": 6,
+          "ascending_fee": 5
+        },
+        {
+          "weight": 40,
+          "phase": 2,
+          "first": [
+            4,
+            2
+          ],
+          "ascending": [
+            0,
+            5
+          ],
+          "first_fee": 6,
+          "ascending_fee": 5
+        },
+        {
+          "weight": 42,
+          "phase": 4,
+          "first": [
+            7,
+            0
+          ],
+          "ascending": [
+            3,
+            3
+          ],
+          "first_fee": 7,
+          "ascending_fee": 6
+        },
+        {
+          "weight": 44,
+          "phase": 6,
+          "first": [
+            6,
+            1
+          ],
+          "ascending": [
+            2,
+            4
+          ],
+          "first_fee": 1,
+          "ascending_fee": 4
+        },
+        {
+          "weight": 46,
+          "phase": 8,
+          "first": [
+            5,
+            2
+          ],
+          "ascending": [
+            1,
+            5
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 48,
+          "phase": 10,
+          "first": [
+            8,
+            0
+          ],
+          "ascending": [
+            0,
+            6
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 50,
+          "phase": 12,
+          "first": [
+            7,
+            1
+          ],
+          "ascending": [
+            3,
+            4
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 52,
+          "phase": 14,
+          "first": [
+            6,
+            2
+          ],
+          "ascending": [
+            2,
+            5
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 56,
+          "phase": 18,
+          "first": [
+            8,
+            1
+          ],
+          "ascending": [
+            0,
+            7
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 58,
+          "phase": 20,
+          "first": [
+            7,
+            2
+          ],
+          "ascending": [
+            3,
+            5
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 64,
+          "phase": 26,
+          "first": [
+            8,
+            2
+          ],
+          "ascending": [
+            0,
+            8
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        }
+      ]
+    },
+    {
+      "generators": [
+        5,
+        8
+      ],
+      "m": 5,
+      "a": 8,
+      "c": 28,
+      "g": 14,
+      "M": 35,
+      "gcd_m_a": 1,
+      "gaps": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        11,
+        12,
+        14,
+        17,
+        19,
+        22,
+        27
+      ],
+      "u_first": 14,
+      "u_ascending": 14,
+      "ascending_margin": 0,
+      "exact_change": 0,
+      "lower_change": 0,
+      "loss_budget": 0,
+      "certificate_passes": true,
+      "predecessor_checks": 14,
+      "columns": [
+        {
+          "residue": 0,
+          "alpha": 0,
+          "end": 40,
+          "length": 8,
+          "arrivals": [
+            0
+          ]
+        },
+        {
+          "residue": 1,
+          "alpha": 16,
+          "end": 16,
+          "length": 0,
+          "arrivals": []
+        },
+        {
+          "residue": 2,
+          "alpha": 32,
+          "end": 32,
+          "length": 0,
+          "arrivals": []
+        },
+        {
+          "residue": 3,
+          "alpha": 8,
+          "end": 8,
+          "length": 0,
+          "arrivals": []
+        },
+        {
+          "residue": 4,
+          "alpha": 24,
+          "end": 24,
+          "length": 0,
+          "arrivals": []
+        }
+      ],
+      "transitions": [],
+      "roots": [
+        {
+          "weight": 0,
+          "rho": [],
+          "height": 8
+        }
+      ],
+      "apery": [
+        {
+          "weight": 0,
+          "phase": 4,
+          "first": [
+            0
+          ],
+          "ascending": [
+            0
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 5,
+          "phase": 1,
+          "first": [
+            1
+          ],
+          "ascending": [
+            1
+          ],
+          "first_fee": 1,
+          "ascending_fee": 1
+        },
+        {
+          "weight": 10,
+          "phase": 6,
+          "first": [
+            2
+          ],
+          "ascending": [
+            2
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 15,
+          "phase": 3,
+          "first": [
+            3
+          ],
+          "ascending": [
+            3
+          ],
+          "first_fee": 3,
+          "ascending_fee": 3
+        },
+        {
+          "weight": 20,
+          "phase": 0,
+          "first": [
+            4
+          ],
+          "ascending": [
+            4
+          ],
+          "first_fee": 4,
+          "ascending_fee": 4
+        },
+        {
+          "weight": 25,
+          "phase": 5,
+          "first": [
+            5
+          ],
+          "ascending": [
+            5
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        },
+        {
+          "weight": 30,
+          "phase": 2,
+          "first": [
+            6
+          ],
+          "ascending": [
+            6
+          ],
+          "first_fee": 6,
+          "ascending_fee": 6
+        },
+        {
+          "weight": 35,
+          "phase": 7,
+          "first": [
+            7
+          ],
+          "ascending": [
+            7
+          ],
+          "first_fee": 0,
+          "ascending_fee": 0
+        }
+      ]
+    }
+  ]
+}

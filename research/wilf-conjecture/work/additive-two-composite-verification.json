@@ -1,0 +1,602 @@
+{
+  "scope": "Four predeclared h=2 semigroups, one run; no parameter, semigroup or tree search.",
+  "case_count": 4,
+  "cpu_seconds": 0.00044299999999999895,
+  "cpu_limit_seconds": 10.0,
+  "source_sha256": {
+    "additive-two-composite-check.py": "8660599dd763029454fb1c5ce65b27ab215ca272c28f2a76d34e65a313e7933c",
+    "additive-cover-budget.md": "67fe5edc6c4d2ffe1fc99785aa2932c1fb5a1b4cda3587c992dcbb6e0dc7da7a",
+    "modular-proof.md": "f468fd7cfe2b539705254c55498f817ed4b1d355999cded3660fbd03fd16e65c"
+  },
+  "case": [
+    {
+      "name": "two_pure_cubes",
+      "minimal_generators": [
+        11,
+        15,
+        18,
+        46,
+        49,
+        50,
+        53
+      ],
+      "m": 11,
+      "c": 44,
+      "e": 7,
+      "n": 13,
+      "W": 47,
+      "p": 3,
+      "q": 4,
+      "rho": 0,
+      "apery_by_residue": [
+        0,
+        45,
+        46,
+        36,
+        15,
+        49,
+        50,
+        18,
+        30,
+        53,
+        54
+      ],
+      "left_apery_composite": [
+        30,
+        36
+      ],
+      "left_chain_lengths": {
+        "15": 3,
+        "18": 3,
+        "30": 2,
+        "36": 1
+      },
+      "N_P": 6,
+      "N_D": 3,
+      "N": 9,
+      "D": 7,
+      "right_primitive_count": 4,
+      "all_nonzero_apery_primitive_factorizations": {
+        "45": [
+          [
+            15,
+            15,
+            15
+          ]
+        ],
+        "46": [
+          [
+            46
+          ]
+        ],
+        "36": [
+          [
+            18,
+            18
+          ]
+        ],
+        "15": [
+          [
+            15
+          ]
+        ],
+        "49": [
+          [
+            49
+          ]
+        ],
+        "50": [
+          [
+            50
+          ]
+        ],
+        "18": [
+          [
+            18
+          ]
+        ],
+        "30": [
+          [
+            15,
+            15
+          ]
+        ],
+        "53": [
+          [
+            53
+          ]
+        ],
+        "54": [
+          [
+            18,
+            18,
+            18
+          ]
+        ]
+      },
+      "right_apery_composite": [
+        45,
+        54
+      ],
+      "selected_right_pairs": [],
+      "extra": [
+        45,
+        54
+      ],
+      "epsilon": 2,
+      "reserved_left_pairs": [
+        [
+          15,
+          15
+        ],
+        [
+          18,
+          18
+        ]
+      ],
+      "reserved_chain_weight": 12,
+      "pair_budget_lower_bound": 41,
+      "nonnegative_lower_bound": 34,
+      "proof_branch": "two_pure_cubes",
+      "branch_parameter": {
+        "cube_roots": [
+          15,
+          18
+        ]
+      },
+      "general_budget": {
+        "allowed_pair_chain_weight": 36,
+        "selected_pairs": [
+          [
+            45,
+            [
+              15,
+              30
+            ]
+          ],
+          [
+            54,
+            [
+              18,
+              36
+            ]
+          ]
+        ],
+        "unused_weight": 27,
+        "positive_excess": 1,
+        "exceptional_count": 0,
+        "raw_lower_bound": 19,
+        "identity_value": 47
+      },
+      "double_gap_count": 18
+    },
+    {
+      "name": "mixed_and_pure_cube",
+      "minimal_generators": [
+        10,
+        13,
+        15,
+        34,
+        37,
+        42
+      ],
+      "m": 10,
+      "c": 33,
+      "e": 6,
+      "n": 10,
+      "W": 27,
+      "p": 3,
+      "q": 4,
+      "rho": 7,
+      "apery_by_residue": [
+        0,
+        41,
+        42,
+        13,
+        34,
+        15,
+        26,
+        37,
+        28,
+        39
+      ],
+      "left_apery_composite": [
+        26,
+        28
+      ],
+      "left_chain_lengths": {
+        "13": 2,
+        "15": 2,
+        "26": 1,
+        "28": 1
+      },
+      "N_P": 4,
+      "N_D": 2,
+      "N": 6,
+      "D": 7,
+      "right_primitive_count": 3,
+      "all_nonzero_apery_primitive_factorizations": {
+        "41": [
+          [
+            13,
+            13,
+            15
+          ]
+        ],
+        "42": [
+          [
+            42
+          ]
+        ],
+        "13": [
+          [
+            13
+          ]
+        ],
+        "34": [
+          [
+            34
+          ]
+        ],
+        "15": [
+          [
+            15
+          ]
+        ],
+        "26": [
+          [
+            13,
+            13
+          ]
+        ],
+        "37": [
+          [
+            37
+          ]
+        ],
+        "28": [
+          [
+            13,
+            15
+          ]
+        ],
+        "39": [
+          [
+            13,
+            13,
+            13
+          ]
+        ]
+      },
+      "right_apery_composite": [
+        39,
+        41
+      ],
+      "selected_right_pairs": [],
+      "extra": [
+        39,
+        41
+      ],
+      "epsilon": 2,
+      "reserved_left_pairs": [
+        [
+          13,
+          13
+        ],
+        [
+          13,
+          15
+        ]
+      ],
+      "reserved_chain_weight": 8,
+      "pair_budget_lower_bound": 16,
+      "nonnegative_lower_bound": 16,
+      "proof_branch": "mixed",
+      "branch_parameter": {
+        "a": 13,
+        "b": 15,
+        "K": 1,
+        "J": 1
+      },
+      "general_budget": {
+        "allowed_pair_chain_weight": 24,
+        "selected_pairs": [
+          [
+            39,
+            [
+              13,
+              26
+            ]
+          ],
+          [
+            41,
+            [
+              13,
+              28
+            ]
+          ]
+        ],
+        "unused_weight": 18,
+        "positive_excess": 0,
+        "exceptional_count": 2,
+        "raw_lower_bound": 4,
+        "identity_value": 27
+      },
+      "double_gap_count": 13
+    },
+    {
+      "name": "quartic_without_pair",
+      "minimal_generators": [
+        8,
+        9,
+        29,
+        39
+      ],
+      "m": 8,
+      "c": 32,
+      "e": 4,
+      "n": 11,
+      "W": 12,
+      "p": 3,
+      "q": 4,
+      "rho": 0,
+      "apery_by_residue": [
+        0,
+        9,
+        18,
+        27,
+        36,
+        29,
+        38,
+        39
+      ],
+      "left_apery_composite": [
+        18,
+        27
+      ],
+      "left_chain_lengths": {
+        "9": 3,
+        "18": 2,
+        "27": 1,
+        "29": 1
+      },
+      "N_P": 4,
+      "N_D": 3,
+      "N": 7,
+      "D": 7,
+      "right_primitive_count": 1,
+      "all_nonzero_apery_primitive_factorizations": {
+        "9": [
+          [
+            9
+          ]
+        ],
+        "18": [
+          [
+            9,
+            9
+          ]
+        ],
+        "27": [
+          [
+            9,
+            9,
+            9
+          ]
+        ],
+        "36": [
+          [
+            9,
+            9,
+            9,
+            9
+          ]
+        ],
+        "29": [
+          [
+            29
+          ]
+        ],
+        "38": [
+          [
+            9,
+            29
+          ]
+        ],
+        "39": [
+          [
+            39
+          ]
+        ]
+      },
+      "right_apery_composite": [
+        36,
+        38
+      ],
+      "selected_right_pairs": [
+        [
+          38,
+          [
+            9,
+            29
+          ]
+        ]
+      ],
+      "extra": [
+        36
+      ],
+      "epsilon": 1,
+      "reserved_left_pairs": [
+        [
+          9,
+          9
+        ]
+      ],
+      "reserved_chain_weight": 6,
+      "pair_budget_lower_bound": 10,
+      "nonnegative_lower_bound": 4,
+      "proof_branch": "quartic_extra",
+      "branch_parameter": {
+        "a": 9,
+        "K": 1
+      },
+      "general_budget": {
+        "allowed_pair_chain_weight": 26,
+        "selected_pairs": [
+          [
+            36,
+            [
+              9,
+              27
+            ]
+          ],
+          [
+            38,
+            [
+              9,
+              29
+            ]
+          ]
+        ],
+        "unused_weight": 18,
+        "positive_excess": 0,
+        "exceptional_count": 0,
+        "raw_lower_bound": -6,
+        "identity_value": 12
+      },
+      "double_gap_count": 10
+    },
+    {
+      "name": "quartic_with_pair",
+      "minimal_generators": [
+        7,
+        8,
+        13,
+        19
+      ],
+      "m": 7,
+      "c": 26,
+      "e": 4,
+      "n": 13,
+      "W": 26,
+      "p": 4,
+      "q": 4,
+      "rho": 2,
+      "apery_by_residue": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        19,
+        13
+      ],
+      "left_apery_composite": [
+        16,
+        24
+      ],
+      "left_chain_lengths": {
+        "8": 3,
+        "13": 2,
+        "16": 2,
+        "19": 1,
+        "24": 1
+      },
+      "N_P": 6,
+      "N_D": 3,
+      "N": 9,
+      "D": 7,
+      "right_primitive_count": 0,
+      "all_nonzero_apery_primitive_factorizations": {
+        "8": [
+          [
+            8
+          ]
+        ],
+        "16": [
+          [
+            8,
+            8
+          ]
+        ],
+        "24": [
+          [
+            8,
+            8,
+            8
+          ]
+        ],
+        "32": [
+          [
+            8,
+            8,
+            8,
+            8
+          ],
+          [
+            13,
+            19
+          ]
+        ],
+        "19": [
+          [
+            19
+          ]
+        ],
+        "13": [
+          [
+            13
+          ]
+        ]
+      },
+      "right_apery_composite": [
+        32
+      ],
+      "selected_right_pairs": [
+        [
+          32,
+          [
+            13,
+            19
+          ]
+        ]
+      ],
+      "extra": [],
+      "epsilon": 0,
+      "reserved_left_pairs": [
+        [
+          8,
+          8
+        ]
+      ],
+      "reserved_chain_weight": 6,
+      "pair_budget_lower_bound": 10,
+      "nonnegative_lower_bound": 8,
+      "proof_branch": "left_chain_without_extra",
+      "branch_parameter": {
+        "a": 8,
+        "K": 1
+      },
+      "general_budget": {
+        "allowed_pair_chain_weight": 45,
+        "selected_pairs": [
+          [
+            32,
+            [
+              13,
+              19
+            ]
+          ]
+        ],
+        "unused_weight": 42,
+        "positive_excess": 0,
+        "exceptional_count": 1,
+        "raw_lower_bound": -17,
+        "identity_value": 26
+      },
+      "double_gap_count": 0
+    }
+  ],
+  "execution_source_sha256": "97a47fefb88376537288d637e95e448f229fcc518eb71ac2c19486dd63ede347",
+  "source_normalization": "After the sole mathematical run, one trailing blank line was removed. The executed source is exactly the current source bytes followed by one newline byte; the parsed AST is unchanged."
+}
