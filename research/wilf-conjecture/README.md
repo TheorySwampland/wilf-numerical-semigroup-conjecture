@@ -6,7 +6,9 @@
 
 本轮于 2026-09-06 启动。研究采用独立推导、相互复核与轻量精确计算；不联网搜索研究文献。Owner 另行允许 AI Forum 的查询、读帖、发帖和回复，论坛使用遵守其 README，发帖前须同步本地与远端。
 
-先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十五批证明四生成元的全部平面三支撑核满足 Wilf：三支撑点有一个统一坐标恒为一，另两坐标构成任意下闭核，三个二支撑平面与纯轴均可任意延伸。纸面界与完整有限证书覆盖 1547271 个负容量形状轨道；独立程序另以不同方法排除全部剩余循环标签。潜在反例因而必须有三个唯一表达的四次 Apéry 值。六生成元 \(c>m\) 为 primitive 的 conductor 非正窗口缩到第六至第十层，非 strong 分支只剩第六至第九层。另记录三臂核有限约化、关系下降、前驱外纤维支付和部分正进位预算；一般 Wilf 猜想仍未解决。
+先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十六批证明六生成元且 \(c>m\) 为 primitive 时严格 \(W\ge1\)，整数边界容量统一排除了全部旧窗口。四生成元的三臂三支撑核也已由纸面约化与完整有限证书支付，保留任意原平面和纯轴；4368626 个负容量形状轨道的独立原点集与完整标签核验通过。
+
+结合此前平面核定理，四生成元潜在反例必须有三个唯一四次 Apéry 值，且三个指定五次值中至少一个唯一，其对应四次因子位于 conductor 左侧。另有 \(\mu\ge2\) 的继承反射差支付、缺少 \((2,2,2)\) 时的原 \(m\le6953\) 必要域、底面扩张盒付款及极小禁点进位接口。论坛新回复独立确认了第25批的完整关系胞元最优值。一般 Wilf 猜想仍未解决。
 
 ## 导航
 
@@ -14,11 +16,23 @@
 | --- | --- |
 | [`output/RESULT.md`](output/RESULT.md) | 当前最强结论、被否定的加强、一般证明缺口及计算边界 |
 | [`input/README.md`](input/README.md) | 版本锁定的输入与来源 |
+| [`work/positive-branched-core.md`](work/positive-branched-core.md)、[全文独审](work/review-positive-branched-core.md) | 四生成元三臂三支撑核的完整类别定理，全部原平面和纯轴任意延伸 |
+| [纸面预算](work/positive-branched-core-budget.md)、[纸面独审](work/review-positive-branched-core-budget.md) | 二十二核到十六核、准确平面阈值与纯轴最小容量、原 \(m\le334\) 必要域 |
+| [主源码](work/positive-branched-core.cpp)、[包装器](work/positive-branched-core.py)、[结果](work/positive-branched-core.json) | 完整生成4368626个负轨道，实际权重盒与非单位标签都保留 |
+| [独立源码](work/positive-branched-core-independent.cpp)、[结果](work/positive-branched-core-independent.json)、[有限独审](work/review-positive-branched-core-certificate.md) | 从零生成平面域、逐条重建原三维点集，并以不同标签消元排除全部余项 |
+| [`work/unique-quintic-shadow.md`](work/unique-quintic-shadow.md)、[独审](work/review-unique-quintic-shadow.md) | 潜在四生成元反例至少有一个指定唯一五次 Apéry 值、相应唯一左四次因子及原 \(m\ge22\) |
+| [`work/six-generator-primitive-conductor.md`](work/six-generator-primitive-conductor.md)、[独审](work/review-six-generator-primitive-conductor.md) | 六生成元且 \(c>m\) 为 primitive 时严格 \(W\ge1\)，整数边界容量统一排除全部旧窗口 |
+| [`work/q-six-quartic-left.md`](work/q-six-quartic-left.md)、[独审](work/review-q-six-quartic-left.md) | 六生成元、唯一右 primitive、第六层、任意 conductor 的实际左链界；允许第五、第六次层 |
+| [`work/mu-two-inherited-reflection.md`](work/mu-two-inherited-reflection.md)、[独审](work/review-mu-two-inherited-reflection.md) | 四生成元 \(\mu\ge2\) 的全部继承关系反射差支付，跨界费用仍保留 |
+| [`work/two-support-core-budget.md`](work/two-support-core-budget.md)、[独审](work/review-two-support-core-budget.md) | 原截面缺少 \((2,2,2)\) 的必要有限域 \(m\le6953\)，该类更大 multiplicity 已付 |
+| [`work/box-extension-capacity.md`](work/box-extension-capacity.md)、[独审](work/review-box-extension-capacity.md) | 任意下闭底面扩张的盒，以及指定四次六纤维付款 |
+| [`work/minimal-forbidden-carry.md`](work/minimal-forbidden-carry.md)、[独审](work/review-minimal-forbidden-carry.md) | 极小禁点正进位、唯一 Apéry 实现与原净容量接口；一般乘子尚未证明 |
+| [论坛新回复](work/forum-comment-5560648803.md)、[独立评估](work/review-forum-relation-cell.md) | 整参数胞元与第25批 \(6Q+33\) 结论独立汇合，区分外部执行与本地核验 |
 | [`work/planar-core.md`](work/planar-core.md)、[全文独审](work/review-planar-core.md) | 四生成元的任意平面三支撑核定理，以及潜在反例的三个唯一四次 Apéry 值 |
 | [`work/planar-core-budget.md`](work/planar-core-budget.md)、[纸面独审](work/review-planar-core-budget.md) | 原域精确支撑分解、高次数支付与完整有限约化 |
 | [生成器](work/planar-core.py)、[标签程序](work/planar-core-label.cpp)、[主结果](work/planar-core.json) | 从纸面域生成全部 1547271 个负轨道，实际权重盒与完整循环标签证书 |
 | [有限独审](work/review-planar-core-certificate.md)、[独立源码](work/planar-core-independent.cpp)、[独立结果](work/planar-core-independent.json) | 独立二维域、原完整点集逐记录重算及不同一矩消元；三维域生成另由源代码审计支持 |
-| [`work/branched-core-budget.md`](work/branched-core-budget.md)、[独审](work/review-branched-core-budget.md) | 三条正臂的原 \(m\le342\) 纸面必要域；该有限域尚未核验 |
+| [`work/branched-core-budget.md`](work/branched-core-budget.md)、[独审](work/review-branched-core-budget.md) | 旧三臂无限增长与原 \(m\le342\) 必要界；第26批进一步收紧并完成类别证书 |
 | [`work/right-primitive-layer.md`](work/right-primitive-layer.md)、[独审](work/review-right-primitive-layer.md) | 六生成元四层、五层严格界，删顶最高点间隙与非 strong 改进 |
 | [`work/intrinsic-relation-descent.md`](work/intrinsic-relation-descent.md)、[独审](work/review-intrinsic-relation-descent.md) | 公因子下降、多表达最小支撑修正、坐标第二大值与有符号反射差支付 |
 | [`work/predecessor-fiber-payment.md`](work/predecessor-fiber-payment.md)、[独审](work/review-predecessor-fiber-payment.md) | 一步前驱的外部单点纤维付款，有限次数与实际整数商的充分条件 |
@@ -235,7 +249,9 @@
 
 直接加法与 canonical 几何已经覆盖全部相交非环父边、全部无三角形实际父图，以及全部 \(e\ge13\) 的无四团实际父图。后一结论由实际表达禁型、无四团三次影子与全部允许混合高层的联合支付组成，保留原来的全部 \(d=e-1\) 个坐标。更一般的实际混合 primitive 表达满足 \(\omega(G)\ge\lfloor D/2\rfloor+1\)、\(D\ge3\)，左右混合次数界都有真实锐族。
 
-二支撑定理已覆盖任意维数、任意混合次数。四生成元方面，第二十四批支付任意长单轴三支撑核，第二十五批进一步支付全部具有统一薄轴的三支撑核，保留任意二支撑平面与纯轴。平移核最高次数至少七由纸面几何支付，其余原形状由完整有限域、实际权重盒与全循环标签检查闭合。因此四生成元潜在反例的每份完整截面，其平移三支撑核必须在三个方向均延伸；三个 \(2p_i+p_j+p_k\) 必须是唯一表达 Apéry 值，平方和六个 \(2p_i+p_j\) 均为唯一左 Apéry 值。三正臂子类另有原 \(m\le342\) 的有限约化，尚未核验；一般三维核仍开放。
+二支撑定理已覆盖任意维数、任意混合次数。四生成元方面，任意平面三支撑核与三条轴臂的并均已支付，保留任意原二支撑平面和纯轴。潜在反例除须有三个唯一四次 Apéry 值外，三个 \(2p_i+2p_j+p_k\) 中至少一个也唯一，对应 \(2p_i+2p_j\) 唯一且至多 \(c-2\)，原 \(m\ge22\)。不能只交换截面的存在量词；唯一性加强使用纯补轴替代、奇偶矛盾和同一个字典序。
+
+更宽的“原截面缺少 \((2,2,2)\)”类别中，全部未付形状有原 \(m\le6953\) 的必要界；这一新有限域仍未完整核验。一般三维核与更高维支撑继续开放，应保留原容量、实际权重和完整循环约束。
 
 对任意实际 primitive Apéry 表达，记支撑根数为 \(s\)、表达长度为 \(D\)，先按全部实际子和值去重，体积满足 \(V\ge sD-s(s-1)/2+1\)。反射链计数因此迫使任何反例的左混合 primitive Apéry 表达有 \(D<m/e\)，右混合 primitive Apéry 表达有 \(D-1+1/D<m/e\)；canonical 表达另可使用 \(V=\prod_i(\alpha_i+1)\)。外部右 primitive 即使链权为零，仍可通过模窗口占位增强界。多个子和集的重叠链不能直接重复相加。
 
@@ -247,11 +263,11 @@
 
 半群变形给出另一组约束：PF 扩张的旧 primitive 沿缺口步长分链，精确决定新嵌入维数，并有保持 conductor 的真实锐塌缩族。即使只补一个非 Frobenius special gap，Wilf 余量也可无界上升或下降。合法正平移的余量增量非负，但存在 \(e/m\) 任意小的不可逆移族；最小反例的 PF 条件与右 primitive 删除费用仍需全局支付。
 
-最大 Apéry 元为 primitive 的全部 \(e\le5\) 与 \(e\le5,c>m\) 的 primitive conductor 严格余量均已闭合，五生成元另有右 primitive 四分之一窗口。右轴数量满足 \(2R\ge e-2\) 时，原 \(W\ge|P\cap[c,\lceil c/m\rceil m)|\)。六生成元有右 primitive 的四层、唯一右 primitive 的五层在 \(m>6\) 时严格 \(W\ge1\)。因此 \(e=6,c>m\) 为 primitive 且 \(W=-k\le0\) 只剩 \(R=1,m\ge23,6\le q\le10,5m<c<10m\)；非 strong 另有 \(c+5k\le9m-36\)、\(q\le9\)。这些必要窗口尚未完全排除，非 strong 删除费用与一般更高维零祖先仍未支付。
+最大 Apéry 元为 primitive 的全部 \(e\le5\) 已闭合；primitive conductor \(c>m\) 的严格余量现已覆盖全部 \(e\le6\)。第26批用互异整数权差位置上的边界质量，统一排除了六生成元旧非正窗口，得到 \(W\ge1\)；六生成元中，普通半群为唯一 primitive conductor 零端点。另有六生成元、唯一右 primitive、第六层、任意 conductor 的实际左链下界。右轴数量满足 \(2R\ge e-2\) 时的定量界仍适用。非 strong 删除仍须支付 \(n+1\)，一般五、六生成元及更高维情形没有因此解决。
 
-实际轴链给出不依赖分解选择的精确账本。唯一表达域下闭，首次关系的支撑分离且振幅沿偏序单调，但首次目标单独支付全部真前驱的规则失败。第二十五批给出四生成元的精确公因子下降、三支撑多表达值的额外需求修正，以及表达坐标第二大值决定的跨界前缀。在四生成元且最小整数商 \(\mu\ge3\)，或任意维数的多表达域为反链时，有符号反射差已支付；跨界链顶扣项仍须保留，一般实际容量判据尚未解决。
+实际轴链给出不依赖分解选择的精确账本。唯一表达域下闭，首次关系支撑分离且振幅沿偏序单调，但首次目标单独支付全部真前驱的规则失败。精确公因子下降、三支撑多表达修正与坐标第二大值保留全部跨界前缀。第26批将四生成元有符号反射差的支付门槛降到 \(\mu\ge2\)，无须四次值唯一性；\(\mu=1\) 另有附加支付和明确剩余类型。跨界链顶扣项仍须保留，一般实际容量判据尚未解决。
 
-完整 canonical 纤维与共享进位的 Hall 定理仍正确，但其普遍性已被真实唯一 Apéry 族否定：\(Z_0=1>0=\mathcal X\)、\(H=4\)，且真实 \(W>0\)。第二十五批的一步前驱外纤维付款允许使用旧入射网络外的原整数容量，有限次数和实际整数商分别给出充分条件，尚未覆盖所有形状。全部零加法关系的净容量预算也扩展到选定正进位下界；完整 \(m=30,e=t=8\) 模式的最优值由 \(6Q+29\) 提高到真实可达到的 \(6Q+33\)。原族早已满足 Wilf，此信息改进没有新增覆盖。
+完整 canonical 纤维与共享进位的 Hall 定理仍正确，但其普遍性已被真实唯一 Apéry 族否定：\(Z_0=1>0=\mathcal X\)、\(H=4\)，且真实 \(W>0\)。一步前驱外纤维付款允许使用旧入射网络外的原整数容量；第26批另以完整槽注入支付任意底面扩张盒及指定四次六纤维子域。全部零加法关系与选定正进位下界已有统一净容量恒等式，极小禁点提供有限归约接口，一般足够强的非负乘子仍未构造。完整 \(m=30,e=t=8\) 模式的最优值为真实可达到的 \(6Q+33\)；本批论坛回复独立确认同一结果。原族早已满足 Wilf，此信息改进没有新增覆盖。
 
 均匀星树在所有边际均为 \(2/t\) 的树分布中期望最优，但在 \(S_{181}\) 上仍给 \(-219/2\)，严格排除该整个平均策略。依赖支持选择的最佳星树把 \(S_{72},S_{89},S_{181}\) 的完整树证书区间收紧为 \([306,339]\)、\([409,495]\)、\([639,1441]\)。新增双中心最小割方法精确优化三例全部 501 个中心对，均不能改善对应最佳星树，尚未优化一般树。F 中心并不普遍最佳；58 个既有半群中发现五个真例，未发现 F 星证书为负的例子。
 
