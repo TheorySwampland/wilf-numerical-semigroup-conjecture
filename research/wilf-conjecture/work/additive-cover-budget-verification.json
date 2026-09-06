@@ -1,0 +1,1045 @@
+{
+  "description": "One fixed reconstruction of predeclared semigroups; no search or tree optimization.",
+  "fixed_case_count": 13,
+  "cpu_limit_seconds": 10.0,
+  "cpu_seconds_verification": 0.0006600000000000009,
+  "source_sha256": {
+    "additive-cover-budget-check.py": "048855fdf6d0b2847a840e5e966ce0ae85645ad4317e0d67741c166e4f6136e1",
+    "modular-proof.md": "f468fd7cfe2b539705254c55498f817ed4b1d355999cded3660fbd03fd16e65c",
+    "quadratic-apery.md": "87559d419c8b489c3437e56beb76cf87680206ec218c016057a4790fb0ca90eb"
+  },
+  "cases": [
+    {
+      "name": "natural",
+      "raw_generators": [
+        1
+      ],
+      "minimal_generators": [
+        1
+      ],
+      "m": 1,
+      "c": 0,
+      "e": 1,
+      "n": 0,
+      "g": 0,
+      "W": 0,
+      "apery_by_residue": [
+        0
+      ],
+      "boundary": "S=N; no Frobenius number used"
+    },
+    {
+      "name": "ordinary",
+      "raw_generators": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "minimal_generators": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "m": 5,
+      "c": 5,
+      "e": 5,
+      "n": 1,
+      "g": 4,
+      "W": 0,
+      "apery_by_residue": [
+        0,
+        6,
+        7,
+        8,
+        9
+      ],
+      "double_gap_count": 3,
+      "double_gap_budget": 3,
+      "boundary": "ordinary"
+    },
+    {
+      "name": "empty_nonzero_left_apery",
+      "raw_generators": [
+        5,
+        16,
+        17,
+        18,
+        19
+      ],
+      "minimal_generators": [
+        5,
+        16,
+        17,
+        18,
+        19
+      ],
+      "m": 5,
+      "c": 15,
+      "e": 5,
+      "n": 3,
+      "g": 12,
+      "W": 0,
+      "apery_by_residue": [
+        0,
+        16,
+        17,
+        18,
+        19
+      ],
+      "double_gap_count": 9,
+      "double_gap_budget": 9,
+      "q": 3,
+      "rho": 0,
+      "left_primitive": [
+        5
+      ],
+      "left_apery": [],
+      "left_apery_composite": [],
+      "left_chain_lengths": {},
+      "p": 1,
+      "N": 0,
+      "D": 1,
+      "right_primitive_count": 4,
+      "right_apery_composite": [],
+      "primitive_left_budget": {
+        "selected_pairs": [],
+        "exceptional_count": 0,
+        "four_terms": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_window_budget": 0
+      },
+      "two_left_budget": {
+        "branch": "only_m",
+        "slack": 0
+      }
+    },
+    {
+      "name": "primitive_left_shifted_window",
+      "raw_generators": [
+        6,
+        10,
+        11,
+        15
+      ],
+      "minimal_generators": [
+        6,
+        10,
+        11,
+        15
+      ],
+      "m": 6,
+      "c": 20,
+      "e": 4,
+      "n": 9,
+      "g": 11,
+      "W": 16,
+      "apery_by_residue": [
+        0,
+        25,
+        20,
+        15,
+        10,
+        11
+      ],
+      "double_gap_count": 2,
+      "double_gap_budget": 18,
+      "q": 4,
+      "rho": 4,
+      "left_primitive": [
+        6,
+        10,
+        11,
+        15
+      ],
+      "left_apery": [
+        10,
+        11,
+        15
+      ],
+      "left_apery_composite": [],
+      "left_chain_lengths": {
+        "10": 2,
+        "11": 2,
+        "15": 1
+      },
+      "p": 4,
+      "N": 5,
+      "D": 6,
+      "right_primitive_count": 0,
+      "right_apery_composite": [
+        20,
+        25
+      ],
+      "primitive_left_budget": {
+        "selected_pairs": [
+          {
+            "value": 20,
+            "pair": [
+              10,
+              10
+            ],
+            "chain_weight": 4
+          },
+          {
+            "value": 25,
+            "pair": [
+              10,
+              15
+            ],
+            "chain_weight": 3
+          }
+        ],
+        "exceptional_count": 1,
+        "four_terms": [
+          13,
+          0,
+          3,
+          0
+        ],
+        "first_window_budget": 16
+      }
+    },
+    {
+      "name": "primitive_left_deep_conductor",
+      "raw_generators": [
+        6,
+        9,
+        52,
+        56
+      ],
+      "minimal_generators": [
+        6,
+        9,
+        52,
+        56
+      ],
+      "m": 6,
+      "c": 60,
+      "e": 4,
+      "n": 22,
+      "g": 38,
+      "W": 28,
+      "apery_by_residue": [
+        0,
+        61,
+        56,
+        9,
+        52,
+        65
+      ],
+      "double_gap_count": 16,
+      "double_gap_budget": 44,
+      "q": 10,
+      "rho": 0,
+      "left_primitive": [
+        6,
+        9,
+        52,
+        56
+      ],
+      "left_apery": [
+        9,
+        52,
+        56
+      ],
+      "left_apery_composite": [],
+      "left_chain_lengths": {
+        "9": 9,
+        "52": 2,
+        "56": 1
+      },
+      "p": 4,
+      "N": 12,
+      "D": 6,
+      "right_primitive_count": 0,
+      "right_apery_composite": [
+        61,
+        65
+      ],
+      "primitive_left_budget": {
+        "selected_pairs": [
+          {
+            "value": 61,
+            "pair": [
+              9,
+              52
+            ],
+            "chain_weight": 11
+          },
+          {
+            "value": 65,
+            "pair": [
+              9,
+              56
+            ],
+            "chain_weight": 10
+          }
+        ],
+        "exceptional_count": 0,
+        "four_terms": [
+          27,
+          1,
+          0,
+          0
+        ],
+        "first_window_budget": 28
+      }
+    },
+    {
+      "name": "primitive_left_four_layers",
+      "raw_generators": [
+        10,
+        21,
+        22,
+        27,
+        33,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "minimal_generators": [
+        10,
+        21,
+        22,
+        27,
+        33,
+        45,
+        46
+      ],
+      "m": 10,
+      "c": 40,
+      "e": 7,
+      "n": 11,
+      "g": 29,
+      "W": 37,
+      "apery_by_residue": [
+        0,
+        21,
+        22,
+        33,
+        44,
+        45,
+        46,
+        27,
+        48,
+        49
+      ],
+      "double_gap_count": 18,
+      "double_gap_budget": 55,
+      "q": 4,
+      "rho": 0,
+      "left_primitive": [
+        10,
+        21,
+        22,
+        27,
+        33
+      ],
+      "left_apery": [
+        21,
+        22,
+        27,
+        33
+      ],
+      "left_apery_composite": [],
+      "left_chain_lengths": {
+        "21": 2,
+        "22": 2,
+        "27": 2,
+        "33": 1
+      },
+      "p": 5,
+      "N": 7,
+      "D": 8,
+      "right_primitive_count": 2,
+      "right_apery_composite": [
+        44,
+        48,
+        49
+      ],
+      "primitive_left_budget": {
+        "selected_pairs": [
+          {
+            "value": 44,
+            "pair": [
+              22,
+              22
+            ],
+            "chain_weight": 4
+          },
+          {
+            "value": 48,
+            "pair": [
+              21,
+              27
+            ],
+            "chain_weight": 4
+          },
+          {
+            "value": 49,
+            "pair": [
+              22,
+              27
+            ],
+            "chain_weight": 4
+          }
+        ],
+        "exceptional_count": 0,
+        "four_terms": [
+          23,
+          0,
+          0,
+          14
+        ],
+        "first_window_budget": 23
+      }
+    },
+    {
+      "name": "two_left_primitive_long_chain",
+      "raw_generators": [
+        5,
+        7
+      ],
+      "minimal_generators": [
+        5,
+        7
+      ],
+      "m": 5,
+      "c": 24,
+      "e": 2,
+      "n": 12,
+      "g": 12,
+      "W": 0,
+      "apery_by_residue": [
+        0,
+        21,
+        7,
+        28,
+        14
+      ],
+      "double_gap_count": 0,
+      "double_gap_budget": 0,
+      "q": 5,
+      "rho": 1,
+      "left_primitive": [
+        5,
+        7
+      ],
+      "left_apery": [
+        7,
+        14,
+        21
+      ],
+      "left_apery_composite": [
+        14,
+        21
+      ],
+      "left_chain_lengths": {
+        "7": 4,
+        "14": 2,
+        "21": 1
+      },
+      "p": 2,
+      "N": 7,
+      "D": 5,
+      "right_primitive_count": 0,
+      "right_apery_composite": [
+        28
+      ],
+      "two_left_budget": {
+        "branch": "two_left_primitive",
+        "a": 7,
+        "column_count": 5,
+        "column_heights": [
+          5,
+          4,
+          2,
+          1,
+          0
+        ],
+        "window_values": [
+          25,
+          27,
+          24,
+          26,
+          28
+        ],
+        "exceptional_indices": [
+          2
+        ],
+        "slack": 0
+      }
+    },
+    {
+      "name": "one_left_composite_two_generators",
+      "raw_generators": [
+        4,
+        7
+      ],
+      "minimal_generators": [
+        4,
+        7
+      ],
+      "m": 4,
+      "c": 18,
+      "e": 2,
+      "n": 9,
+      "g": 9,
+      "W": 0,
+      "apery_by_residue": [
+        0,
+        21,
+        14,
+        7
+      ],
+      "double_gap_count": 0,
+      "double_gap_budget": 0,
+      "q": 5,
+      "rho": 2,
+      "left_primitive": [
+        4,
+        7
+      ],
+      "left_apery": [
+        7,
+        14
+      ],
+      "left_apery_composite": [
+        14
+      ],
+      "left_chain_lengths": {
+        "7": 3,
+        "14": 1
+      },
+      "p": 2,
+      "N": 4,
+      "D": 4,
+      "right_primitive_count": 0,
+      "right_apery_composite": [
+        21
+      ],
+      "two_left_budget": {
+        "branch": "two_left_primitive",
+        "a": 7,
+        "column_count": 4,
+        "column_heights": [
+          5,
+          3,
+          1,
+          0
+        ],
+        "window_values": [
+          20,
+          19,
+          18,
+          21
+        ],
+        "exceptional_indices": [
+          1,
+          2
+        ],
+        "slack": 0
+      },
+      "one_left_composite_budget": {
+        "z": 14,
+        "z_pair": [
+          7,
+          7
+        ],
+        "z_chain_weight": 6,
+        "h": 1,
+        "N_P": 3,
+        "selected_right_pairs": [],
+        "exceptional_cube": [
+          21
+        ],
+        "epsilon": 1,
+        "pair_budget_lower_bound": -2,
+        "proof_branch": "two_left_primitive_theorem"
+      }
+    },
+    {
+      "name": "one_left_composite_mixed",
+      "raw_generators": [
+        6,
+        9,
+        16,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "minimal_generators": [
+        6,
+        9,
+        16,
+        35
+      ],
+      "m": 6,
+      "c": 30,
+      "e": 4,
+      "n": 13,
+      "g": 17,
+      "W": 22,
+      "apery_by_residue": [
+        0,
+        25,
+        32,
+        9,
+        16,
+        35
+      ],
+      "double_gap_count": 4,
+      "double_gap_budget": 26,
+      "q": 5,
+      "rho": 0,
+      "left_primitive": [
+        6,
+        9,
+        16
+      ],
+      "left_apery": [
+        9,
+        16,
+        25
+      ],
+      "left_apery_composite": [
+        25
+      ],
+      "left_chain_lengths": {
+        "9": 4,
+        "16": 3,
+        "25": 1
+      },
+      "p": 3,
+      "N": 8,
+      "D": 5,
+      "right_primitive_count": 1,
+      "right_apery_composite": [
+        32
+      ],
+      "one_left_composite_budget": {
+        "z": 25,
+        "z_pair": [
+          9,
+          16
+        ],
+        "z_chain_weight": 7,
+        "h": 1,
+        "N_P": 7,
+        "selected_right_pairs": [
+          {
+            "value": 32,
+            "pair": [
+              16,
+              16
+            ],
+            "chain_weight": 6
+          }
+        ],
+        "exceptional_cube": [],
+        "epsilon": 0,
+        "pair_budget_lower_bound": 13,
+        "proof_branch": "all_right_elements_have_pair_representation",
+        "nonnegative_lower_bound": 11
+      }
+    },
+    {
+      "name": "one_left_composite_square_without_cube",
+      "raw_generators": [
+        8,
+        11,
+        18,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "minimal_generators": [
+        8,
+        11,
+        18,
+        25,
+        28,
+        31
+      ],
+      "m": 8,
+      "c": 24,
+      "e": 6,
+      "n": 7,
+      "g": 17,
+      "W": 18,
+      "apery_by_residue": [
+        0,
+        25,
+        18,
+        11,
+        28,
+        29,
+        22,
+        31
+      ],
+      "double_gap_count": 10,
+      "double_gap_budget": 28,
+      "q": 3,
+      "rho": 0,
+      "left_primitive": [
+        8,
+        11,
+        18
+      ],
+      "left_apery": [
+        11,
+        18,
+        22
+      ],
+      "left_apery_composite": [
+        22
+      ],
+      "left_chain_lengths": {
+        "11": 2,
+        "18": 1,
+        "22": 1
+      },
+      "p": 3,
+      "N": 4,
+      "D": 5,
+      "right_primitive_count": 3,
+      "right_apery_composite": [
+        29
+      ],
+      "one_left_composite_budget": {
+        "z": 22,
+        "z_pair": [
+          11,
+          11
+        ],
+        "z_chain_weight": 4,
+        "h": 1,
+        "N_P": 3,
+        "selected_right_pairs": [
+          {
+            "value": 29,
+            "pair": [
+              11,
+              18
+            ],
+            "chain_weight": 3
+          }
+        ],
+        "exceptional_cube": [],
+        "epsilon": 0,
+        "pair_budget_lower_bound": 16,
+        "proof_branch": "all_right_elements_have_pair_representation",
+        "nonnegative_lower_bound": 15
+      }
+    },
+    {
+      "name": "one_left_composite_cube_with_right_primitive",
+      "raw_generators": [
+        8,
+        11,
+        13,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "minimal_generators": [
+        8,
+        11,
+        13,
+        28,
+        31
+      ],
+      "m": 8,
+      "c": 26,
+      "e": 5,
+      "n": 9,
+      "g": 17,
+      "W": 19,
+      "apery_by_residue": [
+        0,
+        33,
+        26,
+        11,
+        28,
+        13,
+        22,
+        31
+      ],
+      "double_gap_count": 8,
+      "double_gap_budget": 27,
+      "q": 4,
+      "rho": 6,
+      "left_primitive": [
+        8,
+        11,
+        13
+      ],
+      "left_apery": [
+        11,
+        13,
+        22
+      ],
+      "left_apery_composite": [
+        22
+      ],
+      "left_chain_lengths": {
+        "11": 2,
+        "13": 2,
+        "22": 1
+      },
+      "p": 3,
+      "N": 5,
+      "D": 6,
+      "right_primitive_count": 2,
+      "right_apery_composite": [
+        26,
+        33
+      ],
+      "one_left_composite_budget": {
+        "z": 22,
+        "z_pair": [
+          11,
+          11
+        ],
+        "z_chain_weight": 4,
+        "h": 1,
+        "N_P": 4,
+        "selected_right_pairs": [
+          {
+            "value": 26,
+            "pair": [
+              13,
+              13
+            ],
+            "chain_weight": 4
+          }
+        ],
+        "exceptional_cube": [
+          33
+        ],
+        "epsilon": 1,
+        "pair_budget_lower_bound": 9,
+        "K": 1,
+        "coarse_lower_bound": 9,
+        "proof_branch": "cube_three_left_with_right_primitive"
+      }
+    },
+    {
+      "name": "one_left_composite_cube_four_left_primitive",
+      "raw_generators": [
+        10,
+        16,
+        27,
+        29,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "minimal_generators": [
+        10,
+        16,
+        27,
+        29,
+        44,
+        51
+      ],
+      "m": 10,
+      "c": 42,
+      "e": 6,
+      "n": 13,
+      "g": 29,
+      "W": 36,
+      "apery_by_residue": [
+        0,
+        51,
+        32,
+        43,
+        44,
+        45,
+        16,
+        27,
+        48,
+        29
+      ],
+      "double_gap_count": 16,
+      "double_gap_budget": 52,
+      "q": 5,
+      "rho": 8,
+      "left_primitive": [
+        10,
+        16,
+        27,
+        29
+      ],
+      "left_apery": [
+        16,
+        27,
+        29,
+        32
+      ],
+      "left_apery_composite": [
+        32
+      ],
+      "left_chain_lengths": {
+        "16": 3,
+        "27": 2,
+        "29": 2,
+        "32": 1
+      },
+      "p": 4,
+      "N": 8,
+      "D": 8,
+      "right_primitive_count": 2,
+      "right_apery_composite": [
+        43,
+        45,
+        48
+      ],
+      "one_left_composite_budget": {
+        "z": 32,
+        "z_pair": [
+          16,
+          16
+        ],
+        "z_chain_weight": 6,
+        "h": 1,
+        "N_P": 7,
+        "selected_right_pairs": [
+          {
+            "value": 43,
+            "pair": [
+              16,
+              27
+            ],
+            "chain_weight": 5
+          },
+          {
+            "value": 45,
+            "pair": [
+              16,
+              29
+            ],
+            "chain_weight": 5
+          }
+        ],
+        "exceptional_cube": [
+          48
+        ],
+        "epsilon": 1,
+        "pair_budget_lower_bound": 16,
+        "K": 1,
+        "coarse_lower_bound": 16,
+        "proof_branch": "cube_at_least_four_left_primitive"
+      }
+    },
+    {
+      "name": "one_left_composite_cube_embedding_three",
+      "raw_generators": [
+        5,
+        7,
+        13
+      ],
+      "minimal_generators": [
+        5,
+        7,
+        13
+      ],
+      "m": 5,
+      "c": 17,
+      "e": 3,
+      "n": 8,
+      "g": 9,
+      "W": 7,
+      "apery_by_residue": [
+        0,
+        21,
+        7,
+        13,
+        14
+      ],
+      "double_gap_count": 1,
+      "double_gap_budget": 8,
+      "q": 4,
+      "rho": 3,
+      "left_primitive": [
+        5,
+        7,
+        13
+      ],
+      "left_apery": [
+        7,
+        13,
+        14
+      ],
+      "left_apery_composite": [
+        14
+      ],
+      "left_chain_lengths": {
+        "7": 2,
+        "13": 1,
+        "14": 1
+      },
+      "p": 3,
+      "N": 4,
+      "D": 5,
+      "right_primitive_count": 0,
+      "right_apery_composite": [
+        21
+      ],
+      "one_left_composite_budget": {
+        "z": 14,
+        "z_pair": [
+          7,
+          7
+        ],
+        "z_chain_weight": 4,
+        "h": 1,
+        "N_P": 3,
+        "selected_right_pairs": [],
+        "exceptional_cube": [
+          21
+        ],
+        "epsilon": 1,
+        "pair_budget_lower_bound": -1,
+        "K": 1,
+        "coarse_lower_bound": -1,
+        "proof_branch": "local_embedding_three_theorem"
+      }
+    }
+  ]
+}

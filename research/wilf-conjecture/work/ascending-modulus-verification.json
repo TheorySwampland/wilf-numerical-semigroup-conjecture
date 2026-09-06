@@ -1,0 +1,1209 @@
+{
+  "source_sha256": "fb8d4464bf102d2e598cda5bb135c3ed60bbe272d855cddc62cd6558fb581297",
+  "cpu_seconds": 0.511011,
+  "cpu_budget_seconds": 10,
+  "case": [
+    {
+      "family": "ternary",
+      "d": 6,
+      "scale": 121,
+      "m": 1099,
+      "a": 5494,
+      "c": 4396,
+      "g": 4353,
+      "n": 43,
+      "active_generator": [
+        1710,
+        1711,
+        1714,
+        1723,
+        1750,
+        1831
+      ],
+      "U_ascending": 4566,
+      "U_minus_g": 213,
+      "layer_charge": {
+        "left": 0,
+        "gap_layer_0": 1117,
+        "gap_layer_1": 1082,
+        "gap_layer_2": 1092,
+        "gap_layer_3": 2,
+        "first_strip": 1273
+      },
+      "layer_cost_histogram": {
+        "left": {
+          "0": 43
+        },
+        "gap_layer_0": {
+          "0": 2,
+          "1": 1075,
+          "2": 21
+        },
+        "gap_layer_1": {
+          "1": 1082,
+          "0": 10
+        },
+        "gap_layer_2": {
+          "1": 1092
+        },
+        "gap_layer_3": {
+          "1": 2,
+          "0": 1069
+        },
+        "first_strip": {
+          "4": 7,
+          "1": 1014,
+          "3": 77
+        }
+      },
+      "non_m_single_filler_candidates": 42801,
+      "non_m_double_filler_values": 1096,
+      "apery_residue_count": 5494,
+      "canonical_predecessor_checks": 10122,
+      "canonical_sparse_sequence_sha256": "828c6e0c9f283fcb08303734f11bb2e63b625a71992bf212906dc285822c3422",
+      "exception": [
+        {
+          "w": 5495,
+          "h": 1,
+          "layer": 0,
+          "cost": 0,
+          "m_exponent": 5,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5618,
+          "h": 124,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5619,
+          "h": 125,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5620,
+          "h": 126,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5622,
+          "h": 128,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5623,
+          "h": 129,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5626,
+          "h": 132,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5631,
+          "h": 137,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5632,
+          "h": 138,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5635,
+          "h": 141,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5644,
+          "h": 150,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5658,
+          "h": 164,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5659,
+          "h": 165,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5662,
+          "h": 168,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5671,
+          "h": 177,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5698,
+          "h": 204,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5739,
+          "h": 245,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5740,
+          "h": 246,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5743,
+          "h": 249,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5752,
+          "h": 258,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5779,
+          "h": 285,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 5860,
+          "h": 366,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 6106,
+          "h": 612,
+          "layer": 0,
+          "cost": 0,
+          "m_exponent": 4,
+          "active": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 6973,
+          "h": 1479,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            1,
+            3,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 7000,
+          "h": 1506,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 7018,
+          "h": 1524,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 7027,
+          "h": 1533,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            2,
+            1,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 7054,
+          "h": 1560,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 7081,
+          "h": 1587,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 7135,
+          "h": 1641,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            2
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 7162,
+          "h": 1668,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            2
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 7243,
+          "h": 1749,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            3
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 7324,
+          "h": 1830,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 8792,
+          "h": 3298,
+          "layer": 3,
+          "cost": 1,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "filler_residue": [
+            842
+          ]
+        },
+        {
+          "w": 8793,
+          "h": 3299,
+          "layer": 3,
+          "cost": 1,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "filler_residue": [
+            816
+          ]
+        }
+      ]
+    },
+    {
+      "family": "quaternary",
+      "d": 6,
+      "scale": 1024,
+      "m": 20480,
+      "a": 102399,
+      "c": 81920,
+      "g": 81877,
+      "n": 43,
+      "active_generator": [
+        32769,
+        32772,
+        32784,
+        32832,
+        33024,
+        33792
+      ],
+      "U_ascending": 82093,
+      "U_minus_g": 216,
+      "layer_charge": {
+        "left": 0,
+        "gap_layer_0": 20498,
+        "gap_layer_1": 20466,
+        "gap_layer_2": 20473,
+        "gap_layer_3": 2,
+        "first_strip": 20654
+      },
+      "layer_cost_histogram": {
+        "left": {
+          "0": 43
+        },
+        "gap_layer_0": {
+          "0": 2,
+          "1": 20456,
+          "2": 21
+        },
+        "gap_layer_1": {
+          "1": 20466,
+          "0": 7
+        },
+        "gap_layer_2": {
+          "1": 20473
+        },
+        "gap_layer_3": {
+          "1": 2,
+          "0": 20450
+        },
+        "first_strip": {
+          "4": 7,
+          "1": 20395,
+          "3": 77
+        }
+      },
+      "non_m_single_filler_candidates": 762104,
+      "non_m_double_filler_values": 20477,
+      "apery_residue_count": 102399,
+      "canonical_predecessor_checks": 186529,
+      "canonical_sparse_sequence_sha256": "f453446db35d504f370d39af6c27e51b7b6879cebb9d16addf992b9dbd94fe89",
+      "exception": [
+        {
+          "w": 102400,
+          "h": 1,
+          "layer": 0,
+          "cost": 0,
+          "m_exponent": 5,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106498,
+          "h": 4099,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106501,
+          "h": 4102,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106504,
+          "h": 4105,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106513,
+          "h": 4114,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106516,
+          "h": 4117,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106528,
+          "h": 4129,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106561,
+          "h": 4162,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106564,
+          "h": 4165,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106576,
+          "h": 4177,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106624,
+          "h": 4225,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106753,
+          "h": 4354,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106756,
+          "h": 4357,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106768,
+          "h": 4369,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 106816,
+          "h": 4417,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 107008,
+          "h": 4609,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 107521,
+          "h": 5122,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 107524,
+          "h": 5125,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 107536,
+          "h": 5137,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 107584,
+          "h": 5185,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 107776,
+          "h": 5377,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 108544,
+          "h": 6145,
+          "layer": 0,
+          "cost": 2,
+          "m_exponent": 2,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 114689,
+          "h": 12290,
+          "layer": 0,
+          "cost": 0,
+          "m_exponent": 4,
+          "active": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 132432,
+          "h": 30033,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 132480,
+          "h": 30081,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            2,
+            1,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 132672,
+          "h": 30273,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 132864,
+          "h": 30465,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            1
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 133440,
+          "h": 31041,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            2
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 133632,
+          "h": 31233,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            2
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 134400,
+          "h": 32001,
+          "layer": 1,
+          "cost": 0,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            3
+          ],
+          "filler_residue": []
+        },
+        {
+          "w": 163840,
+          "h": 61441,
+          "layer": 3,
+          "cost": 1,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "filler_residue": [
+            14336
+          ]
+        },
+        {
+          "w": 163841,
+          "h": 61442,
+          "layer": 3,
+          "cost": 1,
+          "m_exponent": 0,
+          "active": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "filler_residue": [
+            14337
+          ]
+        }
+      ]
+    }
+  ]
+}

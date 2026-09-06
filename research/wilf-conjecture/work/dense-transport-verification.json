@@ -1,0 +1,5117 @@
+{
+  "scope": "Four fixed targets on two fixed semigroups; no target or semigroup scan; finite checks do not establish a general theorem",
+  "source_file": "dense_transport_check.py",
+  "source_sha256": "b8eac95f19a7f88fd32dac0a793ab01f797f5481d253f4a158bc1e4824e9d489",
+  "assertion_enabled": true,
+  "cpu_seconds": 0.014573000000000003,
+  "elapsed_seconds": 0.014570666004146915,
+  "process_cpu_seconds_at_prewrite_checkpoint": 0.035466,
+  "cpu_budget_seconds": 10,
+  "case_count": 4,
+  "case": [
+    {
+      "name": "saturated_square_actual_r11",
+      "shape": "square",
+      "m": 12,
+      "d": 3,
+      "r": 11,
+      "actual_maximum_target": 11,
+      "is_actual_maximum_target": true,
+      "semigroup": {
+        "minimal_generator": [
+          12,
+          13,
+          15,
+          17
+        ],
+        "original_weight": [
+          13,
+          17,
+          15
+        ],
+        "coordinate_permutation_zero_based": [
+          0,
+          1,
+          2
+        ],
+        "weight_in_coordinate_order": [
+          13,
+          17,
+          15
+        ],
+        "canonical_rule": "least actual value in each residue, then lexicographically greatest decomposition in original coordinates",
+        "apery_by_residue": [
+          0,
+          13,
+          26,
+          15,
+          28,
+          17,
+          30,
+          43,
+          32,
+          45,
+          34,
+          47
+        ],
+        "actual_maximum_apery_value": 47,
+        "actual_maximum_target": 11,
+        "conductor": 36,
+        "left_count": 14,
+        "minimal_forbidden_certificate": [
+          {
+            "point_original_order": [
+              0,
+              0,
+              2
+            ],
+            "representative_original_order": [
+              1,
+              1,
+              0
+            ],
+            "value_drop": 0,
+            "lexmax_tie": true
+          },
+          {
+            "point_original_order": [
+              0,
+              2,
+              1
+            ],
+            "representative_original_order": [
+              1,
+              0,
+              0
+            ],
+            "value_drop": 36,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              0,
+              3,
+              0
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              1
+            ],
+            "value_drop": 36,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              2,
+              0,
+              1
+            ],
+            "representative_original_order": [
+              0,
+              1,
+              0
+            ],
+            "value_drop": 24,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              2,
+              2,
+              0
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              0
+            ],
+            "value_drop": 60,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              3,
+              0,
+              0
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              1
+            ],
+            "value_drop": 24,
+            "lexmax_tie": false
+          }
+        ]
+      },
+      "residue_weight_in_coordinate_order": [
+        1,
+        5,
+        3
+      ],
+      "point": [
+        {
+          "coordinate": [
+            0,
+            0,
+            0
+          ],
+          "phi": 0,
+          "f": 11,
+          "boundary_multiplicity": 0,
+          "height": 3,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            1
+          ],
+          "phi": 3,
+          "f": 8,
+          "boundary_multiplicity": 2,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            1,
+            0
+          ],
+          "phi": 5,
+          "f": 6,
+          "boundary_multiplicity": 0,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            1,
+            1
+          ],
+          "phi": 8,
+          "f": 3,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            2,
+            0
+          ],
+          "phi": 10,
+          "f": 1,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            1,
+            0,
+            0
+          ],
+          "phi": 1,
+          "f": 10,
+          "boundary_multiplicity": 0,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            1,
+            0,
+            1
+          ],
+          "phi": 4,
+          "f": 7,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            1,
+            1,
+            0
+          ],
+          "phi": 6,
+          "f": 5,
+          "boundary_multiplicity": 0,
+          "height": 1,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            1,
+            1,
+            1
+          ],
+          "phi": 9,
+          "f": 2,
+          "boundary_multiplicity": 6,
+          "height": 0,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            1,
+            2,
+            0
+          ],
+          "phi": 11,
+          "f": 0,
+          "boundary_multiplicity": 6,
+          "height": 0,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            2,
+            0,
+            0
+          ],
+          "phi": 2,
+          "f": 9,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            2,
+            1,
+            0
+          ],
+          "phi": 7,
+          "f": 4,
+          "boundary_multiplicity": 6,
+          "height": 0,
+          "Gamma": 0
+        }
+      ],
+      "interior": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "T_minus_interior_size": 12,
+      "T_minus_interior_label_injective": true,
+      "P": 0,
+      "N_Psi": 0,
+      "L0": 0,
+      "public_pool": 0,
+      "H": 0,
+      "Q": 132,
+      "R": 132,
+      "C": 20,
+      "Gamma_sum": 0,
+      "zero_neighbor_tip": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "zero_neighbor_positive_mass": 0,
+      "fiber": [
+        {
+          "axis": 1,
+          "tip": [
+            2,
+            0,
+            0
+          ],
+          "length": 2,
+          "q": 11,
+          "s": 9,
+          "beta": [
+            0,
+            1
+          ],
+          "signed_atom": [
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            1
+          ],
+          "length": 1,
+          "q": 11,
+          "s": 7,
+          "beta": [
+            3
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            2,
+            1,
+            0
+          ],
+          "length": 2,
+          "q": 11,
+          "s": 4,
+          "beta": [
+            5,
+            6
+          ],
+          "signed_atom": [
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 11,
+          "s": 2,
+          "beta": [
+            8
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            2,
+            0
+          ],
+          "length": 1,
+          "q": 11,
+          "s": 0,
+          "beta": [
+            10
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            2,
+            0
+          ],
+          "length": 2,
+          "q": 11,
+          "s": 1,
+          "beta": [
+            0,
+            5
+          ],
+          "signed_atom": [
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 11,
+          "s": 3,
+          "beta": [
+            3
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            2,
+            0
+          ],
+          "length": 2,
+          "q": 10,
+          "s": 0,
+          "beta": [
+            0,
+            5
+          ],
+          "signed_atom": [
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 10,
+          "s": 2,
+          "beta": [
+            3
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            2,
+            1,
+            0
+          ],
+          "length": 1,
+          "q": 9,
+          "s": 4,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            0,
+            0,
+            1
+          ],
+          "length": 1,
+          "q": 11,
+          "s": 8,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            0,
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 6,
+          "s": 3,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            0,
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 1,
+          "s": 1,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            1,
+            0,
+            1
+          ],
+          "length": 1,
+          "q": 10,
+          "s": 7,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            1,
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 5,
+          "s": 2,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            1,
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 0,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            2,
+            0,
+            0
+          ],
+          "length": 0,
+          "q": 9,
+          "s": 9,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            2,
+            1,
+            0
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 4,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        }
+      ],
+      "positive_atom": [],
+      "negative_atom": [],
+      "root_matching": [],
+      "geometric_matching": [],
+      "root_used": 0,
+      "geometric_used": 0,
+      "negative_public_pool_used": 0,
+      "matching_detail": {
+        "maximum_geometric_flow": 0,
+        "exact_cut": {
+          "Delta": 0,
+          "worst_lower": [],
+          "worst_capacity": 0,
+          "positive_support": [],
+          "cut_count": 1,
+          "cut": [
+            {
+              "support_mask": 0,
+              "lower_size": 0,
+              "demand": 0,
+              "true_height_capacity": 0,
+              "defect": 0
+            }
+          ]
+        },
+        "Delta_equals_pure_quadratic_demand": true
+      },
+      "all_checks_pass": true
+    },
+    {
+      "name": "saturated_square_nonactual_r0",
+      "shape": "square",
+      "m": 12,
+      "d": 3,
+      "r": 0,
+      "actual_maximum_target": 11,
+      "is_actual_maximum_target": false,
+      "semigroup": {
+        "minimal_generator": [
+          12,
+          13,
+          15,
+          17
+        ],
+        "original_weight": [
+          13,
+          17,
+          15
+        ],
+        "coordinate_permutation_zero_based": [
+          0,
+          1,
+          2
+        ],
+        "weight_in_coordinate_order": [
+          13,
+          17,
+          15
+        ],
+        "canonical_rule": "least actual value in each residue, then lexicographically greatest decomposition in original coordinates",
+        "apery_by_residue": [
+          0,
+          13,
+          26,
+          15,
+          28,
+          17,
+          30,
+          43,
+          32,
+          45,
+          34,
+          47
+        ],
+        "actual_maximum_apery_value": 47,
+        "actual_maximum_target": 11,
+        "conductor": 36,
+        "left_count": 14,
+        "minimal_forbidden_certificate": [
+          {
+            "point_original_order": [
+              0,
+              0,
+              2
+            ],
+            "representative_original_order": [
+              1,
+              1,
+              0
+            ],
+            "value_drop": 0,
+            "lexmax_tie": true
+          },
+          {
+            "point_original_order": [
+              0,
+              2,
+              1
+            ],
+            "representative_original_order": [
+              1,
+              0,
+              0
+            ],
+            "value_drop": 36,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              0,
+              3,
+              0
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              1
+            ],
+            "value_drop": 36,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              2,
+              0,
+              1
+            ],
+            "representative_original_order": [
+              0,
+              1,
+              0
+            ],
+            "value_drop": 24,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              2,
+              2,
+              0
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              0
+            ],
+            "value_drop": 60,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              3,
+              0,
+              0
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              1
+            ],
+            "value_drop": 24,
+            "lexmax_tie": false
+          }
+        ]
+      },
+      "residue_weight_in_coordinate_order": [
+        1,
+        5,
+        3
+      ],
+      "point": [
+        {
+          "coordinate": [
+            0,
+            0,
+            0
+          ],
+          "phi": 0,
+          "f": 0,
+          "boundary_multiplicity": 0,
+          "height": 3,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            1
+          ],
+          "phi": 3,
+          "f": 9,
+          "boundary_multiplicity": 2,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            1,
+            0
+          ],
+          "phi": 5,
+          "f": 7,
+          "boundary_multiplicity": 0,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            1,
+            1
+          ],
+          "phi": 8,
+          "f": 4,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            0,
+            2,
+            0
+          ],
+          "phi": 10,
+          "f": 2,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            1,
+            0,
+            0
+          ],
+          "phi": 1,
+          "f": 11,
+          "boundary_multiplicity": 0,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            1,
+            0,
+            1
+          ],
+          "phi": 4,
+          "f": 8,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            1,
+            1,
+            0
+          ],
+          "phi": 6,
+          "f": 6,
+          "boundary_multiplicity": 0,
+          "height": 1,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            1,
+            1,
+            1
+          ],
+          "phi": 9,
+          "f": 3,
+          "boundary_multiplicity": 6,
+          "height": 0,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            1,
+            2,
+            0
+          ],
+          "phi": 11,
+          "f": 1,
+          "boundary_multiplicity": 6,
+          "height": 0,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            2,
+            0,
+            0
+          ],
+          "phi": 2,
+          "f": 10,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            2,
+            1,
+            0
+          ],
+          "phi": 7,
+          "f": 5,
+          "boundary_multiplicity": 6,
+          "height": 0,
+          "Gamma": 1
+        }
+      ],
+      "interior": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "T_minus_interior_size": 12,
+      "T_minus_interior_label_injective": true,
+      "P": 8,
+      "N_Psi": 0,
+      "L0": 11,
+      "public_pool": 11,
+      "H": -3,
+      "Q": 132,
+      "R": 168,
+      "C": 20,
+      "Gamma_sum": 8,
+      "zero_neighbor_tip": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "zero_neighbor_positive_mass": 2,
+      "fiber": [
+        {
+          "axis": 1,
+          "tip": [
+            2,
+            0,
+            0
+          ],
+          "length": 2,
+          "q": 0,
+          "s": 10,
+          "beta": [
+            0,
+            1
+          ],
+          "signed_atom": [
+            0,
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            1
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 8,
+          "beta": [
+            3
+          ],
+          "signed_atom": [
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            2,
+            1,
+            0
+          ],
+          "length": 2,
+          "q": 0,
+          "s": 5,
+          "beta": [
+            5,
+            6
+          ],
+          "signed_atom": [
+            1,
+            1
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 3,
+          "beta": [
+            8
+          ],
+          "signed_atom": [
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            2,
+            0
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 1,
+          "beta": [
+            10
+          ],
+          "signed_atom": [
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            2,
+            0
+          ],
+          "length": 2,
+          "q": 0,
+          "s": 2,
+          "beta": [
+            0,
+            5
+          ],
+          "signed_atom": [
+            0,
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 4,
+          "beta": [
+            3
+          ],
+          "signed_atom": [
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            2,
+            0
+          ],
+          "length": 2,
+          "q": 11,
+          "s": 1,
+          "beta": [
+            0,
+            5
+          ],
+          "signed_atom": [
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 11,
+          "s": 3,
+          "beta": [
+            3
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            2,
+            1,
+            0
+          ],
+          "length": 1,
+          "q": 10,
+          "s": 5,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            0,
+            0,
+            1
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 9,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            0,
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 7,
+          "s": 4,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            0,
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 2,
+          "s": 2,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            1,
+            0,
+            1
+          ],
+          "length": 1,
+          "q": 11,
+          "s": 8,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            1,
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 6,
+          "s": 3,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            1,
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 1,
+          "s": 1,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            2,
+            0,
+            0
+          ],
+          "length": 0,
+          "q": 10,
+          "s": 10,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            2,
+            1,
+            0
+          ],
+          "length": 0,
+          "q": 5,
+          "s": 5,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        }
+      ],
+      "positive_atom": [
+        {
+          "id": 0,
+          "axis": 0,
+          "h": 1,
+          "source": [
+            1,
+            0,
+            0
+          ],
+          "tip": [
+            2,
+            0,
+            0
+          ],
+          "beta": 1
+        },
+        {
+          "id": 1,
+          "axis": 0,
+          "h": 0,
+          "source": [
+            0,
+            0,
+            1
+          ],
+          "tip": [
+            1,
+            0,
+            1
+          ],
+          "beta": 3
+        },
+        {
+          "id": 2,
+          "axis": 0,
+          "h": 0,
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "tip": [
+            2,
+            1,
+            0
+          ],
+          "beta": 5
+        },
+        {
+          "id": 3,
+          "axis": 0,
+          "h": 1,
+          "source": [
+            1,
+            1,
+            0
+          ],
+          "tip": [
+            2,
+            1,
+            0
+          ],
+          "beta": 6
+        },
+        {
+          "id": 4,
+          "axis": 0,
+          "h": 0,
+          "source": [
+            0,
+            1,
+            1
+          ],
+          "tip": [
+            1,
+            1,
+            1
+          ],
+          "beta": 8
+        },
+        {
+          "id": 5,
+          "axis": 0,
+          "h": 0,
+          "source": [
+            0,
+            2,
+            0
+          ],
+          "tip": [
+            1,
+            2,
+            0
+          ],
+          "beta": 10
+        },
+        {
+          "id": 6,
+          "axis": 1,
+          "h": 1,
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "tip": [
+            0,
+            2,
+            0
+          ],
+          "beta": 5
+        },
+        {
+          "id": 7,
+          "axis": 1,
+          "h": 0,
+          "source": [
+            0,
+            0,
+            1
+          ],
+          "tip": [
+            0,
+            1,
+            1
+          ],
+          "beta": 3
+        }
+      ],
+      "negative_atom": [],
+      "root_matching": [
+        {
+          "atom_id": 0,
+          "tip": [
+            2,
+            0,
+            0
+          ],
+          "root_label": 1,
+          "type": "shared_quadratic_position"
+        },
+        {
+          "atom_id": 6,
+          "tip": [
+            0,
+            2,
+            0
+          ],
+          "root_label": 9,
+          "type": "shared_quadratic_position"
+        }
+      ],
+      "geometric_matching": [
+        {
+          "atom_id": 7,
+          "positive_axis": 2,
+          "positive_source": [
+            0,
+            0,
+            1
+          ],
+          "tip": [
+            0,
+            1,
+            1
+          ],
+          "boundary_source": [
+            0,
+            0,
+            1
+          ],
+          "boundary_axis": 3,
+          "boundary_copy": 1,
+          "level": 1,
+          "distance_to_tip": 1
+        },
+        {
+          "atom_id": 4,
+          "positive_axis": 1,
+          "positive_source": [
+            0,
+            1,
+            1
+          ],
+          "tip": [
+            1,
+            1,
+            1
+          ],
+          "boundary_source": [
+            0,
+            0,
+            1
+          ],
+          "boundary_axis": 3,
+          "boundary_copy": 1,
+          "level": 2,
+          "distance_to_tip": 2
+        },
+        {
+          "atom_id": 1,
+          "positive_axis": 1,
+          "positive_source": [
+            0,
+            0,
+            1
+          ],
+          "tip": [
+            1,
+            0,
+            1
+          ],
+          "boundary_source": [
+            0,
+            0,
+            1
+          ],
+          "boundary_axis": 3,
+          "boundary_copy": 2,
+          "level": 1,
+          "distance_to_tip": 1
+        },
+        {
+          "atom_id": 5,
+          "positive_axis": 1,
+          "positive_source": [
+            0,
+            2,
+            0
+          ],
+          "tip": [
+            1,
+            2,
+            0
+          ],
+          "boundary_source": [
+            0,
+            2,
+            0
+          ],
+          "boundary_axis": 2,
+          "boundary_copy": 1,
+          "level": 1,
+          "distance_to_tip": 1
+        },
+        {
+          "atom_id": 3,
+          "positive_axis": 1,
+          "positive_source": [
+            1,
+            1,
+            0
+          ],
+          "tip": [
+            2,
+            1,
+            0
+          ],
+          "boundary_source": [
+            2,
+            0,
+            0
+          ],
+          "boundary_axis": 1,
+          "boundary_copy": 1,
+          "level": 1,
+          "distance_to_tip": 1
+        },
+        {
+          "atom_id": 2,
+          "positive_axis": 1,
+          "positive_source": [
+            0,
+            1,
+            0
+          ],
+          "tip": [
+            2,
+            1,
+            0
+          ],
+          "boundary_source": [
+            2,
+            0,
+            0
+          ],
+          "boundary_axis": 1,
+          "boundary_copy": 2,
+          "level": 1,
+          "distance_to_tip": 1
+        }
+      ],
+      "root_used": 2,
+      "geometric_used": 6,
+      "negative_public_pool_used": 0,
+      "matching_detail": {
+        "maximum_geometric_flow": 6,
+        "exact_cut": {
+          "Delta": 2,
+          "worst_lower": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "worst_capacity": 0,
+          "positive_support": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "cut_count": 128,
+          "cut": [
+            {
+              "support_mask": 0,
+              "lower_size": 0,
+              "demand": 0,
+              "true_height_capacity": 0,
+              "defect": 0
+            },
+            {
+              "support_mask": 1,
+              "lower_size": 4,
+              "demand": 1,
+              "true_height_capacity": 2,
+              "defect": -1
+            },
+            {
+              "support_mask": 2,
+              "lower_size": 3,
+              "demand": 1,
+              "true_height_capacity": 0,
+              "defect": 1
+            },
+            {
+              "support_mask": 3,
+              "lower_size": 5,
+              "demand": 2,
+              "true_height_capacity": 2,
+              "defect": 0
+            },
+            {
+              "support_mask": 4,
+              "lower_size": 4,
+              "demand": 1,
+              "true_height_capacity": 2,
+              "defect": -1
+            },
+            {
+              "support_mask": 5,
+              "lower_size": 6,
+              "demand": 2,
+              "true_height_capacity": 2,
+              "defect": 0
+            },
+            {
+              "support_mask": 6,
+              "lower_size": 6,
+              "demand": 2,
+              "true_height_capacity": 2,
+              "defect": 0
+            },
+            {
+              "support_mask": 7,
+              "lower_size": 7,
+              "demand": 3,
+              "true_height_capacity": 2,
+              "defect": 1
+            },
+            {
+              "support_mask": 8,
+              "lower_size": 8,
+              "demand": 3,
+              "true_height_capacity": 12,
+              "defect": -9
+            },
+            {
+              "support_mask": 9,
+              "lower_size": 8,
+              "demand": 3,
+              "true_height_capacity": 12,
+              "defect": -9
+            },
+            {
+              "support_mask": 10,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 12,
+              "defect": -8
+            },
+            {
+              "support_mask": 11,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 12,
+              "defect": -8
+            },
+            {
+              "support_mask": 12,
+              "lower_size": 8,
+              "demand": 3,
+              "true_height_capacity": 12,
+              "defect": -9
+            },
+            {
+              "support_mask": 13,
+              "lower_size": 8,
+              "demand": 3,
+              "true_height_capacity": 12,
+              "defect": -9
+            },
+            {
+              "support_mask": 14,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 12,
+              "defect": -8
+            },
+            {
+              "support_mask": 15,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 12,
+              "defect": -8
+            },
+            {
+              "support_mask": 16,
+              "lower_size": 6,
+              "demand": 2,
+              "true_height_capacity": 4,
+              "defect": -2
+            },
+            {
+              "support_mask": 17,
+              "lower_size": 8,
+              "demand": 3,
+              "true_height_capacity": 6,
+              "defect": -3
+            },
+            {
+              "support_mask": 18,
+              "lower_size": 6,
+              "demand": 2,
+              "true_height_capacity": 4,
+              "defect": -2
+            },
+            {
+              "support_mask": 19,
+              "lower_size": 8,
+              "demand": 3,
+              "true_height_capacity": 6,
+              "defect": -3
+            },
+            {
+              "support_mask": 20,
+              "lower_size": 8,
+              "demand": 3,
+              "true_height_capacity": 6,
+              "defect": -3
+            },
+            {
+              "support_mask": 21,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 6,
+              "defect": -2
+            },
+            {
+              "support_mask": 22,
+              "lower_size": 8,
+              "demand": 3,
+              "true_height_capacity": 6,
+              "defect": -3
+            },
+            {
+              "support_mask": 23,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 6,
+              "defect": -2
+            },
+            {
+              "support_mask": 24,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 16,
+              "defect": -11
+            },
+            {
+              "support_mask": 25,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 16,
+              "defect": -11
+            },
+            {
+              "support_mask": 26,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 16,
+              "defect": -11
+            },
+            {
+              "support_mask": 27,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 16,
+              "defect": -11
+            },
+            {
+              "support_mask": 28,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 16,
+              "defect": -11
+            },
+            {
+              "support_mask": 29,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 16,
+              "defect": -11
+            },
+            {
+              "support_mask": 30,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 16,
+              "defect": -11
+            },
+            {
+              "support_mask": 31,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 16,
+              "defect": -11
+            },
+            {
+              "support_mask": 32,
+              "lower_size": 3,
+              "demand": 1,
+              "true_height_capacity": 0,
+              "defect": 1
+            },
+            {
+              "support_mask": 33,
+              "lower_size": 6,
+              "demand": 2,
+              "true_height_capacity": 2,
+              "defect": 0
+            },
+            {
+              "support_mask": 34,
+              "lower_size": 5,
+              "demand": 2,
+              "true_height_capacity": 0,
+              "defect": 2
+            },
+            {
+              "support_mask": 35,
+              "lower_size": 7,
+              "demand": 3,
+              "true_height_capacity": 2,
+              "defect": 1
+            },
+            {
+              "support_mask": 36,
+              "lower_size": 5,
+              "demand": 2,
+              "true_height_capacity": 2,
+              "defect": 0
+            },
+            {
+              "support_mask": 37,
+              "lower_size": 7,
+              "demand": 3,
+              "true_height_capacity": 2,
+              "defect": 1
+            },
+            {
+              "support_mask": 38,
+              "lower_size": 7,
+              "demand": 3,
+              "true_height_capacity": 2,
+              "defect": 1
+            },
+            {
+              "support_mask": 39,
+              "lower_size": 8,
+              "demand": 4,
+              "true_height_capacity": 2,
+              "defect": 2
+            },
+            {
+              "support_mask": 40,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 12,
+              "defect": -8
+            },
+            {
+              "support_mask": 41,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 12,
+              "defect": -8
+            },
+            {
+              "support_mask": 42,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 12,
+              "defect": -7
+            },
+            {
+              "support_mask": 43,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 12,
+              "defect": -7
+            },
+            {
+              "support_mask": 44,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 12,
+              "defect": -8
+            },
+            {
+              "support_mask": 45,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 12,
+              "defect": -8
+            },
+            {
+              "support_mask": 46,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 12,
+              "defect": -7
+            },
+            {
+              "support_mask": 47,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 12,
+              "defect": -7
+            },
+            {
+              "support_mask": 48,
+              "lower_size": 7,
+              "demand": 3,
+              "true_height_capacity": 4,
+              "defect": -1
+            },
+            {
+              "support_mask": 49,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 6,
+              "defect": -2
+            },
+            {
+              "support_mask": 50,
+              "lower_size": 7,
+              "demand": 3,
+              "true_height_capacity": 4,
+              "defect": -1
+            },
+            {
+              "support_mask": 51,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 6,
+              "defect": -2
+            },
+            {
+              "support_mask": 52,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 6,
+              "defect": -2
+            },
+            {
+              "support_mask": 53,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 6,
+              "defect": -1
+            },
+            {
+              "support_mask": 54,
+              "lower_size": 9,
+              "demand": 4,
+              "true_height_capacity": 6,
+              "defect": -2
+            },
+            {
+              "support_mask": 55,
+              "lower_size": 10,
+              "demand": 5,
+              "true_height_capacity": 6,
+              "defect": -1
+            },
+            {
+              "support_mask": 56,
+              "lower_size": 11,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 57,
+              "lower_size": 11,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 58,
+              "lower_size": 11,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 59,
+              "lower_size": 11,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 60,
+              "lower_size": 11,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 61,
+              "lower_size": 11,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 62,
+              "lower_size": 11,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 63,
+              "lower_size": 11,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 64,
+              "lower_size": 6,
+              "demand": 3,
+              "true_height_capacity": 4,
+              "defect": -1
+            },
+            {
+              "support_mask": 65,
+              "lower_size": 8,
+              "demand": 4,
+              "true_height_capacity": 6,
+              "defect": -2
+            },
+            {
+              "support_mask": 66,
+              "lower_size": 7,
+              "demand": 4,
+              "true_height_capacity": 4,
+              "defect": 0
+            },
+            {
+              "support_mask": 67,
+              "lower_size": 9,
+              "demand": 5,
+              "true_height_capacity": 6,
+              "defect": -1
+            },
+            {
+              "support_mask": 68,
+              "lower_size": 8,
+              "demand": 4,
+              "true_height_capacity": 6,
+              "defect": -2
+            },
+            {
+              "support_mask": 69,
+              "lower_size": 9,
+              "demand": 5,
+              "true_height_capacity": 6,
+              "defect": -1
+            },
+            {
+              "support_mask": 70,
+              "lower_size": 9,
+              "demand": 5,
+              "true_height_capacity": 6,
+              "defect": -1
+            },
+            {
+              "support_mask": 71,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 6,
+              "defect": 0
+            },
+            {
+              "support_mask": 72,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 73,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 74,
+              "lower_size": 11,
+              "demand": 7,
+              "true_height_capacity": 16,
+              "defect": -9
+            },
+            {
+              "support_mask": 75,
+              "lower_size": 11,
+              "demand": 7,
+              "true_height_capacity": 16,
+              "defect": -9
+            },
+            {
+              "support_mask": 76,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 77,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 78,
+              "lower_size": 11,
+              "demand": 7,
+              "true_height_capacity": 16,
+              "defect": -9
+            },
+            {
+              "support_mask": 79,
+              "lower_size": 11,
+              "demand": 7,
+              "true_height_capacity": 16,
+              "defect": -9
+            },
+            {
+              "support_mask": 80,
+              "lower_size": 8,
+              "demand": 5,
+              "true_height_capacity": 8,
+              "defect": -3
+            },
+            {
+              "support_mask": 81,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 10,
+              "defect": -4
+            },
+            {
+              "support_mask": 82,
+              "lower_size": 8,
+              "demand": 5,
+              "true_height_capacity": 8,
+              "defect": -3
+            },
+            {
+              "support_mask": 83,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 10,
+              "defect": -4
+            },
+            {
+              "support_mask": 84,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 10,
+              "defect": -4
+            },
+            {
+              "support_mask": 85,
+              "lower_size": 11,
+              "demand": 7,
+              "true_height_capacity": 10,
+              "defect": -3
+            },
+            {
+              "support_mask": 86,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 10,
+              "defect": -4
+            },
+            {
+              "support_mask": 87,
+              "lower_size": 11,
+              "demand": 7,
+              "true_height_capacity": 10,
+              "defect": -3
+            },
+            {
+              "support_mask": 88,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 89,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 90,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 91,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 92,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 93,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 94,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 95,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 96,
+              "lower_size": 6,
+              "demand": 3,
+              "true_height_capacity": 4,
+              "defect": -1
+            },
+            {
+              "support_mask": 97,
+              "lower_size": 8,
+              "demand": 4,
+              "true_height_capacity": 6,
+              "defect": -2
+            },
+            {
+              "support_mask": 98,
+              "lower_size": 7,
+              "demand": 4,
+              "true_height_capacity": 4,
+              "defect": 0
+            },
+            {
+              "support_mask": 99,
+              "lower_size": 9,
+              "demand": 5,
+              "true_height_capacity": 6,
+              "defect": -1
+            },
+            {
+              "support_mask": 100,
+              "lower_size": 8,
+              "demand": 4,
+              "true_height_capacity": 6,
+              "defect": -2
+            },
+            {
+              "support_mask": 101,
+              "lower_size": 9,
+              "demand": 5,
+              "true_height_capacity": 6,
+              "defect": -1
+            },
+            {
+              "support_mask": 102,
+              "lower_size": 9,
+              "demand": 5,
+              "true_height_capacity": 6,
+              "defect": -1
+            },
+            {
+              "support_mask": 103,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 6,
+              "defect": 0
+            },
+            {
+              "support_mask": 104,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 105,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 106,
+              "lower_size": 11,
+              "demand": 7,
+              "true_height_capacity": 16,
+              "defect": -9
+            },
+            {
+              "support_mask": 107,
+              "lower_size": 11,
+              "demand": 7,
+              "true_height_capacity": 16,
+              "defect": -9
+            },
+            {
+              "support_mask": 108,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 109,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 16,
+              "defect": -10
+            },
+            {
+              "support_mask": 110,
+              "lower_size": 11,
+              "demand": 7,
+              "true_height_capacity": 16,
+              "defect": -9
+            },
+            {
+              "support_mask": 111,
+              "lower_size": 11,
+              "demand": 7,
+              "true_height_capacity": 16,
+              "defect": -9
+            },
+            {
+              "support_mask": 112,
+              "lower_size": 8,
+              "demand": 5,
+              "true_height_capacity": 8,
+              "defect": -3
+            },
+            {
+              "support_mask": 113,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 10,
+              "defect": -4
+            },
+            {
+              "support_mask": 114,
+              "lower_size": 8,
+              "demand": 5,
+              "true_height_capacity": 8,
+              "defect": -3
+            },
+            {
+              "support_mask": 115,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 10,
+              "defect": -4
+            },
+            {
+              "support_mask": 116,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 10,
+              "defect": -4
+            },
+            {
+              "support_mask": 117,
+              "lower_size": 11,
+              "demand": 7,
+              "true_height_capacity": 10,
+              "defect": -3
+            },
+            {
+              "support_mask": 118,
+              "lower_size": 10,
+              "demand": 6,
+              "true_height_capacity": 10,
+              "defect": -4
+            },
+            {
+              "support_mask": 119,
+              "lower_size": 11,
+              "demand": 7,
+              "true_height_capacity": 10,
+              "defect": -3
+            },
+            {
+              "support_mask": 120,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 121,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 122,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 123,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 124,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 125,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 126,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            },
+            {
+              "support_mask": 127,
+              "lower_size": 12,
+              "demand": 8,
+              "true_height_capacity": 20,
+              "defect": -12
+            }
+          ]
+        },
+        "Delta_equals_pure_quadratic_demand": true
+      },
+      "all_checks_pass": true
+    },
+    {
+      "name": "common_axis_nonactual_r0",
+      "shape": "common_axis",
+      "m": 13,
+      "d": 4,
+      "r": 0,
+      "actual_maximum_target": 12,
+      "is_actual_maximum_target": false,
+      "semigroup": {
+        "minimal_generator": [
+          13,
+          14,
+          17,
+          20,
+          23
+        ],
+        "original_weight": [
+          14,
+          17,
+          20,
+          23
+        ],
+        "coordinate_permutation_zero_based": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "weight_in_coordinate_order": [
+          17,
+          20,
+          14,
+          23
+        ],
+        "canonical_rule": "least actual value in each residue, then lexicographically greatest decomposition in original coordinates",
+        "apery_by_residue": [
+          0,
+          14,
+          28,
+          42,
+          17,
+          31,
+          45,
+          20,
+          34,
+          48,
+          23,
+          37,
+          51
+        ],
+        "actual_maximum_apery_value": 51,
+        "actual_maximum_target": 12,
+        "conductor": 39,
+        "left_count": 15,
+        "minimal_forbidden_certificate": [
+          {
+            "point_original_order": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "value_drop": 26,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "representative_original_order": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "value_drop": 26,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "representative_original_order": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "value_drop": 26,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "representative_original_order": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "value_drop": 26,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "representative_original_order": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "value_drop": 0,
+            "lexmax_tie": true
+          },
+          {
+            "point_original_order": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "representative_original_order": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "value_drop": 0,
+            "lexmax_tie": true
+          },
+          {
+            "point_original_order": [
+              3,
+              0,
+              0,
+              1
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "value_drop": 65,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              3,
+              0,
+              1,
+              0
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "value_drop": 39,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              3,
+              1,
+              0,
+              0
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "value_drop": 39,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              4,
+              0,
+              0,
+              0
+            ],
+            "representative_original_order": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "value_drop": 39,
+            "lexmax_tie": false
+          }
+        ]
+      },
+      "residue_weight_in_coordinate_order": [
+        4,
+        7,
+        1,
+        10
+      ],
+      "point": [
+        {
+          "coordinate": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "phi": 0,
+          "f": 0,
+          "boundary_multiplicity": 0,
+          "height": 3,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "phi": 10,
+          "f": 3,
+          "boundary_multiplicity": 4,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "phi": 1,
+          "f": 12,
+          "boundary_multiplicity": 0,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "phi": 11,
+          "f": 2,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "phi": 2,
+          "f": 11,
+          "boundary_multiplicity": 0,
+          "height": 1,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "phi": 12,
+          "f": 1,
+          "boundary_multiplicity": 7,
+          "height": 0,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "phi": 3,
+          "f": 10,
+          "boundary_multiplicity": 7,
+          "height": 0,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "phi": 7,
+          "f": 6,
+          "boundary_multiplicity": 4,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "phi": 8,
+          "f": 5,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "phi": 9,
+          "f": 4,
+          "boundary_multiplicity": 7,
+          "height": 0,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "phi": 4,
+          "f": 9,
+          "boundary_multiplicity": 4,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "phi": 5,
+          "f": 8,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 1
+        },
+        {
+          "coordinate": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "phi": 6,
+          "f": 7,
+          "boundary_multiplicity": 7,
+          "height": 0,
+          "Gamma": 1
+        }
+      ],
+      "interior": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "T_minus_interior_size": 13,
+      "T_minus_interior_label_injective": true,
+      "P": 8,
+      "N_Psi": 0,
+      "L0": 12,
+      "public_pool": 12,
+      "H": -4,
+      "Q": 234,
+      "R": 286,
+      "C": 36,
+      "Gamma_sum": 8,
+      "zero_neighbor_tip": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "zero_neighbor_positive_mass": 2,
+      "fiber": [
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 9,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 3,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 8,
+          "beta": [
+            1
+          ],
+          "signed_atom": [
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 2,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 7,
+          "beta": [
+            2
+          ],
+          "signed_atom": [
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 1,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 10,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 6,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 5,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 4,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 6,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 3,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 5,
+          "beta": [
+            1
+          ],
+          "signed_atom": [
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 2,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 4,
+          "beta": [
+            2
+          ],
+          "signed_atom": [
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 1,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 10,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "length": 0,
+          "q": 9,
+          "s": 9,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "length": 0,
+          "q": 9,
+          "s": 8,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 9,
+          "s": 7,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "length": 3,
+          "q": 0,
+          "s": 10,
+          "beta": [
+            0,
+            1,
+            2
+          ],
+          "signed_atom": [
+            0,
+            1,
+            1
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 3,
+          "tip": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "length": 2,
+          "q": 0,
+          "s": 1,
+          "beta": [
+            10,
+            11
+          ],
+          "signed_atom": [
+            1,
+            1
+          ],
+          "Psi": 2
+        },
+        {
+          "axis": 3,
+          "tip": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "length": 2,
+          "q": 6,
+          "s": 4,
+          "beta": [
+            0,
+            1
+          ],
+          "signed_atom": [
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "length": 2,
+          "q": 9,
+          "s": 7,
+          "beta": [
+            0,
+            1
+          ],
+          "signed_atom": [
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "length": 1,
+          "q": 0,
+          "s": 3,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 12,
+          "s": 2,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "length": 1,
+          "q": 11,
+          "s": 1,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "length": 0,
+          "q": 10,
+          "s": 10,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "length": 0,
+          "q": 6,
+          "s": 6,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "length": 0,
+          "q": 5,
+          "s": 5,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 4,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "length": 0,
+          "q": 9,
+          "s": 9,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "length": 0,
+          "q": 8,
+          "s": 8,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 7,
+          "s": 7,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        }
+      ],
+      "positive_atom": [
+        {
+          "id": 0,
+          "axis": 0,
+          "h": 0,
+          "source": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "tip": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "beta": 1
+        },
+        {
+          "id": 1,
+          "axis": 0,
+          "h": 0,
+          "source": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "beta": 2
+        },
+        {
+          "id": 2,
+          "axis": 1,
+          "h": 0,
+          "source": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "tip": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "beta": 1
+        },
+        {
+          "id": 3,
+          "axis": 1,
+          "h": 0,
+          "source": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "tip": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "beta": 2
+        },
+        {
+          "id": 4,
+          "axis": 2,
+          "h": 1,
+          "source": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "tip": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "beta": 1
+        },
+        {
+          "id": 5,
+          "axis": 2,
+          "h": 2,
+          "source": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "tip": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "beta": 2
+        },
+        {
+          "id": 6,
+          "axis": 2,
+          "h": 0,
+          "source": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "tip": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "beta": 10
+        },
+        {
+          "id": 7,
+          "axis": 2,
+          "h": 1,
+          "source": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "tip": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "beta": 11
+        }
+      ],
+      "negative_atom": [],
+      "root_matching": [
+        {
+          "atom_id": 4,
+          "positive_axis": 3,
+          "source": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "tip": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "root_label": 1,
+          "type": "common_axis_pure_fiber"
+        },
+        {
+          "atom_id": 5,
+          "positive_axis": 3,
+          "source": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "tip": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "root_label": 2,
+          "type": "common_axis_pure_fiber"
+        },
+        {
+          "atom_id": 6,
+          "positive_axis": 3,
+          "source": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "tip": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "root_label": 10,
+          "type": "face_earlier_color_off_common"
+        },
+        {
+          "atom_id": 7,
+          "positive_axis": 3,
+          "source": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "tip": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "root_label": 11,
+          "type": "face_earlier_color_off_common"
+        }
+      ],
+      "geometric_matching": [
+        {
+          "atom_id": 0,
+          "positive_axis": 1,
+          "positive_source": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "tip": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "boundary_source": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "boundary_axis": 4,
+          "boundary_copy": 1,
+          "level": 1,
+          "distance_to_tip": 1,
+          "type": "B_earlier_external_relocated_source"
+        },
+        {
+          "atom_id": 1,
+          "positive_axis": 1,
+          "positive_source": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "boundary_source": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "boundary_axis": 4,
+          "boundary_copy": 1,
+          "level": 1,
+          "distance_to_tip": 1,
+          "type": "B_earlier_external_relocated_source"
+        },
+        {
+          "atom_id": 2,
+          "positive_axis": 2,
+          "positive_source": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "tip": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "boundary_source": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "boundary_axis": 4,
+          "boundary_copy": 1,
+          "level": 1,
+          "distance_to_tip": 1,
+          "type": "B_earlier_external_relocated_source"
+        },
+        {
+          "atom_id": 3,
+          "positive_axis": 2,
+          "positive_source": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "tip": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "boundary_source": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "boundary_axis": 4,
+          "boundary_copy": 1,
+          "level": 1,
+          "distance_to_tip": 1,
+          "type": "B_earlier_external_relocated_source"
+        }
+      ],
+      "root_used": 4,
+      "geometric_used": 4,
+      "negative_public_pool_used": 0,
+      "matching_detail": {
+        "common_axis": 3,
+        "geometric_type_A": 0,
+        "geometric_type_B": 4,
+        "Delta_upper_bound_from_explicit_matching": 4
+      },
+      "all_checks_pass": true
+    },
+    {
+      "name": "common_axis_nonactual_r4",
+      "shape": "common_axis",
+      "m": 13,
+      "d": 4,
+      "r": 4,
+      "actual_maximum_target": 12,
+      "is_actual_maximum_target": false,
+      "semigroup": {
+        "minimal_generator": [
+          13,
+          14,
+          17,
+          20,
+          23
+        ],
+        "original_weight": [
+          14,
+          17,
+          20,
+          23
+        ],
+        "coordinate_permutation_zero_based": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "weight_in_coordinate_order": [
+          17,
+          20,
+          14,
+          23
+        ],
+        "canonical_rule": "least actual value in each residue, then lexicographically greatest decomposition in original coordinates",
+        "apery_by_residue": [
+          0,
+          14,
+          28,
+          42,
+          17,
+          31,
+          45,
+          20,
+          34,
+          48,
+          23,
+          37,
+          51
+        ],
+        "actual_maximum_apery_value": 51,
+        "actual_maximum_target": 12,
+        "conductor": 39,
+        "left_count": 15,
+        "minimal_forbidden_certificate": [
+          {
+            "point_original_order": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "value_drop": 26,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "representative_original_order": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "value_drop": 26,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "representative_original_order": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "value_drop": 26,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "representative_original_order": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "value_drop": 26,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "representative_original_order": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "value_drop": 0,
+            "lexmax_tie": true
+          },
+          {
+            "point_original_order": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "representative_original_order": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "value_drop": 0,
+            "lexmax_tie": true
+          },
+          {
+            "point_original_order": [
+              3,
+              0,
+              0,
+              1
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "value_drop": 65,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              3,
+              0,
+              1,
+              0
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "value_drop": 39,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              3,
+              1,
+              0,
+              0
+            ],
+            "representative_original_order": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "value_drop": 39,
+            "lexmax_tie": false
+          },
+          {
+            "point_original_order": [
+              4,
+              0,
+              0,
+              0
+            ],
+            "representative_original_order": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "value_drop": 39,
+            "lexmax_tie": false
+          }
+        ]
+      },
+      "residue_weight_in_coordinate_order": [
+        4,
+        7,
+        1,
+        10
+      ],
+      "point": [
+        {
+          "coordinate": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "phi": 0,
+          "f": 4,
+          "boundary_multiplicity": 0,
+          "height": 3,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "phi": 10,
+          "f": 7,
+          "boundary_multiplicity": 4,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "phi": 1,
+          "f": 3,
+          "boundary_multiplicity": 0,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "phi": 11,
+          "f": 6,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "phi": 2,
+          "f": 2,
+          "boundary_multiplicity": 0,
+          "height": 1,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "phi": 12,
+          "f": 5,
+          "boundary_multiplicity": 7,
+          "height": 0,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "phi": 3,
+          "f": 1,
+          "boundary_multiplicity": 7,
+          "height": 0,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "phi": 7,
+          "f": 10,
+          "boundary_multiplicity": 4,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "phi": 8,
+          "f": 9,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "phi": 9,
+          "f": 8,
+          "boundary_multiplicity": 7,
+          "height": 0,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "phi": 4,
+          "f": 0,
+          "boundary_multiplicity": 4,
+          "height": 2,
+          "Gamma": 0
+        },
+        {
+          "coordinate": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "phi": 5,
+          "f": 12,
+          "boundary_multiplicity": 4,
+          "height": 1,
+          "Gamma": -1
+        },
+        {
+          "coordinate": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "phi": 6,
+          "f": 11,
+          "boundary_multiplicity": 7,
+          "height": 0,
+          "Gamma": 0
+        }
+      ],
+      "interior": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "T_minus_interior_size": 13,
+      "T_minus_interior_label_injective": true,
+      "P": 1,
+      "N_Psi": 2,
+      "L0": 8,
+      "public_pool": 10,
+      "H": -9,
+      "Q": 234,
+      "R": 351,
+      "C": 36,
+      "Gamma_sum": -1,
+      "zero_neighbor_tip": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "zero_neighbor_positive_mass": 0,
+      "fiber": [
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "length": 1,
+          "q": 4,
+          "s": 0,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 7,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "length": 1,
+          "q": 4,
+          "s": 12,
+          "beta": [
+            1
+          ],
+          "signed_atom": [
+            -1
+          ],
+          "Psi": -1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 6,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "length": 1,
+          "q": 4,
+          "s": 11,
+          "beta": [
+            2
+          ],
+          "signed_atom": [
+            -1
+          ],
+          "Psi": -1
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 5,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 1,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 10,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 9,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 1,
+          "tip": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 8,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "length": 1,
+          "q": 4,
+          "s": 10,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 7,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "length": 1,
+          "q": 4,
+          "s": 9,
+          "beta": [
+            1
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 6,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "length": 1,
+          "q": 4,
+          "s": 8,
+          "beta": [
+            2
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 5,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "length": 0,
+          "q": 4,
+          "s": 1,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 0,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 12,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 2,
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 11,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "length": 3,
+          "q": 4,
+          "s": 1,
+          "beta": [
+            0,
+            1,
+            2
+          ],
+          "signed_atom": [
+            0,
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "length": 2,
+          "q": 4,
+          "s": 5,
+          "beta": [
+            10,
+            11
+          ],
+          "signed_atom": [
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "length": 2,
+          "q": 10,
+          "s": 8,
+          "beta": [
+            0,
+            1
+          ],
+          "signed_atom": [
+            0,
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 3,
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "length": 2,
+          "q": 0,
+          "s": 11,
+          "beta": [
+            0,
+            1
+          ],
+          "signed_atom": [
+            0,
+            1
+          ],
+          "Psi": 1
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "length": 1,
+          "q": 4,
+          "s": 7,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "length": 1,
+          "q": 3,
+          "s": 6,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "length": 1,
+          "q": 2,
+          "s": 5,
+          "beta": [
+            0
+          ],
+          "signed_atom": [
+            0
+          ],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "length": 0,
+          "q": 1,
+          "s": 1,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "length": 0,
+          "q": 10,
+          "s": 10,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "length": 0,
+          "q": 9,
+          "s": 9,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 8,
+          "s": 8,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "length": 0,
+          "q": 0,
+          "s": 0,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "length": 0,
+          "q": 12,
+          "s": 12,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        },
+        {
+          "axis": 4,
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "length": 0,
+          "q": 11,
+          "s": 11,
+          "beta": [],
+          "signed_atom": [],
+          "Psi": 0
+        }
+      ],
+      "positive_atom": [
+        {
+          "id": 0,
+          "axis": 2,
+          "h": 1,
+          "source": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "beta": 1
+        }
+      ],
+      "negative_atom": [
+        {
+          "id": 0,
+          "axis": 0,
+          "h": 0,
+          "source": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "tip": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "beta": 1
+        },
+        {
+          "id": 1,
+          "axis": 0,
+          "h": 0,
+          "source": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "beta": 2
+        }
+      ],
+      "root_matching": [],
+      "geometric_matching": [
+        {
+          "atom_id": 0,
+          "positive_axis": 3,
+          "positive_source": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "tip": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "boundary_source": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "boundary_axis": 2,
+          "boundary_copy": 1,
+          "level": 1,
+          "distance_to_tip": 1,
+          "type": "A_later_color_own_source"
+        }
+      ],
+      "root_used": 0,
+      "geometric_used": 1,
+      "negative_public_pool_used": 0,
+      "matching_detail": {
+        "common_axis": 3,
+        "geometric_type_A": 1,
+        "geometric_type_B": 0,
+        "Delta_upper_bound_from_explicit_matching": 0
+      },
+      "all_checks_pass": true
+    }
+  ],
+  "all_checks_pass": true
+}
