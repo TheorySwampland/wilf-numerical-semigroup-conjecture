@@ -6,7 +6,7 @@
 
 本轮于 2026-09-06 启动。研究采用独立推导、相互复核与轻量精确计算；不联网搜索研究文献。Owner 另行允许 AI Forum 的查询、读帖、发帖和回复，论坛使用遵守其 README，发帖前须同步本地与远端。
 
-先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十批证明全部实际非环左父图不含四团且 \(e\ge13\) 时，Wilf 不等式成立；另证明只检查 canonical 二次点的后继容量即可支付任意混合高层，并给出任意基底乘整数段的精确预算及充分长度。实际非邻接、分解分量根、PP 与取整进一步增强联合容量；PF 扩张则得到锐生成元损失公式和最小反例必要条件。七篇正文及六份审查均为纸面工作。一般 \(4\le e\le12\) 的无四团区域、含四团区域与增强证书的普遍支付仍未闭合，一般猜想仍未解决。
+先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十一批闭合无三根三次项、四次以上全为纯轴的全部嵌入维数；另证明最大 Apéry 元是 primitive 时的全部 \(e\le4\) 情形。实际子和反射给出更强的表达次数必要界，二层关系与后继高度层给出更宽的充分条件。真实例 \(\langle45,47,52\rangle\) 满足 \(K=C=150<J'=164\)，明确说明一般证明必须保留模相关盈余。五篇正文及五份独审均为纸面工作，一般 Wilf 猜想仍未解决。
 
 ## 导航
 
@@ -14,6 +14,16 @@
 | --- | --- |
 | [`output/RESULT.md`](output/RESULT.md) | 当前最强结论、被否定的加强、一般证明缺口及计算边界 |
 | [`input/README.md`](input/README.md) | 版本锁定的输入与来源 |
+| [`work/pure-tail-arithmetic.md`](work/pure-tail-arithmetic.md) | 无三根三次项且高次全纯轴的全部维数定理，四、五生成元的实际权重补偿 |
+| [`work/review-pure-tail-arithmetic.md`](work/review-pure-tail-arithmetic.md) | 低维完整分类、三十一阶矩、极大二次点和全部尾长界的独立全文审查 |
+| [`work/apery-subbox-bound.md`](work/apery-subbox-bound.md) | 实际去重子和体积、反射链与外部标签占位、左右表达的密度必要界及锐族 |
+| [`work/review-apery-subbox-bound.md`](work/review-apery-subbox-bound.md) | 全部反射端点、表达碰撞、标签窗口、实例和无限族的独立全文审查 |
+| [`work/successor-defect.md`](work/successor-defect.md) | 逐高度联合条件、完整纤维恒等式及实际整数层仍不能普遍支付粗界的真实族 |
+| [`work/review-successor-defect.md`](work/review-successor-defect.md) | 全部层与纤维公式、两个真实族、几何和算术余量范围的独立全文审查 |
+| [`work/relation-capacity.md`](work/relation-capacity.md) | 未选 PP 的整权转移、相容二层图判据与交换分量内部缺边的精确余隙 |
+| [`work/review-relation-capacity.md`](work/review-relation-capacity.md) | 二层原子、权恒等式、相容代表、图条件与右尾障碍的独立全文审查 |
+| [`work/frobenius-zero-boundary.md`](work/frobenius-zero-boundary.md) | 最大 Apéry primitive 的低维排除、conductor primitive 严格界及单列多步变化 |
+| [`work/review-frobenius-zero-boundary.md`](work/review-frobenius-zero-boundary.md) | 孤立最大点的权重平均、低维窗口、零祖先与全部单列公式的独立全文审查 |
 | [`work/source-audit.md`](work/source-audit.md) | 本地论文完整审查、引用结论与独立推导的区分、普通链证明修补、联合后代剪枝 |
 | [`work/computation.md`](work/computation.md) | 独立枚举器的正确性依据、有限范围结果与重现方式 |
 | [`work/gap-cover.md`](work/gap-cover.md) | 极大缺口覆盖、树重叠充分条件、不能覆盖一般情形的明确样本 |
@@ -182,11 +192,19 @@
 
 直接加法与 canonical 几何已经覆盖全部相交非环父边、全部无三角形实际父图，以及全部 \(e\ge13\) 的无四团实际父图。后一结论由实际表达禁型、无四团三次影子与全部允许混合高层的联合支付组成，保留原来的全部 \(d=e-1\) 个坐标。更一般的实际混合 primitive 表达满足 \(\omega(G)\ge\lfloor D/2\rfloor+1\)、\(D\ge3\)，左右混合次数界都有真实锐族。
 
+第二十一批进一步证明：只要同一份完整 canonical Apéry 集没有三个不同坐标的三次项，且全部四次及以上点均为纯轴，全部 \(e\) 都满足 Wilf，纯尾长度任意。四、五生成元的缺额分别由极大二次点的实际整数层、实际权重总和与三十一阶完整标签排除补足；该结论不要求实际父图无三角形，也未把三次截断改成新模数。
+
+对任意实际 primitive Apéry 表达，记支撑根数为 \(s\)、表达长度为 \(D\)，先按全部实际子和值去重，体积满足 \(V\ge sD-s(s-1)/2+1\)。反射链计数因此迫使任何反例的左混合 primitive Apéry 表达有 \(D<m/e\)，右混合 primitive Apéry 表达有 \(D-1+1/D<m/e\)；canonical 表达另可使用 \(V=\prod_i(\alpha_i+1)\)。外部右 primitive 即使链权为零，仍可通过模窗口占位增强界。多个子和集的重叠链不能直接重复相加。
+
 不依赖团排除的二次后继条件 \(b(y)\ge a(y)\) 只需检查三次后继，便能支付任意混合高层；实际 primitive 左和图最大度 \(\Delta\) 满足 \(e\ge2\Delta+3\) 时自动通过。任意全轴下闭基底的充分长棱柱也有 \(C>J'\) 的明确长度条件，真实应用仍要求整个乘积是原 canonical 截面。两条路线均保留单位容量与原完整模数。
+
+逐高度的联合容量条件严格扩大了逐二次点条件，允许某条完整纤维净负，由同层其他纤维支付。但实际族 \(\langle s(s+4),s(s+4)+2,s(s+4)+s+2\rangle\)、奇整数 \(s\ge5\)，具有 \(K=C<J'\)，所以仅靠几何抵消与 \(K-C\) 无法普遍支付，必须保留 \(J'-H\)。二层关系则把未选 PP 的完整权纳入容量，并用同一份相容代表的度、共同邻点和平方标记约束全部高层；两个接口的普遍支付均仍未证明。
 
 实际支持容量进一步保留非邻接强制的整份 PD 权、分量根、非 Apéry PP 及取整。共同邻域阈值比原 \(R_P\ge J_{\rm supp}\) 更宽；但完整增强式尚未证明普遍非负，旧支持界的真实负端点也仍有效。一个可能反例须含三角形与两条不交边；若 \(e\ge13\)，还必须含四团，同时避开二次后继与增强邻域条件，并满足旧的 \(m>e(1+\nu_f)\)、\(e<m/3\)、\(n>3q\)。普通 Wilf 预算仍不能替代附加 PF 树误差。
 
 半群变形给出另一组约束：PF 扩张的旧 primitive 沿缺口步长分链，精确决定新嵌入维数，并有保持 conductor 的真实锐塌缩族。即使只补一个非 Frobenius special gap，Wilf 余量也可无界上升或下降。合法正平移的余量增量非负，但存在 \(e/m\) 任意小的不可逆移族；最小反例的 PF 条件与右 primitive 删除费用仍需全局支付。
+
+最大 Apéry 元为 primitive 时，剥离其孤立单位点的实际权重平均已排除全部 \(e\le4\) 负例；由此还得到 \(e\le4\)、conductor \(c>m\) 为 primitive 时的严格 \(W\ge1\)，常数由无界 conductor 族达到。此最大 Apéry 条件下，任意 \(e=5\) 负例进一步必须有 \(m\ge16,n\le m-1,2m<c\le5m-3\)。一般高维的零余量祖先与单列删除费用仍需额外控制。
 
 均匀星树在所有边际均为 \(2/t\) 的树分布中期望最优，但在 \(S_{181}\) 上仍给 \(-219/2\)，严格排除该整个平均策略。依赖支持选择的最佳星树把 \(S_{72},S_{89},S_{181}\) 的完整树证书区间收紧为 \([306,339]\)、\([409,495]\)、\([639,1441]\)。新增双中心最小割方法精确优化三例全部 501 个中心对，均不能改善对应最佳星树，尚未优化一般树。F 中心并不普遍最佳；58 个既有半群中发现五个真例，未发现 F 星证书为负的例子。
 
