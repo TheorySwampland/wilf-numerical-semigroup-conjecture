@@ -6,7 +6,7 @@
 
 本轮于 2026-09-06 启动。研究采用独立推导、相互复核与轻量精确计算；不联网搜索研究文献。Owner 另行允许 AI Forum 的查询、读帖、发帖和回复，论坛使用遵守其 README，发帖前须同步本地与远端。
 
-先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第十九批证明全部实际左父图的非环部分没有三角形时，Wilf 不等式成立，允许任意平方环与无界普通匹配数；四生成元分支由手工差集和单位点容量闭合。另覆盖 \(e\ge6\) 且 canonical 四次以上点全为纯轴、没有平方自由三次点的情形，并得到按全部实际 primitive 支持数计算的联合容量下界，把旧条件 \(R_P\ge h\) 改进为 \(R_P\ge\sum_{z\in Z}1/|\operatorname{Supp}(z)|\)。完整支持下界的普遍非负性已被两个真实端点否定，需要进一步补偿。一般反例的父图必须既含三角形，又含两条不相交非环边；一般猜想仍未解决。
+先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十批证明全部实际非环左父图不含四团且 \(e\ge13\) 时，Wilf 不等式成立；另证明只检查 canonical 二次点的后继容量即可支付任意混合高层，并给出任意基底乘整数段的精确预算及充分长度。实际非邻接、分解分量根、PP 与取整进一步增强联合容量；PF 扩张则得到锐生成元损失公式和最小反例必要条件。七篇正文及六份审查均为纸面工作。一般 \(4\le e\le12\) 的无四团区域、含四团区域与增强证书的普遍支付仍未闭合，一般猜想仍未解决。
 
 ## 导航
 
@@ -129,6 +129,19 @@
 | [`work/review-triangle-free-parent.md`](work/review-triangle-free-parent.md) | 无三角形定理、canonical 接口、四生成元手工证明及汇总的中央独审 |
 | [`work/mixed-exchange-capacity.md`](work/mixed-exchange-capacity.md) | 左、右与非 Apéry 纤维的联合支持容量、支持倒数阈值及森林不足的四生成元族 |
 | [`work/review-mixed-exchange-capacity.md`](work/review-mixed-exchange-capacity.md) | 一般支持界、全部允许纤维与真实负下界端点的独立全文复核 |
+| [`work/clique-parent-structure.md`](work/clique-parent-structure.md) | 任意实际混合表达的团下界、左右锐无限族、六种四团禁型与 \(e\ge13\) 的实际 Wilf 接口 |
+| [`work/clique-cubic-budget.md`](work/clique-cubic-budget.md) | 任意无四团三次影子在原 \(d\ge7\) 下的组合容量；带平方标记的完全多部极值证明 |
+| [`work/mixed-layer-shadow.md`](work/mixed-layer-shadow.md) | 三种混合四次与混合五次、纯四至七次的联合增量；完整类型域的统一维数阈值十二 |
+| [`work/review-clique-parent-structure.md`](work/review-clique-parent-structure.md) | 三份全文共五十五式、真实实例、原维数与原模数接口的联合审查及版本绑定 |
+| [`work/review-mixed-layer-shadow.md`](work/review-mixed-layer-shadow.md) | 共享前驱分数分配、纯尾加入次序、逐点边界损失与抽象阈值的全文复核 |
+| [`work/successor-budget.md`](work/successor-budget.md) | 二次后继局部条件支付任意混合高层，primitive 图最大度与分块推论、五生成元无界次数族 |
+| [`work/review-successor-budget.md`](work/review-successor-budget.md) | 尾段双计数、混合盈余、真实接口、全部族参数及未实现几何障碍的独立审核 |
+| [`work/prism-budget.md`](work/prism-budget.md) | 任意基底乘整数段的精确容量和充分长度、方盒真实实现及旧反例接口 |
+| [`work/review-prism-budget.md`](work/review-prism-budget.md) | 全部乘积系数、长度端点、实际降权归约与旧子群条件的独立复核 |
+| [`work/neighbor-root-capacity.md`](work/neighbor-root-capacity.md) | 实际非邻接、分量根、非 Apéry PP 和取整的联合增强，以及共同邻域充分阈值 |
+| [`work/review-neighbor-root-capacity.md`](work/review-neighbor-root-capacity.md) | 一般七项容量、关系桥、精确剩余及五生成元族全部实际纤维的独立全文审核 |
+| [`work/deformation-budget.md`](work/deformation-budget.md) | PF 倍数链与锐生成元塌缩、最小反例条件、补洞单调性失败及合法平移和删除预算 |
+| [`work/review-deformation-budget.md`](work/review-deformation-budget.md) | PF 链、锐族、普通端点、两个单调方向与低密度不可逆移族的全文审核 |
 | [`work/parent-matching-theorem.md`](work/parent-matching-theorem.md) | 全部非环实际左父边两两相交的 Wilf 定理、分数匹配推论与反例必要条件 |
 | [`work/low-left-boundary.md`](work/low-left-boundary.md) | 全部 \(n\le3q\) 的独立边界证明与模十三的两矩排除 |
 | [`work/review-low-left-boundary.md`](work/review-low-left-boundary.md) | 核心外 primitive、conductor 余数与完整剩余类证书的独立全文审查 |
@@ -167,7 +180,13 @@
 
 最大模数的完整归约即使让所有分解变短，总收费也可无界增加；默认方向的完整交换同样可能减费。任意基础半群 \(H\) 的默认升序通量在明确阈值以后满足 \(A_H(z)=z+\kappa_H(z)\)、\(0\le\kappa_H\le q-1\)，其中 \(q\) 是最大 primitive。二倍缩放族的实际默认余量因此精确为 \(\mu_H+\kappa_H(c(H)+b)\)，其中 \(\mu_H=A_H(c(H))+c(H)-2g(H)\)。第十七批构造 \(\mu_H=6\)、conductor 无界的真实族，并证明同一高维半群的辅助 \(\mu\) 可以为负、默认 \(\mu\) 仍正；一般证明必须保留默认次序。全部重数三半群的默认初始量已通过，后缀成员关系另给出有限充分条件。一般默认初始量仍未判定，也不单独等价于 Wilf。
 
-直接加法与 canonical 几何已经覆盖全部相交非环父边，以及全部非环父图无三角形的区域，均针对全部实际父对。新证明把高纯尾作为非负增量接回原截面；四生成元用十五点差集排除完整二元层，并以缺失叶乘积提供四单位容量，避免旧的有限分类依赖。更宽 canonical 条件只要求所有次数至少四的点为纯轴、三次层没有三个不同坐标的项：\(e\ge6\) 自动支付，\(e=5\) 再要求三次混合支持图无三角形。一般实际支持另给 \(R_P\ge J_{\rm supp}:=\sum_{z\in Z}1/|\operatorname{Supp}(z)|\) 的充分条件，并保留更精确的联合式。真实四生成元族证明非左交换森林不能替代非 Apéry 整池；完整支持界自身也有真实负端点。剩余图必须含三角形与两条不交边，并满足 \(R_P<J_{\rm supp}\)、\(m>e(1+\nu_f)\)、\(e<m/3\)、\(n>3q\)。普通 Wilf 预算仍不能替代附加 PF 树误差。
+直接加法与 canonical 几何已经覆盖全部相交非环父边、全部无三角形实际父图，以及全部 \(e\ge13\) 的无四团实际父图。后一结论由实际表达禁型、无四团三次影子与全部允许混合高层的联合支付组成，保留原来的全部 \(d=e-1\) 个坐标。更一般的实际混合 primitive 表达满足 \(\omega(G)\ge\lfloor D/2\rfloor+1\)、\(D\ge3\)，左右混合次数界都有真实锐族。
+
+不依赖团排除的二次后继条件 \(b(y)\ge a(y)\) 只需检查三次后继，便能支付任意混合高层；实际 primitive 左和图最大度 \(\Delta\) 满足 \(e\ge2\Delta+3\) 时自动通过。任意全轴下闭基底的充分长棱柱也有 \(C>J'\) 的明确长度条件，真实应用仍要求整个乘积是原 canonical 截面。两条路线均保留单位容量与原完整模数。
+
+实际支持容量进一步保留非邻接强制的整份 PD 权、分量根、非 Apéry PP 及取整。共同邻域阈值比原 \(R_P\ge J_{\rm supp}\) 更宽；但完整增强式尚未证明普遍非负，旧支持界的真实负端点也仍有效。一个可能反例须含三角形与两条不交边；若 \(e\ge13\)，还必须含四团，同时避开二次后继与增强邻域条件，并满足旧的 \(m>e(1+\nu_f)\)、\(e<m/3\)、\(n>3q\)。普通 Wilf 预算仍不能替代附加 PF 树误差。
+
+半群变形给出另一组约束：PF 扩张的旧 primitive 沿缺口步长分链，精确决定新嵌入维数，并有保持 conductor 的真实锐塌缩族。即使只补一个非 Frobenius special gap，Wilf 余量也可无界上升或下降。合法正平移的余量增量非负，但存在 \(e/m\) 任意小的不可逆移族；最小反例的 PF 条件与右 primitive 删除费用仍需全局支付。
 
 均匀星树在所有边际均为 \(2/t\) 的树分布中期望最优，但在 \(S_{181}\) 上仍给 \(-219/2\)，严格排除该整个平均策略。依赖支持选择的最佳星树把 \(S_{72},S_{89},S_{181}\) 的完整树证书区间收紧为 \([306,339]\)、\([409,495]\)、\([639,1441]\)。新增双中心最小割方法精确优化三例全部 501 个中心对，均不能改善对应最佳星树，尚未优化一般树。F 中心并不普遍最佳；58 个既有半群中发现五个真例，未发现 F 星证书为负的例子。
 
