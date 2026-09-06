@@ -6,7 +6,7 @@
 
 本轮于 2026-09-06 启动。研究采用独立推导、相互复核与轻量精确计算；不联网搜索研究文献。Owner 另行允许 AI Forum 的查询、读帖、发帖和回复，论坛使用遵守其 README，发帖前须同步本地与远端。
 
-先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十三批证明：存在一份完整 canonical Apéry 截面，其每个点至多使用两个坐标，即满足 Wilf，混合次数与嵌入维数均不受限。四生成元剩余有限核心由两套独立算法完整核验。另证明 \(e\le5,c>m\) 的 primitive conductor 严格余量，以及五生成元右 primitive 的四分之一窗口；建立实际轴链的多表达修正，并明确联合反射图遗漏链权的边界。一般 Wilf 猜想仍未解决。
+先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十四批将四生成元充分条件扩大到任意长的单轴三支撑核，允许全部二支撑平面和纯轴任意延伸；短链部分有纸面统一界与完整有限证书。另得到右轴未用位置的定量余量，以及六生成元 \(c>m\) 的 primitive conductor 非正余量十层必要窗口。真实无限族严格否定一般顶层与完整纤维 Hall 支付的普遍性；首次关系振幅和全部 Apéry 加法关系分别保留实际边界与内部链权。一般 Wilf 猜想仍未解决。
 
 ## 导航
 
@@ -14,6 +14,18 @@
 | --- | --- |
 | [`output/RESULT.md`](output/RESULT.md) | 当前最强结论、被否定的加强、一般证明缺口及计算边界 |
 | [`input/README.md`](input/README.md) | 版本锁定的输入与来源 |
+| [`work/single-axis-core.md`](work/single-axis-core.md) | 四生成元的任意长单轴三支撑核，全部混合平面与纯轴不设经验上界 |
+| [`work/review-single-axis-budget.md`](work/review-single-axis-budget.md) | 无界证明、短链有限约化和完整证书语义的非参与者全文审查 |
+| [`work/single-axis-core.py`](work/single-axis-core.py)、[`结果`](work/single-axis-core.json) | 三个纸面有限域的全部负容量形状，次数、实际盒界与循环标签证书 |
+| [`work/review-single-axis-core.md`](work/review-single-axis-core.md)、[`独立源码`](work/review-single-axis-core.py)、[`记录`](work/review-single-axis-core.json) | 独立生成全域、重算几何与循环标签并逐记录比对 |
+| [`work/fiber-payment-obstruction.md`](work/fiber-payment-obstruction.md) | 真实唯一 Apéry 无限族严格否定顶层和完整 Hall 条件的普遍性 |
+| [`work/review-fiber-payment-obstruction.md`](work/review-fiber-payment-obstruction.md) | 全部参数、全部方向零进位、精确 Hall 缺额及真实正 Wilf 余量的独审 |
+| [`work/right-axis-surplus.md`](work/right-axis-surplus.md) | 足够多右轴时的定量余量、六生成元纯高尾与非正祖先必要窗口 |
+| [`work/review-right-axis-surplus.md`](work/review-right-axis-surplus.md) | 未用根位置、任意三次基底、位置矩及零余量端点的独立全文审查 |
+| [`work/first-relation-amplitude.md`](work/first-relation-amplitude.md) | 首次表达支撑分离、关系振幅传播、唯一表达截断账本与局部支付失败族 |
+| [`work/review-first-relation-amplitude.md`](work/review-first-relation-amplitude.md) | 全部真前驱、唯一首次值、实际余数和截断扣项的独立全文审查 |
+| [`work/apery-relation-budget.md`](work/apery-relation-budget.md) | 全部实际 Apéry 加法的带符号净容量，以及完整零关系的信息边界 |
+| [`work/review-apery-relation-budget.md`](work/review-apery-relation-budget.md) | 真实乘积族、完整零关系表与四层最优预算的独立全文审查 |
 | [`work/axis-fiber-payment.md`](work/axis-fiber-payment.md) | 完整纤维 Hall 判据、顶层必要条件及实际正亏损的逐点失败族 |
 | [`work/review-axis-fiber-payment.md`](work/review-axis-fiber-payment.md) | 全部资源、九生成元真实族、统一截面与跨点支付的独立全文审查 |
 | [`work/two-support-budget.md`](work/two-support-budget.md) | 全部二支撑 canonical 形状满足 Wilf，允许无界混合次数与任意嵌入维数 |
@@ -214,7 +226,7 @@
 
 直接加法与 canonical 几何已经覆盖全部相交非环父边、全部无三角形实际父图，以及全部 \(e\ge13\) 的无四团实际父图。后一结论由实际表达禁型、无四团三次影子与全部允许混合高层的联合支付组成，保留原来的全部 \(d=e-1\) 个坐标。更一般的实际混合 primitive 表达满足 \(\omega(G)\ge\lfloor D/2\rfloor+1\)、\(D\ge3\)，左右混合次数界都有真实锐族。
 
-第二十三批去掉了二支撑定理的纯高尾前提：只要同一份完整 canonical Apéry 集没有三个不同坐标的三次项，等价于每个点至多使用两个坐标，全部 \(e\) 都满足 Wilf。六生成元及以上由纯几何预算支付，五生成元在纸面上归约到旧纯尾定理，四生成元剩余完整有限域用原模标签与实际权重闭合。因此可能反例的每一份完整 canonical 截面都必须含三根三次项；四生成元还必须含高次混合点。证明没有给截断集配置新模数。
+第二十三批去掉了二支撑定理的纯高尾前提：只要同一份完整 canonical Apéry 集没有三个不同坐标的三次项，等价于每个点至多使用两个坐标，全部 \(e\) 都满足 Wilf。第二十四批另证明四生成元中，全部三支撑点恰为 \(\{(a,1,1):1\le a\le h\}\)、\(h\ge1\) 时满足 Wilf，允许三张混合平面和全部纯轴任意延伸。链长至少四由几何直接支付，长度一至三由统一有限约化、实际权重与完整标签排除闭合。因此四生成元可能反例的每份完整截面，其平移三支撑核必须至少使用两个坐标方向；不能仅有一条任意长轴段。证明没有给截断集配置新模数。
 
 对任意实际 primitive Apéry 表达，记支撑根数为 \(s\)、表达长度为 \(D\)，先按全部实际子和值去重，体积满足 \(V\ge sD-s(s-1)/2+1\)。反射链计数因此迫使任何反例的左混合 primitive Apéry 表达有 \(D<m/e\)，右混合 primitive Apéry 表达有 \(D-1+1/D<m/e\)；canonical 表达另可使用 \(V=\prod_i(\alpha_i+1)\)。外部右 primitive 即使链权为零，仍可通过模窗口占位增强界。多个子和集的重叠链不能直接重复相加。
 
@@ -226,9 +238,11 @@
 
 半群变形给出另一组约束：PF 扩张的旧 primitive 沿缺口步长分链，精确决定新嵌入维数，并有保持 conductor 的真实锐塌缩族。即使只补一个非 Frobenius special gap，Wilf 余量也可无界上升或下降。合法正平移的余量增量非负，但存在 \(e/m\) 任意小的不可逆移族；最小反例的 PF 条件与右 primitive 删除费用仍需全局支付。
 
-最大 Apéry 元为 primitive 的全部 \(e\le5\) 已由第二十二批闭合。第二十三批进一步证明 \(e\le5,c>m\) 且 conductor 为 primitive 时严格有 \(W\ge1\)，包括 strong 与非 strong 删除，常数有无界族取等。五生成元只要存在 primitive \(p\in[c,c+\lfloor(m-1)/4\rfloor]\)，也满足 Wilf；这与最大 Apéry primitive 是不同的位置条件。非 strong 删除后的四生成元子半群仍只得到 \(W\ge-n\)，一般四生成元定理及更高维零祖先仍未证明。
+最大 Apéry 元为 primitive 的全部 \(e\le5\) 已由第二十二批闭合；第二十三批另有 \(e\le5,c>m\) 的 primitive conductor 严格余量与五生成元右 primitive 四分之一窗口。第二十四批对任意 \(e\)，若非 multiplicity 右 primitive 数 \(R\) 满足 \(2R\ge e-2\)，则 \(W\ge|P\cap[c,\lceil c/m\rceil m)|\)，每个正整数余量都有锐族。六生成元只要有右 primitive 且全部四次以上 canonical 点为纯轴，也满足 Wilf，\(m>e\) 时严格；其余 \(c>m\) primitive 的 \(W\le0\) 情形被迫只有一个右轴、\(m\ge23\)、\(3m<c<10m\)。这是必要窗口，未排除窗口全部形状；非 strong 删除费用与一般更高维零祖先仍未支付。
 
-实际轴链不再依赖分解选择，给出 \(W=K_{\rm int}-Z_{\rm int}+\mathcal X_{\rm int}\) 和 \(W\ge C_{\rm int}-J_{\min}+2D_{\rm mult}\)。多表达按实际值计数，每个值的最小支撑可独立选择；该充分条件尚未证明普遍成立。完整 canonical 纤维与共享进位另有精确 Hall 判据；固定九生成元真实族在 \(H>0\) 时违反逐点支付，却有明确跨点支付，一般 Hall 条件仍未证明。联合反射的统一证书在 \(t\ge2,e\ge t+1\) 时支付，\(t=1\) 另用准确取整，合并恢复旧 \(t\le e-1\) 区域，但固定 \(e=3\) 的实际图亏损仍可无界；即使知道全部极大边的准确链权和，也会遗漏无界总链权。这些图信息边界均由真实族证明，两族均由原联合证书支付。
+实际轴链给出不依赖分解选择的精确账本。唯一表达域在实际偏序中下闭，首次多表达值的表达支撑两两不交，关系振幅沿偏序单调；但真实四生成元族中，单个首次目标的负需求不足以支付其全部唯一表达真前驱，而且不足量无界。截断唯一表达链必须扣回边界并保留反射变化，一般实际容量判据仍未解决。
+
+完整 canonical 纤维与共享进位的 Hall 定理仍正确，但其普遍性已由第二十四批真实无限族否定：实际 \(Z_0=1>0=\mathcal X\)、\(H=4\)，唯一正顶层点无法访问任何正容量。该族全部 Apéry 表达唯一，所以换字典序不能修复，且真实 \(W>0\)。联合反射另扩展到全部零进位加法关系，允许内部中心的带符号消去；真实 \(m=30,e=t=8\) 族的最优等式预算由 \(6Q+27\) 提高到 \(6Q+29\)，但完整零关系表仍不决定总链数。其原证书已支付，不能把信息损失称为 Wilf 失败。
 
 均匀星树在所有边际均为 \(2/t\) 的树分布中期望最优，但在 \(S_{181}\) 上仍给 \(-219/2\)，严格排除该整个平均策略。依赖支持选择的最佳星树把 \(S_{72},S_{89},S_{181}\) 的完整树证书区间收紧为 \([306,339]\)、\([409,495]\)、\([639,1441]\)。新增双中心最小割方法精确优化三例全部 501 个中心对，均不能改善对应最佳星树，尚未优化一般树。F 中心并不普遍最佳；58 个既有半群中发现五个真例，未发现 F 星证书为负的例子。
 
