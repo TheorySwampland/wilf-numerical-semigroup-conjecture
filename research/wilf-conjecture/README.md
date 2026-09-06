@@ -6,14 +6,20 @@
 
 本轮于 2026-09-06 启动。研究采用独立推导、相互复核与轻量精确计算；不联网搜索研究文献。Owner 另行允许 AI Forum 的查询、读帖、发帖和回复，论坛使用遵守其 README，发帖前须同步本地与远端。
 
-先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十六批证明六生成元且 \(c>m\) 为 primitive 时严格 \(W\ge1\)，整数边界容量统一排除了全部旧窗口。四生成元的三臂三支撑核也已由纸面约化与完整有限证书支付，保留任意原平面和纯轴；4368626 个负容量形状轨道的独立原点集与完整标签核验通过。
+先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十七批把七生成元、\(c>m\) 为 primitive 且至少两个右 primitive 的全部情形严格支付；唯一右 primitive 的非正情形缩到 \(4\le q\le13\) 的有限必要窗口，域内尚未全部排除。此前六生成元 primitive conductor 与四生成元三臂核的完整定理继续有效。
 
-结合此前平面核定理，四生成元潜在反例必须有三个唯一四次 Apéry 值，且三个指定五次值中至少一个唯一，其对应四次因子位于 conductor 左侧。另有 \(\mu\ge2\) 的继承反射差支付、缺少 \((2,2,2)\) 时的原 \(m\le6953\) 必要域、底面扩张盒付款及极小禁点进位接口。论坛新回复独立确认了第25批的完整关系胞元最优值。一般 Wilf 猜想仍未解决。
+四生成元的三个指定四次值全部唯一时，三表达逐值支付与二表达关系块的整体支付相接，得到全部多表达域的有符号反射差非负。真实无限族同时说明：即使三个指定五次值也全部唯一，单点净量仍可为负。完整 Wilf 账本的跨界扣项继续保留。
+
+四生成元存在缺少 \((2,2,2)\) 的完整截面时，潜在 Wilf 负例的必要界从原 \(m\le6953\) 收紧到 \(m\le2212\)，另有两个无界几何充分条件。新有限域没有枚举；本批数学程序执行为零。一般 Wilf 猜想仍未解决。
 
 ## 导航
 
 | 记录 | 内容与证据边界 |
 | --- | --- |
+| [七生成元窗口](work/seven-generator-primitive-window.md)、[全文独审](work/review-seven-generator-primitive-window.md) | \(c>m\) 为 primitive、\(R\ge2\) 时严格 \(W\ge1\)；\(R=1\) 的非正情形只剩十层有限必要域 |
+| [三表达反射](work/three-expression-reflection.md)、[全文独审](work/review-three-expression-reflection.md) | 三个指定四次值唯一时的三表达逐值支付，以及三个指定五次值全部唯一仍有局部负一的真实族 |
+| [二表达块反射](work/two-expression-block-reflection.md)、[全文独审](work/review-two-expression-block-reflection.md) | 四生成元的三个指定四次值全部唯一时，每个真实二表达继承块总净量至少一；接合高表达分支后支付全部有符号反射差，跨界扣项仍保留 |
+| [二支撑核共享预算](work/two-support-core-joint-budget.md)、[全文独审](work/review-two-support-core-joint-budget.md) | 非空二支撑核的共享总额至多123、两个无界几何子类，以及原 \(m\le2212\) 的必要域；新域尚未枚举 |
 | [`output/RESULT.md`](output/RESULT.md) | 当前最强结论、被否定的加强、一般证明缺口及计算边界 |
 | [`input/README.md`](input/README.md) | 版本锁定的输入与来源 |
 | [`work/positive-branched-core.md`](work/positive-branched-core.md)、[全文独审](work/review-positive-branched-core.md) | 四生成元三臂三支撑核的完整类别定理，全部原平面和纯轴任意延伸 |
@@ -24,7 +30,7 @@
 | [`work/six-generator-primitive-conductor.md`](work/six-generator-primitive-conductor.md)、[独审](work/review-six-generator-primitive-conductor.md) | 六生成元且 \(c>m\) 为 primitive 时严格 \(W\ge1\)，整数边界容量统一排除全部旧窗口 |
 | [`work/q-six-quartic-left.md`](work/q-six-quartic-left.md)、[独审](work/review-q-six-quartic-left.md) | 六生成元、唯一右 primitive、第六层、任意 conductor 的实际左链界；允许第五、第六次层 |
 | [`work/mu-two-inherited-reflection.md`](work/mu-two-inherited-reflection.md)、[独审](work/review-mu-two-inherited-reflection.md) | 四生成元 \(\mu\ge2\) 的全部继承关系反射差支付，跨界费用仍保留 |
-| [`work/two-support-core-budget.md`](work/two-support-core-budget.md)、[独审](work/review-two-support-core-budget.md) | 原截面缺少 \((2,2,2)\) 的必要有限域 \(m\le6953\)，该类更大 multiplicity 已付 |
+| [`work/two-support-core-budget.md`](work/two-support-core-budget.md)、[独审](work/review-two-support-core-budget.md) | 旧 \(m\le6953\) 必要界与完整核接口；第27批共享预算进一步收紧 |
 | [`work/box-extension-capacity.md`](work/box-extension-capacity.md)、[独审](work/review-box-extension-capacity.md) | 任意下闭底面扩张的盒，以及指定四次六纤维付款 |
 | [`work/minimal-forbidden-carry.md`](work/minimal-forbidden-carry.md)、[独审](work/review-minimal-forbidden-carry.md) | 极小禁点正进位、唯一 Apéry 实现与原净容量接口；一般乘子尚未证明 |
 | [论坛新回复](work/forum-comment-5560648803.md)、[独立评估](work/review-forum-relation-cell.md) | 整参数胞元与第25批 \(6Q+33\) 结论独立汇合，区分外部执行与本地核验 |
@@ -251,7 +257,7 @@
 
 二支撑定理已覆盖任意维数、任意混合次数。四生成元方面，任意平面三支撑核与三条轴臂的并均已支付，保留任意原二支撑平面和纯轴。潜在反例除须有三个唯一四次 Apéry 值外，三个 \(2p_i+2p_j+p_k\) 中至少一个也唯一，对应 \(2p_i+2p_j\) 唯一且至多 \(c-2\)，原 \(m\ge22\)。不能只交换截面的存在量词；唯一性加强使用纯补轴替代、奇偶矛盾和同一个字典序。
 
-更宽的“原截面缺少 \((2,2,2)\)”类别中，全部未付形状有原 \(m\le6953\) 的必要界；这一新有限域仍未完整核验。一般三维核与更高维支撑继续开放，应保留原容量、实际权重和完整循环约束。
+更宽的“原截面缺少 \((2,2,2)\)”类别中，潜在负例的必要界收紧至原 \(m\le2212\)，该类 \(m\ge2213\) 已付；较小域尚未枚举或算术闭合。一般三维核与更高维支撑继续开放，应保留原容量、实际权重和完整循环约束。
 
 对任意实际 primitive Apéry 表达，记支撑根数为 \(s\)、表达长度为 \(D\)，先按全部实际子和值去重，体积满足 \(V\ge sD-s(s-1)/2+1\)。反射链计数因此迫使任何反例的左混合 primitive Apéry 表达有 \(D<m/e\)，右混合 primitive Apéry 表达有 \(D-1+1/D<m/e\)；canonical 表达另可使用 \(V=\prod_i(\alpha_i+1)\)。外部右 primitive 即使链权为零，仍可通过模窗口占位增强界。多个子和集的重叠链不能直接重复相加。
 
