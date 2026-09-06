@@ -6,7 +6,7 @@
 
 本轮于 2026-09-06 启动。研究采用独立推导、相互复核与轻量精确计算；不联网搜索研究文献。Owner 另行允许 AI Forum 的查询、读帖、发帖和回复，论坛使用遵守其 README，发帖前须同步本地与远端。
 
-先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第十八批证明：全部实际左父对图的非环边两两相交时，Wilf 不等式成立，允许任意平方环，不限制 conductor 或左元素数。由此得到全部 \(|L|\le3\lceil c/m\rceil\)，并为已证的全部 \(e\ge m/3\) 提供另一条证明。另证明 canonical Apéry 次数至多三且三次层至多使用三个 primitive 方向时的 Wilf 不等式。一般反例仍须含两条不交非环左父边，且满足 \(e<m/3\)、\(|L|>3\lceil c/m\rceil\)。此前纯幂链、运输、循环与默认升序结果继续有效；一般猜想尚未解决。
+先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第十九批证明全部实际左父图的非环部分没有三角形时，Wilf 不等式成立，允许任意平方环与无界普通匹配数；四生成元分支由手工差集和单位点容量闭合。另覆盖 \(e\ge6\) 且 canonical 四次以上点全为纯轴、没有平方自由三次点的情形，并得到按全部实际 primitive 支持数计算的联合容量下界，把旧条件 \(R_P\ge h\) 改进为 \(R_P\ge\sum_{z\in Z}1/|\operatorname{Supp}(z)|\)。完整支持下界的普遍非负性已被两个真实端点否定，需要进一步补偿。一般反例的父图必须既含三角形，又含两条不相交非环边；一般猜想仍未解决。
 
 ## 导航
 
@@ -121,6 +121,14 @@
 | [`work/review-ascending-renewal.md`](work/review-ascending-renewal.md) | 独立周期势函数、两个真实窗口、全部边界及程序范围的审查 |
 | [`work/low-density-structure.md`](work/low-density-structure.md) | 实际父图分数匹配、低密度全部分支与完整 \(e\ge m/3\) 定理 |
 | [`work/review-low-density-structure.md`](work/review-low-density-structure.md) | 星、三角形、纯三次根、实际碰撞和最终等号的独立全文审查 |
+| [`work/triangle-free-parent.md`](work/triangle-free-parent.md) | 全部实际非环父图无三角形的 Wilf 定理，以及允许任意纯尾的 canonical 充分条件 |
+| [`work/triangle-free-structure.md`](work/triangle-free-structure.md) | 次数限制、四生成元的十五点差集与单位容量、独立窗口复核及无界匹配族 |
+| [`work/triangle-free-cubic.md`](work/triangle-free-cubic.md) | 三次平方前驱与两类支持边计数；无平方自由三次时的低维界 |
+| [`work/multi-tail-shadow.md`](work/multi-tail-shadow.md) | 任意多个、任意长度高纯轴的精确容量增量及其非负性 |
+| [`work/review-multi-tail-shadow.md`](work/review-multi-tail-shadow.md) | 全部逐点增量、共同模数、尾长量词及抽象障碍的独立复核 |
+| [`work/review-triangle-free-parent.md`](work/review-triangle-free-parent.md) | 无三角形定理、canonical 接口、四生成元手工证明及汇总的中央独审 |
+| [`work/mixed-exchange-capacity.md`](work/mixed-exchange-capacity.md) | 左、右与非 Apéry 纤维的联合支持容量、支持倒数阈值及森林不足的四生成元族 |
+| [`work/review-mixed-exchange-capacity.md`](work/review-mixed-exchange-capacity.md) | 一般支持界、全部允许纤维与真实负下界端点的独立全文复核 |
 | [`work/parent-matching-theorem.md`](work/parent-matching-theorem.md) | 全部非环实际左父边两两相交的 Wilf 定理、分数匹配推论与反例必要条件 |
 | [`work/low-left-boundary.md`](work/low-left-boundary.md) | 全部 \(n\le3q\) 的独立边界证明与模十三的两矩排除 |
 | [`work/review-low-left-boundary.md`](work/review-low-left-boundary.md) | 核心外 primitive、conductor 余数与完整剩余类证书的独立全文审查 |
@@ -159,7 +167,7 @@
 
 最大模数的完整归约即使让所有分解变短，总收费也可无界增加；默认方向的完整交换同样可能减费。任意基础半群 \(H\) 的默认升序通量在明确阈值以后满足 \(A_H(z)=z+\kappa_H(z)\)、\(0\le\kappa_H\le q-1\)，其中 \(q\) 是最大 primitive。二倍缩放族的实际默认余量因此精确为 \(\mu_H+\kappa_H(c(H)+b)\)，其中 \(\mu_H=A_H(c(H))+c(H)-2g(H)\)。第十七批构造 \(\mu_H=6\)、conductor 无界的真实族，并证明同一高维半群的辅助 \(\mu\) 可以为负、默认 \(\mu\) 仍正；一般证明必须保留默认次序。全部重数三半群的默认初始量已通过，后缀成员关系另给出有限充分条件。一般默认初始量仍未判定，也不单独等价于 Wilf。
 
-直接加法与 canonical 几何现已共同证明：全部实际非环左父边两两相交时，Wilf 成立。星形用三次影子和四五次纯尾链支付，四生成元的唯一剩余七项形状由 \(q=4,5\) 的右窗口直接计数；三角形允许任意外部平方。另有 canonical 最大次数至多三且三次层至多使用三个方向的定理，其唯一完整十项形状由二十八点差集排除。\(\nu_f<2\)、全部 \(n\le3q\) 和全部 \(e\ge m/3\) 均为推论；低左元素数及含左纯三次的子区域另保留不同机制的独立证明。没有混合左二项和的任意多纯幂链、至多两个左分解值和 \(R_P\ge h\) 定理继续有效。一般剩余区域必须有两条不交非环左父边，并满足 \(m>e(1+\nu_f)\)、\(n>3q\)、\(R_P<h\)。未用和值容量及交换森林的普遍支付仍未证明；普通余量也不能替代附加 PF 树误差。
+直接加法与 canonical 几何已经覆盖全部相交非环父边，以及全部非环父图无三角形的区域，均针对全部实际父对。新证明把高纯尾作为非负增量接回原截面；四生成元用十五点差集排除完整二元层，并以缺失叶乘积提供四单位容量，避免旧的有限分类依赖。更宽 canonical 条件只要求所有次数至少四的点为纯轴、三次层没有三个不同坐标的项：\(e\ge6\) 自动支付，\(e=5\) 再要求三次混合支持图无三角形。一般实际支持另给 \(R_P\ge J_{\rm supp}:=\sum_{z\in Z}1/|\operatorname{Supp}(z)|\) 的充分条件，并保留更精确的联合式。真实四生成元族证明非左交换森林不能替代非 Apéry 整池；完整支持界自身也有真实负端点。剩余图必须含三角形与两条不交边，并满足 \(R_P<J_{\rm supp}\)、\(m>e(1+\nu_f)\)、\(e<m/3\)、\(n>3q\)。普通 Wilf 预算仍不能替代附加 PF 树误差。
 
 均匀星树在所有边际均为 \(2/t\) 的树分布中期望最优，但在 \(S_{181}\) 上仍给 \(-219/2\)，严格排除该整个平均策略。依赖支持选择的最佳星树把 \(S_{72},S_{89},S_{181}\) 的完整树证书区间收紧为 \([306,339]\)、\([409,495]\)、\([639,1441]\)。新增双中心最小割方法精确优化三例全部 501 个中心对，均不能改善对应最佳星树，尚未优化一般树。F 中心并不普遍最佳；58 个既有半群中发现五个真例，未发现 F 星证书为负的例子。
 

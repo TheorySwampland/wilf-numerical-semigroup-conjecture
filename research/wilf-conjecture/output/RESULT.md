@@ -11,6 +11,9 @@
 | 结果 | 完整证明与复核 |
 | --- | --- |
 | \(e\le3\) 的 Wilf 不等式，包括 \(S=\mathbb N\) | [`modular-proof.md`](../work/modular-proof.md) 的二维下闭格基本域证明与 Apéry 推论；多方独立复核 |
+| 全部实际左父图的非环部分无三角形时的 Wilf 不等式；\(e\ge4\) 还得到原 \(C(B)\ge J'(B)\)，允许任意平方环与无界匹配数 | [`triangle-free-parent.md`](../work/triangle-free-parent.md)、[`triangle-free-structure.md`](../work/triangle-free-structure.md)；四生成元由手工差集和单位容量支付，见 [`中央独审`](../work/review-triangle-free-parent.md) |
+| canonical 高次点全部为纯轴且没有平方自由三次点时，\(e\ge6\) 满足 Wilf；\(e=5\) 只需三次混合支持图无三角形，纯尾长度不限 | [`triangle-free-cubic.md`](../work/triangle-free-cubic.md)、[`multi-tail-shadow.md`](../work/multi-tail-shadow.md)、[`triangle-free-parent.md`](../work/triangle-free-parent.md)；截断只作组合计数，模预算始终在原完整 \(B\) 上使用 |
+| 一般实际支持的联合容量下界，以及 \(R_P\ge J_{\rm supp}:=\sum_{z\in Z}1/\lvert\operatorname{Supp}(z)\rvert\) 的 Wilf 充分条件 | [`mixed-exchange-capacity.md`](../work/mixed-exchange-capacity.md)、[`review-mixed-exchange-capacity.md`](../work/review-mixed-exchange-capacity.md)；真实端点已否定完整支持下界的普遍非负性 |
 | 全部实际左父图的非环边两两相交时的 Wilf 不等式，允许任意平方环；特别包含 \(\nu_f<2\) | [`parent-matching-theorem.md`](../work/parent-matching-theorem.md)、[`small-matching-budget.md`](../work/small-matching-budget.md)、[`triangle-parent-budget.md`](../work/triangle-parent-budget.md)；分支及汇总见 [`中央独审`](../work/review-small-matching-interface.md) |
 | 全部 \(n=\lvert L\rvert\le3\lceil c/m\rceil\) 的 Wilf 不等式，不要求生成元密度 | [`parent-matching-theorem.md`](../work/parent-matching-theorem.md) 的匹配推论；独立边界与模十三证明见 [`low-left-boundary.md`](../work/low-left-boundary.md)、[`review-low-left-boundary.md`](../work/review-low-left-boundary.md) |
 | 全部 \(e\ge m/3\) 的 Wilf 不等式，不限制 conductor 或 genus；另有实际左父图的分数匹配充分条件 | [`low-density-structure.md`](../work/low-density-structure.md)、[`review-low-density-structure.md`](../work/review-low-density-structure.md)；低密度下星、三角形及纯三次根的全部分支已支付 |
@@ -66,6 +69,111 @@ S_a=\langle3a+1,3a+2,\ldots,4a,12a+1,12a+2,12a+3\rangle,
 满足此联合证书而不满足所比较的任何一条原规则。这些节点在原剪枝树中确实可达。其全部后代恰有 8 个，定点遍历由访问 4 个节点减少为 1 个。对从根出发的 \(G=20\) 基准，两种规则都访问 1,405 个节点，未测到额外收益；不能将无限非冗余性误说成已测得大规模加速。
 
 ## 本批新增结论
+
+第十九批证明全部实际非环左父图无三角形的 Wilf 不等式，并给出任意多高纯轴的精确增量。另一条一般路线把实际 primitive 支持转换成左、右及非 Apéry 纤维的联合容量，改进了右 primitive 数的充分阈值。所有新增证明与复核均为纸面工作；一般 Wilf 猜想仍未解决。
+
+### 无三角形实际父图
+
+沿用实际左 Apéry 集 \(A=\operatorname{Ap}(S,m)\cap[1,c)\)。父图包含全部满足 \(u,v\in A\)、\(u+v\in A\) 的实际无序对，允许环与 composite 端点。新的结构定理是
+
+\[
+\boxed{G\text{ 的非环部分没有三角形}\quad\Longrightarrow\quad e|L|\ge c.}
+\]
+
+它不限制匹配数或平方环数。四类实际三角形证书分别排除 \(3a+b\)、\(2a+2b\)、三个不同 primitive 之和，以及 \(6a\) 的 Apéry 表达。因此混合表达至多三次，纯表达至多五次；左混合三次仍可以存在，不能沿用上一批的相交边禁则。
+
+高维由三次平方前驱和纯尾增量支付。四生成元的负影子基准只可能是完整二元四项层与双叶七项层。前者有尾时直接支付；无尾的最后形状只能有十四个点，但一个明确差集强迫十五个不同模标签。后者两叶之和必须不属于 Apéry 集，从而两个单位基点各提供至少二的容量，支付三单位影子不足。该手工证明不依赖旧十八类计算分类，还给出整个 \(e\ge4\) 无三角形区域的较强结论 \(C(B)\ge J'(B)\)。\(e\le3\) 使用此前独立代数证明。
+
+完整证明见 [无三角形汇总](../work/triangle-free-parent.md)、[次数与四生成元结构](../work/triangle-free-structure.md)，以及 [中央独立审查](../work/review-triangle-free-parent.md)。结构稿另保留中心、单叶与双叶尾链的窗口计数，作为不同机制的复核；它不是短几何主证明的必要步骤。
+
+条件确实允许无界普通匹配数。对任意整数 \(r\ge1\)，取 \(m=4r+4\)、\(P=\{m+2i:1\le i\le2r\}\) 与 \(S=\langle m,P\rangle\cup[3m,\infty)\)，其非零左 Apéry 集恰为 \(P\cup\{3m-2\}\)，父边条件为 \(i+j=2r+1\)，得到 \(r\) 条互不相交的边。这个例族只说明图条件的范围，不主张它避开所有其他充分条件。
+
+### 三次平方前驱与任意多纯尾
+
+保持全部 \(d=e-1\) 个 primitive 坐标，令 \(B_0=B_{\le3}\)，三次层及其二次前驱分别有 \(t,s\) 点。若三次层没有三个不同坐标的项，记平方前驱坐标数为 \(\ell\)，混合支持边中两端都有平方前驱的有 \(k_0\) 条、恰一端有的有 \(k_1\) 条。则
+
+\[
+s=\ell+k_0+k_1,\qquad t\le\ell+2k_0+k_1,
+\]
+
+\[
+C(B_0)-t\ge(e-3)(\ell+k_1)+(e-7)k_0+4\delta,
+\qquad \delta=\ell+2k_0+k_1-t\ge0.
+\]
+
+\(e\ge7\) 直接非负；\(e=6\) 用 \(\ell\le5,k_0\le2\ell\)；\(e=5\) 的无三角形支持用 \(k_0\le\ell\)。缺失平方从未被补齐，额外二次点及不参与三次层的单位轴均保留。详见 [三次前驱计数](../work/triangle-free-cubic.md)。
+
+若原 \(B\) 的所有次数至少四的点均为纯轴点，令高轴长度为 \(v_i\ge4\)，\(\ell_i\) 为全部二次混合邻居数，\(k_i\) 为三次 \(2e_i+e_j\) 邻居数。精确有
+
+\[
+C(B)-J'(B)=C(B_0)-t+\sum_i G_i,
+\]
+
+\[
+G_i=(v_i-3)\left[\frac{(d-2)v_i}{2}+d-1-\ell_i-k_i\right]\ge0
+\qquad(d\ge3).
+\]
+
+不同高轴的非零基点不交；混合二次、三次邻接造成的容量减少都已计入。四次、五次轴的增量分别至少为 \(d-3\)、\(3d-8\)，但一般式不限制尾长。详见 [多纯尾恒等式](../work/multi-tail-shadow.md) 与 [独立复核](../work/review-multi-tail-shadow.md)。
+
+两者结合得到更宽的 canonical 定理：**全部四次以上点为纯轴、没有平方自由三次点时，\(e\ge6\) 满足 Wilf；\(e=5\) 再要求三次混合支持图无三角形。** 这个条件不要求实际父图无三角形，也不限制纯尾长度。组合式可以用于 \(B_0\)，而 \(W=K-H\) 及完整模标签始终只在原 \(B\) 上使用；截断不自动成为新半群。
+
+### 全部实际支持的联合预算
+
+令 \(Z\) 为非零左 Apéry composite 集，\(h=|Z|\)，\(P_L^*\) 为除 \(m\) 外的左 primitive，\(R_P\) 为右 primitive 数。对每个 \(z\in Z\)，取全部实际支持
+
+\[
+\operatorname{Supp}(z)=\{a\in P_L^*:z-a\in S\},\qquad
+\theta_{b,z}=1-\frac1{|\operatorname{Supp}(z)\cup\{b\}|}.
+\]
+
+它合并全部实际表达中的 primitive 根，不能用一份 canonical 表达的支持代替。定义
+
+\[
+\mathcal B_{\rm supp}
+=\sum_{z\in Z}\sum_{b\in P_L^*}\theta_{b,z}
+\left\lceil\frac{2c-b-z}{m}\right\rceil.
+\]
+
+对 Apéry 和 \(b+z\)，其交换分量至少包含 \(\operatorname{Supp}(z)\cup\{b\}\) 对应的不同 PD 顶点；各顶点的 \(\theta\) 总和不超过分量森林秩。左纤维由额外父对和取整容量支付，右纤维保留至少除一对之外的容量，非 Apéry 纤维则全部保留，即使它没有交换边。因此
+
+\[
+E_{\rm par}+H_{\rm round}+\Omega\ge\mathcal B_{\rm supp},
+\]
+
+\[
+W\ge(R_P-h)N_P+(R_P+2)N_D-h+\mathcal B_{\rm supp}.
+\]
+
+这里 \(N_P\) 为除 \(m\) 外的左 primitive 总链权，\(N_D\) 为左 Apéry composite 总链权。进一步得到支持倒数充分条件
+
+\[
+\boxed{R_P\ge J_{\rm supp}:=\sum_{z\in Z}\frac1{|\operatorname{Supp}(z)|}
+\quad\Longrightarrow\quad W\ge(R_P+1)h\ge0.}
+\]
+
+因为 \(J_{\rm supp}\le h\)，该条件包含旧 \(R_P\ge h\)。固定半群 \(\langle16,33,36\rangle\cup[110,\infty)\) 有 \(R_P=6<h=7\)，而 \(J_{\rm supp}=11/2\)，明确区分两个阈值。完整一般证明、边界及固定例见 [联合支持容量](../work/mixed-exchange-capacity.md) 和 [独立审稿](../work/review-mixed-exchange-capacity.md)。
+
+### 非左森林与支持下界的限界
+
+对任意 \(t\ge4\)，设
+
+\[
+m=2t+1,\qquad a=m+1,\qquad b=m+2,\qquad d=tm-2,
+\qquad S_t=\langle m,a,b,d\rangle.
+\]
+
+该族确有四个左 primitive，\(R_P=0,c=tm,n=t^2+1\)，真实余量为 \(W=2t^2-t+4>0\)。保留全部左父项后的缺额为 \(\Delta=(t^2+3t-6)/2\)，而全部右与非 Apéry 交换森林总秩恰为一、最大权恰为 \(t\)。于是
+
+\[
+\Delta-t=\frac{(t+3)(t-2)}2>0.
+\]
+
+大量未用对位于非 Apéry 单点纤维，森林秩无法替代这些完整保留权。这个例族没有反驳原本同时保留非 Apéry 整池的森林不等式。
+
+新的联合支持和恰为 \(\mathcal B_{\rm supp}=17(t-2)(t-1)/6\)，给出 \(W\ge(t-2)(5t-29)/6\)，在 \(t\ge6\) 时有效。但 \(t=4,5\) 时，完整支持下界分别为 \(-3,-2\)，真实 \(W\) 分别为 \(32,49\)。因此“该支持下界普遍非负”已经被否定，不能继续列为待证结论；仍需补回未计的左、右或非 Apéry 容量。这些负值不是 Wilf 反例。
+
+## 第十八批结构结论
 
 第十八批证明全部实际非环左父边两两相交的 Wilf 不等式，去掉了此前低左元素数、分数匹配小于二及平方环数量的限制。它同时推出全部 \(n\le3q\)，并为已有的全部 \(e\ge m/3\) 定理提供另一条证明。canonical 最大次数至多三且三次层至多使用三个坐标的形状，也在全部嵌入维数下闭合。本批以纸面证明、不同机制的交叉核对与独立全文审查为依据，没有运行新的数学程序；一般 Wilf 猜想仍未解决。
 
@@ -1524,6 +1632,7 @@ W=\frac{2r^3+10r-3}{3}>0.
 | 默认初始量恒定族 | 仅 \(m=5,10\)，全部有限分解、低点后继、最大模数窗口及后缀成员表；单次主体 0.000533 CPU 秒，设两秒 CPU 硬限 | 初始量一般非负、辅助负值是默认反例，或两例覆盖所有排序 |
 | 三分之一密度、方形全部稠密层、末端图预算与循环变分式 | 四篇完整纸面证明及独立全文审查，数学程序零次 | \(e<m/3\)、其他内部形状、一般 \(L_0\ge5\) 或两个循环最大值已统一支付 |
 | 第十八批相交左父边、任意星形、三方向三次层与低左元素数 | 全部新增定理及独立审查均为纸面工作，数学程序零次；低维三次端点沿用既有完整分类 | 含两条不交非环父边的一般图已经支付，或本批重新运行了旧形状分类 |
+| 第十九批无三角形实际父图、多纯尾与联合支持容量 | 全部新定理、实际无限族及独审均为纸面工作，数学程序零次；四生成元无三角形分支由手工分类与十五点差集闭合 | 一般父图、混合高次层或完整支持下界已普遍非负，或负下界代表 Wilf 反例 |
 
 涉及计算的正式结果附脚本、命令与机器可读输出；纯纸面定理不虚构计算记录。两种覆盖边界搜索合计约 6 秒，截断反例发现约 0.012 秒。关键证书以精确整数、独立加法闭包或有理计算复核；一轮暴露点搜索使用 SciPy 线性规划作为筛选工具，不作为证明。没有重跑输入论文需要大规模集群的范围。证明复核采用独立推导和不同算法；本轮未做 Lean 形式化。
 
@@ -1531,7 +1640,9 @@ W=\frac{2r^3+10r-3}{3}>0.
 
 最有信息增益的问题仍是半群结构如何强制 \(K\ge H\)。相关分解把问题定位为高次移位误差之和如何受几何层数、未用正进位位置和负进位共同控制；\(C\ge J\) 与 \(C\ge J'\) 均已否定，不再要求普遍逐项支付。次数至多二、以及 \(d\le3\) 的三次形状已完整覆盖；后续几何反例搜索至少同时满足未覆盖次数与维数、\(C\ge2\) 和 \(R_{\min}+m(C+1)\le Q\)。现有 48 秒启发式搜索没有满足该筛选的样本，不构成证明。
 
-第十八批已覆盖全部非环实际左父边两两相交的图，允许任意平方环，也已证明全部 \(n\le3q\)。结合此前全部 \(e\ge m/3\)、多轴纯幂链与 \(R_P\ge h\) 的定理，一般剩余区域必须有两条不交非环父边，并满足 \(R_P<h\)、\(m>e(1+\nu_f)\)、\(e<m/3\)、\(n>3q\)。应把实际父图、共同 canonical 高次层、按和值分组的未用容量及交换森林结合起来，研究这些已经出现两个不交父对的结构；不再把星形或三角形作为未决瓶颈。canonical 最大次数至多三且三次层至多三个方向时已完整支付；保持最大次数前提的更一般形状也先检查 \((e+1)|\partial F|\ge4|F|\)。普通余量仍不能替代附加 PF 树误差。
+第十九批已覆盖全部无三角形的实际非环父图；此前相交边定理和全部 \(e\ge m/3\)、\(n\le3q\) 仍有效。支持倒数又把 \(R_P\ge h\) 改进为 \(R_P\ge J_{\rm supp}\)。因此一个可能反例的实际父图必须既含三角形，又有两条不相交非环边，同时满足 \(R_P<J_{\rm supp}\)、\(m>e(1+\nu_f)\)、\(e<m/3\)、\(n>3q\)。应研究这些剩余图如何强制更多未用和值容量与更精确的实际支持分配。完整支持下界已在真实 \(t=4,5\) 端点为负，不能再尝试证明该原式普遍非负；纯非左森林也无法替代非 Apéry 整池。
+
+canonical 路线现有任意多个纯高轴的稳定增量，以及无平方自由三次层的明确充分条件；下一步应处理仍有混合四次及更高点的形状，或带平方自由三次的未付基底。截断只能沿用纯组合界，不能给它自动更换模数。普通 Wilf 容量也仍不等于附加 PF 树误差的预算。
 
 精确方形内部集的整个 \(m<5d\) 已闭合，运输应转向其他内部形状或更宽基数。两坐标支撑的 \(L_0\le4\) 也已支付；一般 \(L_0\ge5\) 仍需未用根与负纤维控制两层亏损，真正的指定证书失败必须具有 \(H>0\)。
 
