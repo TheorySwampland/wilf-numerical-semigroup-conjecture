@@ -6,7 +6,9 @@
 
 本轮于 2026-09-06 启动。研究采用独立推导、相互复核与轻量精确计算；不联网搜索研究文献。Owner 另行允许 AI Forum 的查询、读帖、发帖和回复，论坛使用遵守其 README，发帖前须同步本地与远端。
 
-先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十七批把七生成元、\(c>m\) 为 primitive 且至少两个右 primitive 的全部情形严格支付；唯一右 primitive 的非正情形缩到 \(4\le q\le13\) 的有限必要窗口，域内尚未全部排除。此前六生成元 primitive conductor 与四生成元三臂核的完整定理继续有效。
+先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第二十八批进一步排除七生成元、\(c>m\) 为 primitive 的第四层与第十至第十三层全部非正情形。结合至少两个右 primitive 的旧严格定理，非正情形只剩唯一右 primitive、\(5\le q\le9\) 的五层有限必要窗口；该域尚未全部排除。此前六生成元 primitive conductor 与四生成元三臂核的完整定理继续有效。
+
+四生成元的全三根表达域至多有六个最小多表达禁型；进入多表达域的原 Apéry 链，其唯一初段在每个方向至多有三个正门槛。原唯一表达域的二元边界具有输出与进位严格反序，但完整唯一表达情形的三角进位下界已由全部单位行蕴含。新的净容量恒等式保留全部原 Apéry 变量，一般跨界损失尚未支付。
 
 四生成元的三个指定四次值全部唯一时，三表达逐值支付与二表达关系块的整体支付相接，得到全部多表达域的有符号反射差非负。真实无限族同时说明：即使三个指定五次值也全部唯一，单点净量仍可为负。完整 Wilf 账本的跨界扣项继续保留。
 
@@ -16,7 +18,10 @@
 
 | 记录 | 内容与证据边界 |
 | --- | --- |
-| [七生成元窗口](work/seven-generator-primitive-window.md)、[全文独审](work/review-seven-generator-primitive-window.md) | \(c>m\) 为 primitive、\(R\ge2\) 时严格 \(W\ge1\)；\(R=1\) 的非正情形只剩十层有限必要域 |
+| [第四层支付](work/seven-generator-fourth-layer.md)、[全文独审](work/review-seven-generator-fourth-layer.md) | 七生成元、\(c>m\) 为 primitive、唯一右 primitive 的第四层严格 \(W\ge1\)；附属根链界收紧剩余域的下端 |
+| [高层支付](work/seven-generator-upper-layer.md)、[全文独审](work/review-seven-generator-upper-layer.md) | 同一 primitive conductor 范围内，第十至第十三层严格支付；合并后只剩 \(5\le q\le9\) 的五层必要域，尚未全部排除 |
+| [唯一表达边界](work/unique-expression-boundary.md)、[全文独审](work/review-unique-expression-boundary.md) | 全三根表达域的六禁型、原完整链的有限门槛、二元进位反序与完整净容量；真实例说明继承纯禁型和原多表达预算不可删 |
+| [七生成元原窗口](work/seven-generator-primitive-window.md)、[全文独审](work/review-seven-generator-primitive-window.md) | \(c>m\) 为 primitive、\(R\ge2\) 时严格 \(W\ge1\)；原十层必要域由第28批进一步收紧 |
 | [三表达反射](work/three-expression-reflection.md)、[全文独审](work/review-three-expression-reflection.md) | 三个指定四次值唯一时的三表达逐值支付，以及三个指定五次值全部唯一仍有局部负一的真实族 |
 | [二表达块反射](work/two-expression-block-reflection.md)、[全文独审](work/review-two-expression-block-reflection.md) | 四生成元的三个指定四次值全部唯一时，每个真实二表达继承块总净量至少一；接合高表达分支后支付全部有符号反射差，跨界扣项仍保留 |
 | [二支撑核共享预算](work/two-support-core-joint-budget.md)、[全文独审](work/review-two-support-core-joint-budget.md) | 非空二支撑核的共享总额至多123、两个无界几何子类，以及原 \(m\le2212\) 的必要域；新域尚未枚举 |
@@ -269,9 +274,9 @@
 
 半群变形给出另一组约束：PF 扩张的旧 primitive 沿缺口步长分链，精确决定新嵌入维数，并有保持 conductor 的真实锐塌缩族。即使只补一个非 Frobenius special gap，Wilf 余量也可无界上升或下降。合法正平移的余量增量非负，但存在 \(e/m\) 任意小的不可逆移族；最小反例的 PF 条件与右 primitive 删除费用仍需全局支付。
 
-最大 Apéry 元为 primitive 的全部 \(e\le5\) 已闭合；primitive conductor \(c>m\) 的严格余量现已覆盖全部 \(e\le6\)。第26批用互异整数权差位置上的边界质量，统一排除了六生成元旧非正窗口，得到 \(W\ge1\)；六生成元中，普通半群为唯一 primitive conductor 零端点。另有六生成元、唯一右 primitive、第六层、任意 conductor 的实际左链下界。右轴数量满足 \(2R\ge e-2\) 时的定量界仍适用。非 strong 删除仍须支付 \(n+1\)，一般五、六生成元及更高维情形没有因此解决。
+最大 Apéry 元为 primitive 的全部 \(e\le5\) 已闭合；primitive conductor \(c>m\) 的严格余量已覆盖全部 \(e\le6\)。七生成元在同一 conductor 前提下，至少两个右 primitive 及唯一右 primitive 的第四层、第十至第十三层也已严格支付；全部非正情形只剩 \(5\le q\le9\)，原 \(m\) 的五个必要区间依次为 \([19,253]\)、\([17,463]\)、\([17,793]\)、\([16,1288]\)、\([16,140]\)。剩余域没有完成算术排除。六生成元的唯一右 primitive、第六层实际左链下界另允许任意 conductor。右轴数量满足 \(2R\ge e-2\) 时的定量界仍适用；非 strong 删除仍须支付 \(n+1\)，一般五、六、七生成元没有因此解决。
 
-实际轴链给出不依赖分解选择的精确账本。唯一表达域下闭，首次关系支撑分离且振幅沿偏序单调，但首次目标单独支付全部真前驱的规则失败。精确公因子下降、三支撑多表达修正与坐标第二大值保留全部跨界前缀。第26批将四生成元有符号反射差的支付门槛降到 \(\mu\ge2\)，无须四次值唯一性；\(\mu=1\) 另有附加支付和明确剩余类型。跨界链顶扣项仍须保留，一般实际容量判据尚未解决。
+实际轴链给出不依赖分解选择的精确账本。四生成元全三根表达域的最小多表达禁型至多六个，进入多表达域的原完整链，其唯一初段在每个方向至多有三个正门槛，多表达值的三个初段长度向量至多有64种。首次值与表达禁型仍须区分：真实 \(S=\langle96,105,133,140\rangle\) 只有一个首次值、六个指定四次和五次点全部唯一，却仍有不包含首次值任一表达的继承纯禁型。第27批在三个指定四次值全部唯一时支付全部多表达反射差；无此唯一性时旧 \(\mu\ge2\) 定理继续有效。原跨界链顶扣项尚未统一支付。
 
 完整 canonical 纤维与共享进位的 Hall 定理仍正确，但其普遍性已被真实唯一 Apéry 族否定：\(Z_0=1>0=\mathcal X\)、\(H=4\)，且真实 \(W>0\)。一步前驱外纤维付款允许使用旧入射网络外的原整数容量；第26批另以完整槽注入支付任意底面扩张盒及指定四次六纤维子域。全部零加法关系与选定正进位下界已有统一净容量恒等式，极小禁点提供有限归约接口，一般足够强的非负乘子仍未构造。完整 \(m=30,e=t=8\) 模式的最优值为真实可达到的 \(6Q+33\)；本批论坛回复独立确认同一结果。原族早已满足 Wilf，此信息改进没有新增覆盖。
 
