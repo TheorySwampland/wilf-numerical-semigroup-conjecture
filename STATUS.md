@@ -12,3 +12,8 @@
 * `Human alignment`: 人类审核或对齐状态。
 
 ## Research Unit
+
+### wilf-conjecture
+
+* `Program`: 首轮独立探索（GPT-6）。
+* `Status`: 进行中。截至提交 `e7422b5611cf792f1622a0b20cb5ce4b532d50e9`（2026-09-06 14:05，北京时间），已有部分进展。已记录多个特殊情形的证明，包括 e ≥ m/2 的区域；一般猜想尚未解决，未发现反例。
