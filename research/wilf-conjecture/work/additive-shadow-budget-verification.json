@@ -1,0 +1,281 @@
+{
+  "status": "PASS",
+  "scope": "three predeclared examples only; no search and no factorization degree cutoff",
+  "cpu_limit_seconds": 10.0,
+  "elapsed_cpu_seconds": 0.00029100000000000306,
+  "source_sha256": "7161605602d7d086f552423eb47d1d6cf4c4a0a98fcef2e477c6b72fa9f2a296",
+  "source_hash_note": "The recorded verification was run once on source_sha256. Afterwards only the three-line pre-import guard 'if not __debug__:\\n    raise SystemExit(\"Assertions are required; do not run with -O.\")\\n\\n' was inserted after the future import. Removing exactly that guard from the current source restores source_sha256. No mathematical verification was rerun.",
+  "current_source_sha256": "e40433ac3107443d6454e0fc4aa389034c2e7c8edbf69195f05a967b2ce19047",
+  "case_count": 3,
+  "case": [
+    {
+      "name": "chain_h3_nonpair_right_power",
+      "minimal_generators": [
+        9,
+        10,
+        42,
+        53
+      ],
+      "m": 9,
+      "c": 45,
+      "e": 4,
+      "n": 16,
+      "W": 19,
+      "q": 5,
+      "rho": 0,
+      "p": 3,
+      "h": 3,
+      "R_P": 1,
+      "D": 8,
+      "N_P": 5,
+      "N_D": 6,
+      "apery_by_residue": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        42,
+        52,
+        53
+      ],
+      "left_primitive": [
+        9,
+        10,
+        42
+      ],
+      "left_apery_composite": [
+        20,
+        30,
+        40
+      ],
+      "left_chain_length": {
+        "10": 4,
+        "20": 3,
+        "30": 2,
+        "40": 1,
+        "42": 1
+      },
+      "right_apery_composite": [
+        50,
+        52
+      ],
+      "right_apery_factorization": {
+        "50": [
+          [
+            10,
+            10,
+            10,
+            10,
+            10
+          ]
+        ],
+        "52": [
+          [
+            10,
+            42
+          ]
+        ]
+      },
+      "double_gap_count": 13,
+      "power_chain_budget": {
+        "a": 10,
+        "K": 1,
+        "epsilon": 1,
+        "selected_pair": [
+          {
+            "value": 52,
+            "pair": [
+              10,
+              42
+            ]
+          }
+        ],
+        "all_pair_weight": 15,
+        "chosen_pair_weight": 5,
+        "tail_count": 0,
+        "raw_lower_bound": 17,
+        "four_chain_lower_bound": 12,
+        "final_lower_bound": 0
+      }
+    },
+    {
+      "name": "chain_h3_all_right_composites_have_pairs",
+      "minimal_generators": [
+        9,
+        10,
+        41,
+        52,
+        53
+      ],
+      "m": 9,
+      "c": 45,
+      "e": 5,
+      "n": 16,
+      "W": 35,
+      "q": 5,
+      "rho": 0,
+      "p": 3,
+      "h": 3,
+      "R_P": 2,
+      "D": 7,
+      "N_P": 5,
+      "N_D": 6,
+      "apery_by_residue": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        41,
+        51,
+        52,
+        53
+      ],
+      "left_primitive": [
+        9,
+        10,
+        41
+      ],
+      "left_apery_composite": [
+        20,
+        30,
+        40
+      ],
+      "left_chain_length": {
+        "10": 4,
+        "20": 3,
+        "30": 2,
+        "40": 1,
+        "41": 1
+      },
+      "right_apery_composite": [
+        51
+      ],
+      "right_apery_factorization": {
+        "51": [
+          [
+            10,
+            41
+          ]
+        ]
+      },
+      "double_gap_count": 13,
+      "power_chain_budget": {
+        "a": 10,
+        "K": 1,
+        "epsilon": 0,
+        "selected_pair": [
+          {
+            "value": 51,
+            "pair": [
+              10,
+              41
+            ]
+          }
+        ],
+        "all_pair_weight": 15,
+        "chosen_pair_weight": 5,
+        "tail_count": 0,
+        "raw_lower_bound": 33,
+        "four_chain_lower_bound": 17,
+        "final_lower_bound": 11
+      }
+    },
+    {
+      "name": "outside_chain_two_triples_same_value",
+      "minimal_generators": [
+        11,
+        12,
+        15,
+        18,
+        32
+      ],
+      "m": 11,
+      "c": 32,
+      "e": 5,
+      "n": 12,
+      "W": 28,
+      "q": 3,
+      "rho": 1,
+      "p": 4,
+      "h": 3,
+      "R_P": 1,
+      "D": 10,
+      "N_P": 6,
+      "N_D": 3,
+      "apery_by_residue": [
+        0,
+        12,
+        24,
+        36,
+        15,
+        27,
+        39,
+        18,
+        30,
+        42,
+        32
+      ],
+      "left_primitive": [
+        11,
+        12,
+        15,
+        18
+      ],
+      "left_apery_composite": [
+        24,
+        27,
+        30
+      ],
+      "left_chain_length": {
+        "12": 2,
+        "15": 2,
+        "18": 2,
+        "24": 1,
+        "27": 1,
+        "30": 1
+      },
+      "right_apery_composite": [
+        36,
+        39,
+        42
+      ],
+      "right_apery_factorization": {
+        "36": [
+          [
+            12,
+            12,
+            12
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "39": [
+          [
+            12,
+            12,
+            15
+          ]
+        ],
+        "42": [
+          [
+            12,
+            12,
+            18
+          ],
+          [
+            12,
+            15,
+            15
+          ]
+        ]
+      },
+      "double_gap_count": 8,
+      "scope": "outside theorem: actual left composites are not one primitive's multiples"
+    }
+  ]
+}

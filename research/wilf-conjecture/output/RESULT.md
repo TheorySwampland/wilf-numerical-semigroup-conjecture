@@ -14,6 +14,8 @@
 | \(c\le2m\) 的 Wilf 不等式及该范围全部等号情形 | [`counting-route.md`](../work/counting-route.md)，[`review-counting.md`](../work/review-counting.md) |
 | \(2m<c\le3m\)、\(\lvert S\cap[m,2m)\rvert\le2\) 的 Wilf 不等式 | 同上，含小参数的解析处理 |
 | conductor 以下至多两个可分解的非零 multiplicity Apéry 元素时的 Wilf 不等式；另有至多两个左 primitive 的直接列配对证明 | [`additive-two-composite.md`](../work/additive-two-composite.md)、[`review-additive-two-composite.md`](../work/review-additive-two-composite.md)；端点证明见 [`additive-cover-budget.md`](../work/additive-cover-budget.md)，均不限制 conductor 层数 |
+| 全部非零左 Apéry 分解值属于同一个 primitive 倍数链时的 Wilf 不等式，链长无上界 | [`additive-shadow-budget.md`](../work/additive-shadow-budget.md)、[`review-additive-shadow-budget.md`](../work/review-additive-shadow-budget.md)；含固定四生成元、一个右 primitive 的无界链族 |
+| 全部左父对的精确容量式；右 primitive 数至少为左 Apéry 分解值数，以及 \(e\ge m/2\) 两个充分区域 | [`left-parent-budget.md`](../work/left-parent-budget.md)、[`review-left-parent-budget.md`](../work/review-left-parent-budget.md)；密度推论明确依赖已有至多一个左分解值定理 |
 | 极大缺口的精确覆盖公式、树交集和重数配对充分条件 | [`gap-cover.md`](../work/gap-cover.md)，[`review-gap-cover.md`](../work/review-gap-cover.md) |
 | 二维、坐标轴并、任意维方盒、完整子群柱体扩张的模端点下界 | [`modular-proof.md`](../work/modular-proof.md) |
 | 最大总次数至多二的全轴循环代表集，对全部目标均有 \(R\ge Q\)；真实 Apéry 应用满足 Wilf | [`quadratic-apery.md`](../work/quadratic-apery.md)，[`review-quadratic-apery.md`](../work/review-quadratic-apery.md) |
@@ -30,10 +32,14 @@
 | 最大模数的精确层分解及任意维混合进位族；逐层非负与独立分解松弛的无界失败 | [`max-modulus-structure.md`](../work/max-modulus-structure.md)、[`factorization-coherence.md`](../work/factorization-coherence.md)、[`review-factorization-coherence.md`](../work/review-factorization-coherence.md) |
 | 跨方向祖先槽运输的精确 Hall 缺额式与单顶点容量限制 | [`carry-transport.md`](../work/carry-transport.md)；全部下闭子域的统一预算仍未证明 |
 | 饱和内部链及方形内部集的指定边界扩展，均有全目标、全次序的完整运输与真实 Apéry Wilf 推论 | [`dense-transport.md`](../work/dense-transport.md)、[`dense-boundary.md`](../work/dense-boundary.md)、[`review-dense-boundary.md`](../work/review-dense-boundary.md)；扩展须保持内部集及明确新增点条件 |
+| 精确方形内部集在 \(4d\le m\le5d-3\) 下的任意新增点，全部目标与次序均完整运输 | [`dense-extension.md`](../work/dense-extension.md)、[`review-dense-extension.md`](../work/review-dense-extension.md)；高次源点统一支付，两个临界低次结构另行修复 |
 | 两坐标支撑形状的单位通道充分条件；全部森林、共同轴及指定最大度支撑图在任意次序下完整运输 | [`common-axis-order.md`](../work/common-axis-order.md)、[`review-common-axis-order.md`](../work/review-common-axis-order.md)；要求 \(d\ge3\)，图条件不足不代表运输失败 |
+| 任意 \(d\ge3\) 的两坐标支撑，高源层全部支付，剩余需求约化为两个源高度的图匹配亏损 | [`graph-layer-transport.md`](../work/graph-layer-transport.md)、[`review-graph-layer-transport.md`](../work/review-graph-layer-transport.md)；给出可核验充分条件，未证明所有支撑图自动通过 |
 | 二十三维平方自由三次球的非循环反例及全部循环标签的八阶矩排除 | [`cubic-shadow.md`](../work/cubic-shadow.md)、[`review-cubic-shadow.md`](../work/review-cubic-shadow.md)；不否定循环候选或 Wilf |
 | 完整循环平方自由三次球必须 \(d\le43\)，并排除全部 \(v_2(d^2-d+6)\ge9\) 的维数 | [`cyclic-depth.md`](../work/cyclic-depth.md)、[`review-cyclic-depth.md`](../work/review-cyclic-depth.md)；覆盖奇偶维数，限于指定完整形状 |
 | 保留全部平方自由二次点的循环三次形状，缺失三次点有二次数量级必要下界；另有十五轴及稀疏三次影子的 Wilf 充分区域 | [`cyclic-stability.md`](../work/cyclic-stability.md)、[`review-cyclic-stability.md`](../work/review-cyclic-stability.md)；必要缺点界本身不保证几何支付 |
+| 正三次误差的两种目标切分类型、负二次进位与几何影子的联合支付准则 | [`cyclic-shadow-stability.md`](../work/cyclic-shadow-stability.md)、[`review-cyclic-shadow-stability.md`](../work/review-cyclic-shadow-stability.md)；含实际目标的十七与十四轴条件，不是一般三十一轴定理 |
+| 默认升序的稳定 gcd 矩形与非负周期通量；二倍缩放加大奇数生成元的精确默认缺额 | [`ascending-renewal.md`](../work/ascending-renewal.md)、[`review-ascending-renewal.md`](../work/review-ascending-renewal.md)；对称基础半群的整个允许参数族通过，一般初始通量条件未决 |
 | 四生成元共振无限族的 Wilf 证明、旧权预算无界损失、五生成元交理想极小基数无界性及完整树目标公式 | [`cover-loss.md`](../work/cover-loss.md)；[`local-cover-boundary.md`](../work/local-cover-boundary.md)、[`review-local-cover-boundary.md`](../work/review-local-cover-boundary.md) 独立区分默认选树与完整优化 |
 
 联合证书的具体形式为：给定半群 \(S\) 和 genus 上限 \(G\ge g(S)\)，令
@@ -52,6 +58,181 @@ S_a=\langle3a+1,3a+2,\ldots,4a,12a+1,12a+2,12a+3\rangle,
 满足此联合证书而不满足所比较的任何一条原规则。这些节点在原剪枝树中确实可达。其全部后代恰有 8 个，定点遍历由访问 4 个节点减少为 1 个。对从根出发的 \(G=20\) 基准，两种规则都访问 1,405 个节点，未测到额外收益；不能将无限非冗余性误说成已测得大规模加速。
 
 ## 本批新增结论
+
+第十六批从逐个分类左分解值转向可处理任意数量的加法容量，证明单一 primitive 倍数链与全部左父对的充分条件，并导出 \(e\ge m/2\) 的全 conductor 结论。运输把高次源点统一支付，将部分剩余问题压缩到低次源点或两个源高度；循环与默认升序路线分别得到正三次误差的目标结构、稳定尾部通量的非负周期式。这些是有完整证明的部分进展，一般 Wilf 猜想仍未解决。
+
+### 任意长的单一 primitive 倍数链
+
+令 \(P\) 为最小生成元集，\(Z=(\operatorname{Ap}(S,m)\cap[1,c))\setminus P\)、\(h=|Z|\)。若存在非 multiplicity primitive \(a\) 使
+
+\[
+\boxed{Z\subseteq\{2a,3a,4a,\ldots\},}
+\]
+
+则 \(W=e|L|-c\ge0\)，不限制 conductor、\(h\) 或其他左 primitive 的数量。非空时，Apéry 因子闭性强制 \(Z=\{2a,\ldots,(h+1)a\}\)；任何右 Apéry 的至少三项 primitive 表示都只能对应实际值 \((h+2)a\)。该值若另有二项表示，优先计入无序 primitive 对，只有没有二项表示时才计额外需求 \(\varepsilon=1\)。
+
+在 \(c>m\) 时，记 \(p\) 为包含 \(m\) 的左 primitive 数、\(R_P\) 为右窗口 primitive 数、\(q=\lceil c/m\rceil\)。非零左 Apéry 基点的链长为 \(\lambda(x)=\lceil(c-x)/m\rceil\)，primitive 与分解基点的链长总和分别为 \(N_P,N_D\)，\(N=N_P+N_D=|L|-q\)。从右窗口无序对容量中保留 \(\{a,a\}\)，得到
+
+\[
+\boxed{W\ge R_PN+pN_D+2\lambda(a)-q(h+\varepsilon).}
+\]
+
+当 \(h\ge2,e\ge4\) 时，前两项至少为 \(eN_D\ge4N_D\)。写 \(a=Km+r\)、\(K\ge1,\ 0<r<m\)。若 \(\varepsilon=1\)，整条链给出 \(W\ge h(h+1)(K-1)\ge0\)；若 \(\varepsilon=0\)，令 \(u=\lambda((h+1)a)\ge1\)，则 \(W\ge(3h+2)u+h(h-1)(K-1)>0\)。其余端点使用已有 \(h\le1\)、\(e\le3\) 的独立证明；普通半群与 \(\mathbb N\) 单独处理。
+
+显式族取 \(m=h+6\)、\(c=(h+2)m\)，
+
+\[
+S_h=\langle m,m+1,c-3,c+m-1\rangle\qquad(h\ge1).
+\]
+
+完整 Apéry 证明给出 \(e=4,p=3,R_P=1\)、上述恰有 \(h\) 个左分解值，以及 \(W=h^2+2h+4\)。因此该定理确实允许 \(R_P<h\) 和无界链长。全部推导与独立审核见 [additive-shadow-budget.md](../work/additive-shadow-budget.md)、[review-additive-shadow-budget.md](../work/review-additive-shadow-budget.md)。条件限制的是实际和值，不能用一份选定分解替代；普通 Wilf 余量通过也不等于附加 PF 树误差已支付。
+
+### 全部左父对与密度桥梁
+
+本节仍设 \(c>m\)，沿用上述 \(p,h,R_P,N_P,N_D,q\)，但不要求倍数链。允许对包含非零左 Apéry primitive 的无序对，以及一个此类 primitive 与一个左 Apéry 分解值的对。将每个左分解值 \(z\) 的全部合法父对都保留，记其总链权为 \(Q_L\)、父对数为 \(r_z\ge1\)。这些对与任何右值选择不交。
+
+记 \(U\) 为全部未用对权、\(V\) 为所选右对超过 \(q\) 的总超额、\(b\le\rho=qm-c\) 为少一异常数，并定义
+
+\[
+E_{\rm par}=\sum_{z\in Z}(r_z-1)(q+\lambda(z)-1),
+\qquad
+H_{\rm round}=\sum_{u+v=z\in Z}
+\bigl(\lambda(u)+\lambda(v)-q-\lambda(z)+1\bigr),
+\]
+
+其中第二个求和遍历全部允许左父对。括号中的取整补偿属于 \(\{0,1,2\}\)，故这两项非负。精确余量成为
+
+\[
+\boxed{
+\begin{aligned}
+W={}&(R_P-h)N_P+(R_P+2)N_D-h+E_{\rm par}+H_{\rm round}\\
+&+(U-Q_L)+V+(\rho-b).
+\end{aligned}}
+\]
+
+最后三项也非负。由 \(N_D\ge h\) 得到
+
+\[
+\boxed{R_P\ge h\quad\Longrightarrow\quad W\ge(R_P+1)h\ge0,}
+\]
+
+其前提在本节范围内等价于 \(e\ge|\operatorname{Ap}(S,m)\cap L|\)。更一般的充分条件为 \(R_PN+2N_D\ge h(N_P+1)\)，多重父对和取整补偿还可进一步补足缺额。
+
+另有独立的实际加法限制
+
+\[
+\boxed{h\ge2\quad\Longrightarrow\quad |L|\ge2q+1.}
+\]
+
+若 \(N\le q\)，任何左分解值都不能有不相等的正端点，否则三个不同基点的链长已经超过 \(q\)。它只能是 primitive 的平方；两个不同平方连同两个根又迫使 \(N>q\)，矛盾。结合已有 \(h\le1\) 定理，推出
+
+\[
+\boxed{e\ge m/2\quad\Longrightarrow\quad e|L|\ge c.}
+\]
+
+当 \(h\ge2\) 时还有 \(W\ge(2e-m)q+e+\rho>0\)。全部左父对自身仍非一般证明：旧例 \(\langle7,8,13,19\rangle\) 的父对粗下界仍为 \(-6\)，其余未用权才补回实际 \(W=26\)。见 [left-parent-budget.md](../work/left-parent-budget.md)、[review-left-parent-budget.md](../work/review-left-parent-budget.md)。
+
+### 方形内部集的任意新增点
+
+设 \(B\subseteq\mathbb N^d\) 有限下闭、含全部单位向量，其线性标签双射到 \(\mathbb Z/m\mathbb Z\)、\(m=|B|\)。取两个不同坐标的单位向量 \(x,y\)，要求完全内部集恰为 \(I=\{0,x,y,x+y\}\)，令 \(B_0=I+\{0,e_1,\ldots,e_d\}\)、\(k=|B\setminus B_0|=m-4d\)。新增点可具有任意次数。
+
+对任意次数至少三的真实源点 \(q\)，不重叠的新增盒面计数给出
+
+\[
+b_B(q)-s_B(q)\ge d-k-1\quad(k<d),
+\]
+
+其中 \(s_B(q)\) 是现存后继方向数。这使全部高次源点可以同时在自身第一层支付。低次源点则通过 \(2x\to x+z\)、\(2y\to y+z\) 的支付基点转移，以及外轴单位点的第一、第二层分离，共用一次二次根池。核心源点有一对按坐标次序互斥的正原子；容量不足时，整个新增集被强制为核心轴分支及至多一个新增点，可另用纯轴源根和至多一个混合根完整支付。另一种临界混合结构只差一个槽，将指定原子移到 \(2z\) 基点即可补足。
+
+已经独立证明的范围为
+
+\[
+\boxed{4d\le m\le5d-3\quad\Longrightarrow\quad\Delta\le L_0}
+\]
+
+对全部目标和次序成立。真实 multiplicity Apéry 应用再由 \(W=K-H\)、\(K\ge C\ge F\ge H\) 得 Wilf。范围包含精确方形内部集这一前提，不能只将基数条件改写成所有 \(e,m\) 的结论。方形分支的 \(m<5d\) 范围仍有 \(m=5d-2,5d-1\) 两层的一般形状未解决；轴分支的一次扩张还单独覆盖其中部分形状。见 [dense-extension.md](../work/dense-extension.md)、[review-dense-extension.md](../work/review-dense-extension.md)。
+
+### 两个源高度的匹配亏损
+
+另设 \(d\ge3\)，循环线性下闭横截面 \(B\) 含全部单位向量，且每点至多支撑两个坐标；本节不要求方形内部集或 \(m<5d\)。纯轴跨色正原子写成 \(ae_j\to Le_i+ae_j\)、\(i\prec j\)。其顶点标签大于 \(r\) 时，该标签可补入旧根类：顶点在较早方向已经纤维极大，不能同时是旧混合根源，所以全部新旧根仍共同互异。记总根数为 \(\rho_*\le L_0\)。
+
+剩余这类原子的顶点标签至多为 \(r\)。若 \(a\ge3\)，在混合基点 \(e_i+e_j\) 使用第 \(a-1\) 层，即可支付全部高源层；它们与原有混合源的第一层分离。只剩 \(a=1,2\)，每条支撑边每层至多一个原子。令 \(E_h\) 为高度 \(h\) 的活跃边，\(b_v=d-1-\deg_G(v)+2\mathbf1_{\{2e_v\notin B\}}\)，并记
+
+\[
+\delta_h=\max_{U\subseteq V(G)}
+\left(|E_h(U)|-\sum_{v\in U}b_v\right),\qquad h=1,2.
+\]
+
+这正是活跃边到端点单位通道的匹配未付数。两层可以使用同一通道的不同层，故
+
+\[
+\boxed{\Delta\le\rho_*+\delta_1+\delta_2.}
+\]
+
+因此 \(\rho_*+\delta_1+\delta_2\le L_0+N_\Psi\) 足以保证完整运输；更粗的无条件界为 \(\Delta\le L_0+2|E(G)|\)。这不是整个运输亏损的精确公式，也没有证明上述充分条件普遍成立。
+
+真实形状 \(\langle13,14,16,22\rangle\) 在非实际目标 \(r=1\) 上，完整支撑图的旧 Hall 条件失败，但新证书给出 \(\rho_*=4,\delta_1=\delta_2=0\)。独立账本为 \(P=5,N_\Psi=2,H=-8\)，实际最大目标则为 \(8\)；该例不作为正 \(H\) 障碍已闭合的证据。见 [graph-layer-transport.md](../work/graph-layer-transport.md)、[review-graph-layer-transport.md](../work/review-graph-layer-transport.md)。
+
+### 正三次误差的目标切分
+
+本节仍限制为保留全部平方自由次数至多二的点，再保留部分平方自由三次点的同阶循环横截面，\(d\ge2\)。固定规范目标 \(r\)，将规范轴标签分为 \(u_i\le r\) 与 \(u_i>r\) 两组。正的三次剩余误差 \(\delta=1\) 只能全部位于同一组；低标签型强迫三个二次面进位都为负，高标签型则强迫三个二次面均为上零进位。
+
+对二次面 \(a\)，令 \(c_a\) 为全部保留三次点的共度，\(q_a^+\) 为其中 \(\delta=1\) 的共度，\(\nu_a\) 为该二次面进位为负的指示，\(v\) 为参与三次点的轴数。记
+
+\[
+\beta_a=(d+2-c_a)\mathbf1_{\{c_a>0\}}+\nu_a.
+\]
+
+正需求按三个面分配，负二次进位与同面几何容量合并，得到
+
+\[
+\boxed{C-H\ge2d+2v+\sum_a\left(\beta_a-\frac{q_a^+}{3}\right).}
+\]
+
+所以每个面满足 \(q_a^+\le3\beta_a\) 时，实际 Apéry 应用有 \(W\ge2d+2v>0\)。允许少数面超载时，\(\frac13\sum_a[q_a^+-3\beta_a]_+\le2d+2v\) 仍足够证明 Wilf。这里 \(q_a^+\) 只计保留点，不计缺失点。
+
+若实际目标下低标签轴数 \(\ell\le17\)、高标签轴数 \(h\le14\)，则上述逐面准则自动满足。它允许检查一些十六至三十一轴的目标切分，不能推出一般 \(d\le31\)，也不能改换实际目标使条件成立。目前没有给出该区相对旧准则严格非冗余的真实实例。
+
+缺失标签纤维另满足 \((R_g+1)g=\sum_i u_i-\sum_{i\in V_g}u_i\)，其中 \(R_g\) 为缺失三次点重数，\(V_g\) 是这些不交支持及唯一保留代表未使用的轴。这个同余与保留代表次数一起改进最高两个重数层的能量界，但在其余正重数层，当前逐纤维基数估计退回旧界；尚未得到全部几何支付。见 [cyclic-shadow-stability.md](../work/cyclic-shadow-stability.md)、[review-cyclic-shadow-stability.md](../work/review-cyclic-shadow-stability.md)。
+
+### 默认升序的稳定尾部与累计补偿
+
+设数值半群 \(H\) 的全部 primitive 升序为 \(h_1<\cdots<h_s=q\)，用全部这些坐标的升序 lex 最小分解记作 \(x(n)\)。定义完整窗口通量
+
+\[
+A_H(z)=\sum_i\sum_{v=0}^{h_i-1}x_i(z+v)\qquad(z\ge c(H)).
+\]
+
+令 \(g_i=\gcd(h_i,\ldots,q)\)、\(r_i=g_{i+1}/g_i\)、\(C_*=\sum_{i<s}(r_i-1)h_i-q+1\)。当 \(z\ge C_*\) 时，最前面的默认坐标恰落入 \(0\le x_i<r_i\) 的稳定矩形，且
+
+\[
+\boxed{A_H(z)=z+\kappa_H(z),\qquad0\le\kappa_H(z)\le q-1.}
+\]
+
+\(\kappa_H\) 为整数周期函数，\(q\) 是其一个周期，平均值为 \((q-1)/2\)。证明把各坐标在 gcd 同余链上的波动完整求和，常数项恰好抵消；独立审查另给出非负 floor 势函数分解。它不声称低于 \(C_*\) 的默认截面已经稳定。
+
+写 \(c_H=c(H),g_H=g(H)\)。对
+
+\[
+b\ge\max\{c_H+q,C_*-c_H\},\qquad
+S_b=\langle2h_1,\ldots,2h_s,2b+1\rangle,
+\]
+
+所有列出的生成元都是真实 primitive，\(2b+1\) 最大。两个真实收费窗口给出
+
+\[
+\boxed{
+U_{\rm asc}(S_b)-g(S_b)
+=\mu_H+\kappa_H(c_H+b),\qquad
+\mu_H=A_H(c_H)+c_H-2g_H.
+}
+\]
+
+因此 \(\mu_H\ge0\) 统一支付整个允许参数族的默认候选；非平凡对称 \(H\) 自动有 \(\mu_H\ge1\)，\(H=\mathbb N\) 给出等号。若最后两个 primitive 互素，\(\kappa_H\) 在一个周期取遍 \(0,\ldots,q-1\)，所以“所有允许参数均通过”恰等价于 \(\mu_H\ge0\)。一般初始通量条件仍未证明，也没有找到 \(\mu_H<0\) 的例子。
+
+新真实例 \(\langle7,8,11,13\rangle\) 的完整混合重置 \(2\cdot7+8\to2\cdot11\) 同时作用于 \(22,30\)，收费由 \(14\) 降至 \(13\)，genus 为 \(10\)。它含真正负的内部坐标，继续否定单次不减性。周期公式控制的是跨列抵消后的净变化，没有把它改称丢弃全部正贡献后的粗损失预算。见 [ascending-renewal.md](../work/ascending-renewal.md)、[review-ascending-renewal.md](../work/review-ascending-renewal.md)。
+
+## 第十五批结构结论
 
 第十五批将直接加法定理推进到至多两个左 Apéry 分解元素，并给出任意数量下的精确误差恒等式。运输路线关闭三维共同轴的任意次序问题，推广到具有单位边界通道匹配的二维面支撑图；方形内部集的部分新增边界也得到完整支付。循环路线给出缺三次点的定量稳定界。一般 Wilf 猜想仍未解决。
 
@@ -1137,6 +1318,9 @@ W=\frac{2r^3+10r-3}{3}>0.
 | 支撑图与新增方形边界 | 一般原槽分配、图匹配和奇循环排除的独立纸审；两个真实边界例的全部极小禁点降权；数学程序零次 | 通道图条件失败就是运输失败，或单点排除覆盖任意多个核心三次点新增 |
 | 缺三次点循环稳定性 | 完整谱估计、常数与影子几何的独立纸面证明，数学程序零次 | 二次缺点必要界单独支付全部三次层，或抽象锚点形状已经实现为循环标签 |
 | 默认重置缺额 | 三个预设例，全部分解、有限列、连续到达、柱高及完整后缀费用；单次主体 0.000536 CPU 秒 | 交换减费例反驳默认候选，三例证明一般预算，或已核验多个内部坐标的负分量重置 |
+| 任意长单一倍数链 | 三个预设半群：两个链分支与一个条件外同值三元重合例；成员闭包、最短路和全部右 Apéry 分解，单次主体 0.000291 CPU 秒 | 三个例代替无界链及参数族证明，或多方向左分解值均已覆盖 |
+| 稳定通量与累计重置 | 三个预设输入：一个真正混合减费重置、两个二倍缩放族；完整实际分解、各一个完整尾部周期及两个真实窗口，单次主体 0.001822 CPU 秒 | 一般初始量非负、默认候选已证明，或固定计算覆盖 \(H=\mathbb N\) 与最后两 primitive 互素的全部相位 |
+| 全部父对、一般方形边界、两层图匹配与正三次影子 | 四篇完整纸面推导、独立全文复核与明确有限证书，数学程序零次 | 方形基数条件无需内部形状前提、图亏损自动支付，或实际目标十七与十四轴条件等于一般三十一轴定理 |
 
 涉及计算的正式结果附脚本、命令与机器可读输出；纯纸面定理不虚构计算记录。两种覆盖边界搜索合计约 6 秒，截断反例发现约 0.012 秒。关键证书以精确整数、独立加法闭包或有理计算复核；一轮暴露点搜索使用 SciPy 线性规划作为筛选工具，不作为证明。没有重跑输入论文需要大规模集群的范围。证明复核采用独立推导和不同算法；本轮未做 Lean 形式化。
 
@@ -1144,11 +1328,11 @@ W=\frac{2r^3+10r-3}{3}>0.
 
 最有信息增益的问题仍是半群结构如何强制 \(K\ge H\)。相关分解把问题定位为高次移位误差之和如何受几何层数、未用正进位位置和负进位共同控制；\(C\ge J\) 与 \(C\ge J'\) 均已否定，不再要求普遍逐项支付。次数至多二、以及 \(d\le3\) 的三次形状已完整覆盖；后续几何反例搜索至少同时满足未覆盖次数与维数、\(C\ge2\) 和 \(R_{\min}+m(C+1)\le Q\)。现有 48 秒启发式搜索没有满足该筛选的样本，不构成证明。
 
-第十五批把直接加法缺口推进到至少三个左 Apéry 分解元素，任意数量下的精确式则要求控制未用对权和负项。运输已关闭所有 \(d\ge3\) 的共同轴任意次序，并覆盖森林及满足单位通道容量的支撑图；方形内部集的单点与指定多极小点扩展也已通过。应转向含核心三次点的多点新增、原极小禁点之外的更高点和未满足通道条件的支撑图。多次回绕、非零禁点代表及负纤维池仍不能省略；通道条件失效本身不是反例。
+第十六批的直接加法结论允许任意长单一 primitive 倍数链，并覆盖 \(R_P\ge h\) 及 \(e\ge m/2\)。核心剩余区域是 \(R_P<h,e<m/2\) 且左分解值含多个 primitive 方向时，全部父对以外的未用容量如何受加法结构强制控制。普通余量通过也未支付附加 PF 树误差。完整运输方面，精确方形内部集已覆盖 \(m\le5d-3\) 的任意新增点；在 \(m<5d\) 内剩下两个基数层的一般低次源点分配及其他内部形状。任意两坐标支撑则已约化到两个源高度的匹配亏损，仍需未用根池与负纤维的统一支付。
 
-完整循环三次球的高赋值尾部已由 \(d\le43\) 的统一界闭合。保留全部二次点时，新的循环稳定性已强迫二次数量级的缺三次点，但单独提高这个固定常数仍不能保证几何支付。值得继续的是缺失标签纤维、三次影子与实际层数之间的结构联系。固定商的无限兼容构造仍有效，但不能替代完整标签。覆盖方面，三个困难实例的全部双中心对均无改善；直接加法定理仍未控制树证书的附加局部误差。
+完整循环三次球的高赋值尾部已由 \(d\le43\) 的统一界闭合。保留全部二次点时，正三次误差的两种颜色结构把实际需求与负二次进位、同面几何容量联系起来；下一步是用循环标签约束控制逐面超载，不能随意移动真实目标。缺失纤维的补集方程目前只改善顶部重数，尚未闭合全部支付；单独提高二次缺点下界的固定常数仍不够。固定商的无限兼容构造不能替代完整标签。覆盖方面，三个困难实例的全部双中心对均无改善，一般树的累计误差仍待新机制。
 
-默认最大模数已有有限到达柱和完整后缀损失恒等式，且单次完整默认方向交换可以减费；后续须研究累计损失与起点余量的关系。不能假定辅助起点候选普遍成立，或将后缀差值等式冒充合法中间截面的交换路径。全单项式序与全下闭截面候选、\(H_m\le n\)、\(V\ge g\) 均已失败；一般默认升序 lex、全坐标排列或存在成功规则仍须区分。各条一般正性尚未证明，有限证书不能替代最终目标。
+默认最大模数已有有限到达柱、完整后缀公式及稳定尾部的非负周期通量。二倍缩放族被精确归结为 \(\mu_H=A_H(c(H))+c(H)-2g(H)\) 与相位，可继续证明这个初始量非负或寻找严格负例，再把累计机制扩展到一般到达柱。单次真正混合交换也会减费，不能假设辅助起点普遍成功，或将净重置变化与舍弃正项后的粗损失预算混用。全单项式序与全下闭截面候选、\(H_m\le n\)、\(V\ge g\) 均已失败；一般默认升序 lex、全坐标排列或存在成功规则仍须区分。
 
 终点残余的上界本身不能替代补偿下界。固定 \(m\) 窗口内的统一排除也是独立方向；亏损锐常数本身不能再提高，后续必须利用其他结构。
 
@@ -1161,5 +1345,7 @@ W=\frac{2r^3+10r-3}{3}>0.
 第十四批再次稀疏读取 Issue #4，仍返回 `HTTP 403`（API 限流），没有读到新评论或发布回复。没有重复请求已授予的披露权限；现有登录尚未获得恢复证据。
 
 第十五批的稀疏读取同样返回 `HTTP 403`（API 限流）。没有新论坛输入或回复，未再次执行登录状态检查；既有披露授权和冻结正文继续有效。
+
+第十六批收束时论坛读取恢复成功。重新读取论坛 README，并核对 Issue #4 的全部两条现有评论，确认此前批准的 `forum-correction.md` 尚未发布。第二条评论记录的五生成元族已在第五批随并发提交整合和独立复核，不构成本批数学推导的新前提。按论坛同步规则，先完成本批归档与远端同步，再执行此前已授权的修正回复；没有再次请求披露权限。
 
 早期批次的主要反例、补偿与锐界在读取相应回复前已独立完成。随后曾读取 [论坛补充](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5553597877)，其几何界与本地一致；所附精确核验器已离线运行通过，来源快照见 [`forum-comment-5553597877.md`](../work/forum-comment-5553597877.md)，独立审核见 [`review-forum-carry.md`](../work/review-forum-carry.md)。这是早期批次的输入；交流与提交记录见 [`progress.md`](../work/progress.md)。
