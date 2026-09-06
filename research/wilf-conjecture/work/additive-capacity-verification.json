@@ -1,0 +1,495 @@
+{
+  "status": "PASS",
+  "scope": "exactly two predeclared semigroups and two predeclared ownerships for the second; no parameter search; all positive Apery factorizations without degree cutoff",
+  "not_checked_by_program": "the general exchange-forest proof and theorem outside the two fixed semigroups; these require paper review",
+  "cpu_limit_seconds": 10.0,
+  "elapsed_cpu_seconds": 0.0010340000000000002,
+  "source_sha256": "b4c86fee5b526009589dbe00d63212948ad9b55a43b6307b41be3cb78943e46f",
+  "case_count": 2,
+  "case": [
+    {
+      "name": "two_axes_below_half_density_with_both_right_branches",
+      "minimal_generators": [
+        14,
+        15,
+        27,
+        106
+      ],
+      "m": 14,
+      "c": 108,
+      "e": 4,
+      "n": 49,
+      "W": 88,
+      "q": 8,
+      "rho": 4,
+      "p": 4,
+      "h": 8,
+      "R_P": 0,
+      "D": 14,
+      "N_P": 14,
+      "N_D": 27,
+      "apery_by_residue": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        105,
+        106,
+        121,
+        108,
+        81,
+        54,
+        27
+      ],
+      "left_primitive": [
+        14,
+        15,
+        27,
+        106
+      ],
+      "left_apery_composite": [
+        30,
+        45,
+        54,
+        60,
+        75,
+        81,
+        90,
+        105
+      ],
+      "left_chain_length": {
+        "15": 7,
+        "27": 6,
+        "30": 6,
+        "45": 5,
+        "54": 4,
+        "60": 4,
+        "75": 3,
+        "81": 2,
+        "90": 2,
+        "105": 1,
+        "106": 1
+      },
+      "all_positive_apery_factorizations": {
+        "15": [
+          [
+            15
+          ]
+        ],
+        "27": [
+          [
+            27
+          ]
+        ],
+        "30": [
+          [
+            15,
+            15
+          ]
+        ],
+        "45": [
+          [
+            15,
+            15,
+            15
+          ]
+        ],
+        "54": [
+          [
+            27,
+            27
+          ]
+        ],
+        "60": [
+          [
+            15,
+            15,
+            15,
+            15
+          ]
+        ],
+        "75": [
+          [
+            15,
+            15,
+            15,
+            15,
+            15
+          ]
+        ],
+        "81": [
+          [
+            27,
+            27,
+            27
+          ]
+        ],
+        "90": [
+          [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ]
+        ],
+        "105": [
+          [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ]
+        ],
+        "106": [
+          [
+            106
+          ]
+        ],
+        "108": [
+          [
+            27,
+            27,
+            27,
+            27
+          ]
+        ],
+        "121": [
+          [
+            15,
+            106
+          ]
+        ]
+      },
+      "pure_left_chain": {
+        "15": [
+          30,
+          45,
+          60,
+          75,
+          90,
+          105
+        ],
+        "27": [
+          54,
+          81
+        ]
+      },
+      "shared_left_top": {},
+      "right_apery_composite": [
+        108,
+        121
+      ],
+      "right_pair_value": [
+        121
+      ],
+      "right_nonpair_value": [
+        108
+      ],
+      "allowed_pair_count": 30,
+      "T": 249,
+      "Q_L": 91,
+      "E_par": 0,
+      "H_round": 8,
+      "non_apery_pair_weight": 142,
+      "Omega": 142,
+      "all_right_pair_selections": [
+        {
+          "chosen": [
+            [
+              "PD",
+              27,
+              81
+            ],
+            [
+              "PP",
+              15,
+              106
+            ]
+          ],
+          "U_minus_Q_L": 142,
+          "V": 0,
+          "b": 0
+        }
+      ],
+      "assignment": [
+        {
+          "assignment": {
+            "15": [
+              30,
+              45,
+              60,
+              75,
+              90,
+              105
+            ],
+            "27": [
+              54,
+              81
+            ]
+          },
+          "cross_PD_weight": 112,
+          "retained_PP_weight": 26,
+          "raw_bound": 62,
+          "four_chain_bound": 62,
+          "final_bound": 20,
+          "chain": [
+            {
+              "atom": 15,
+              "values": [
+                30,
+                45,
+                60,
+                75,
+                90,
+                105
+              ],
+              "h_a": 6,
+              "N_D_a": 21,
+              "lambda_a": 7,
+              "epsilon_a": 0,
+              "branch": "no_assigned_right_nonpair_t_at_least_two",
+              "four_chain_bound": 50,
+              "final_bound": 20
+            },
+            {
+              "atom": 27,
+              "values": [
+                54,
+                81
+              ],
+              "h_a": 2,
+              "N_D_a": 6,
+              "lambda_a": 6,
+              "epsilon_a": 1,
+              "branch": "right_nonpair_power",
+              "four_chain_bound": 12,
+              "final_bound": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "shared_left_top_in_both_ownerships",
+      "minimal_generators": [
+        10,
+        12,
+        18,
+        41,
+        43,
+        45,
+        47,
+        49
+      ],
+      "m": 10,
+      "c": 40,
+      "e": 8,
+      "n": 13,
+      "W": 64,
+      "q": 4,
+      "rho": 0,
+      "p": 3,
+      "h": 2,
+      "R_P": 5,
+      "D": 5,
+      "N_P": 6,
+      "N_D": 3,
+      "apery_by_residue": [
+        0,
+        41,
+        12,
+        43,
+        24,
+        45,
+        36,
+        47,
+        18,
+        49
+      ],
+      "left_primitive": [
+        10,
+        12,
+        18
+      ],
+      "left_apery_composite": [
+        24,
+        36
+      ],
+      "left_chain_length": {
+        "12": 3,
+        "18": 3,
+        "24": 2,
+        "36": 1
+      },
+      "all_positive_apery_factorizations": {
+        "12": [
+          [
+            12
+          ]
+        ],
+        "18": [
+          [
+            18
+          ]
+        ],
+        "24": [
+          [
+            12,
+            12
+          ]
+        ],
+        "36": [
+          [
+            12,
+            12,
+            12
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "41": [
+          [
+            41
+          ]
+        ],
+        "43": [
+          [
+            43
+          ]
+        ],
+        "45": [
+          [
+            45
+          ]
+        ],
+        "47": [
+          [
+            47
+          ]
+        ],
+        "49": [
+          [
+            49
+          ]
+        ]
+      },
+      "pure_left_chain": {
+        "12": [
+          24,
+          36
+        ],
+        "18": [
+          36
+        ]
+      },
+      "shared_left_top": {
+        "36": [
+          12,
+          18
+        ]
+      },
+      "right_apery_composite": [],
+      "right_pair_value": [],
+      "right_nonpair_value": [],
+      "allowed_pair_count": 7,
+      "T": 36,
+      "Q_L": 17,
+      "E_par": 4,
+      "H_round": 4,
+      "non_apery_pair_weight": 19,
+      "Omega": 19,
+      "all_right_pair_selections": [
+        {
+          "chosen": [],
+          "U_minus_Q_L": 19,
+          "V": 0,
+          "b": 0
+        }
+      ],
+      "assignment": [
+        {
+          "assignment": {
+            "12": [
+              24,
+              36
+            ]
+          },
+          "cross_PD_weight": 9,
+          "retained_PP_weight": 6,
+          "raw_bound": 52,
+          "four_chain_bound": 10,
+          "final_bound": 8,
+          "chain": [
+            {
+              "atom": 12,
+              "values": [
+                24,
+                36
+              ],
+              "h_a": 2,
+              "N_D_a": 3,
+              "lambda_a": 3,
+              "epsilon_a": 0,
+              "branch": "no_assigned_right_nonpair_t_at_least_two",
+              "four_chain_bound": 10,
+              "final_bound": 8
+            }
+          ]
+        },
+        {
+          "assignment": {
+            "12": [
+              24
+            ],
+            "18": [
+              36
+            ]
+          },
+          "cross_PD_weight": 9,
+          "retained_PP_weight": 12,
+          "raw_bound": 58,
+          "four_chain_bound": 16,
+          "final_bound": 13,
+          "chain": [
+            {
+              "atom": 12,
+              "values": [
+                24
+              ],
+              "h_a": 1,
+              "N_D_a": 2,
+              "lambda_a": 3,
+              "epsilon_a": 0,
+              "branch": "no_assigned_right_nonpair_t_one",
+              "four_chain_bound": 10,
+              "final_bound": 9
+            },
+            {
+              "atom": 18,
+              "values": [
+                36
+              ],
+              "h_a": 1,
+              "N_D_a": 1,
+              "lambda_a": 3,
+              "epsilon_a": 0,
+              "branch": "no_assigned_right_nonpair_t_one",
+              "four_chain_bound": 6,
+              "final_bound": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

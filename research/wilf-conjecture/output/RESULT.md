@@ -11,10 +11,12 @@
 | 结果 | 完整证明与复核 |
 | --- | --- |
 | \(e\le3\) 的 Wilf 不等式，包括 \(S=\mathbb N\) | [`modular-proof.md`](../work/modular-proof.md) 的二维下闭格基本域证明与 Apéry 推论；多方独立复核 |
+| 全部 \(e\ge m/3\) 的 Wilf 不等式，不限制 conductor 或 genus；另有实际左父图的分数匹配充分条件 | [`low-density-structure.md`](../work/low-density-structure.md)、[`review-low-density-structure.md`](../work/review-low-density-structure.md)；低密度下星、三角形及纯三次根的全部分支已支付 |
 | \(c\le2m\) 的 Wilf 不等式及该范围全部等号情形 | [`counting-route.md`](../work/counting-route.md)，[`review-counting.md`](../work/review-counting.md) |
 | \(2m<c\le3m\)、\(\lvert S\cap[m,2m)\rvert\le2\) 的 Wilf 不等式 | 同上，含小参数的解析处理 |
 | conductor 以下至多两个可分解的非零 multiplicity Apéry 元素时的 Wilf 不等式；另有至多两个左 primitive 的直接列配对证明 | [`additive-two-composite.md`](../work/additive-two-composite.md)、[`review-additive-two-composite.md`](../work/review-additive-two-composite.md)；端点证明见 [`additive-cover-budget.md`](../work/additive-cover-budget.md)，均不限制 conductor 层数 |
 | 全部非零左 Apéry 分解值属于同一个 primitive 倍数链时的 Wilf 不等式，链长无上界 | [`additive-shadow-budget.md`](../work/additive-shadow-budget.md)、[`review-additive-shadow-budget.md`](../work/review-additive-shadow-budget.md)；含固定四生成元、一个右 primitive 的无界链族 |
+| 不同非 multiplicity primitive 的二项和均不在左 Apéry 集中时的 Wilf 不等式，允许任意多纯幂链、任意链长及共享顶端 | [`additive-capacity.md`](../work/additive-capacity.md)、[`review-additive-capacity.md`](../work/review-additive-capacity.md)；另有按实际和值分组的精确未用容量与交换森林下界 |
 | 全部左父对的精确容量式；右 primitive 数至少为左 Apéry 分解值数，以及 \(e\ge m/2\) 两个充分区域 | [`left-parent-budget.md`](../work/left-parent-budget.md)、[`review-left-parent-budget.md`](../work/review-left-parent-budget.md)；密度推论明确依赖已有至多一个左分解值定理 |
 | 极大缺口的精确覆盖公式、树交集和重数配对充分条件 | [`gap-cover.md`](../work/gap-cover.md)，[`review-gap-cover.md`](../work/review-gap-cover.md) |
 | 二维、坐标轴并、任意维方盒、完整子群柱体扩张的模端点下界 | [`modular-proof.md`](../work/modular-proof.md) |
@@ -32,14 +34,17 @@
 | 最大模数的精确层分解及任意维混合进位族；逐层非负与独立分解松弛的无界失败 | [`max-modulus-structure.md`](../work/max-modulus-structure.md)、[`factorization-coherence.md`](../work/factorization-coherence.md)、[`review-factorization-coherence.md`](../work/review-factorization-coherence.md) |
 | 跨方向祖先槽运输的精确 Hall 缺额式与单顶点容量限制 | [`carry-transport.md`](../work/carry-transport.md)；全部下闭子域的统一预算仍未证明 |
 | 饱和内部链及方形内部集的指定边界扩展，均有全目标、全次序的完整运输与真实 Apéry Wilf 推论 | [`dense-transport.md`](../work/dense-transport.md)、[`dense-boundary.md`](../work/dense-boundary.md)、[`review-dense-boundary.md`](../work/review-dense-boundary.md)；扩展须保持内部集及明确新增点条件 |
-| 精确方形内部集在 \(4d\le m\le5d-3\) 下的任意新增点，全部目标与次序均完整运输 | [`dense-extension.md`](../work/dense-extension.md)、[`review-dense-extension.md`](../work/review-dense-extension.md)；高次源点统一支付，两个临界低次结构另行修复 |
+| 精确方形内部集在全部 \(m<5d\) 下的任意新增点，全部目标与次序均完整运输 | [`dense-completion.md`](../work/dense-completion.md)、[`review-dense-completion.md`](../work/review-dense-completion.md)，合并此前 [`dense-extension.md`](../work/dense-extension.md)；不包含其他内部形状 |
 | 两坐标支撑形状的单位通道充分条件；全部森林、共同轴及指定最大度支撑图在任意次序下完整运输 | [`common-axis-order.md`](../work/common-axis-order.md)、[`review-common-axis-order.md`](../work/review-common-axis-order.md)；要求 \(d\ge3\)，图条件不足不代表运输失败 |
 | 任意 \(d\ge3\) 的两坐标支撑，高源层全部支付，剩余需求约化为两个源高度的图匹配亏损 | [`graph-layer-transport.md`](../work/graph-layer-transport.md)、[`review-graph-layer-transport.md`](../work/review-graph-layer-transport.md)；给出可核验充分条件，未证明所有支撑图自动通过 |
+| 任意 \(d\ge3\) 的两坐标支撑在 \(L_0=m-1-r\le4\) 下，两层亏损共同预算自动成立，且 \(\Delta\le L_0\) | [`graph-defect-budget.md`](../work/graph-defect-budget.md)、[`review-graph-defect-budget.md`](../work/review-graph-defect-budget.md)；真实最大目标满足 \(r\ge m-5\) 时给出 Wilf 推论 |
 | 二十三维平方自由三次球的非循环反例及全部循环标签的八阶矩排除 | [`cubic-shadow.md`](../work/cubic-shadow.md)、[`review-cubic-shadow.md`](../work/review-cubic-shadow.md)；不否定循环候选或 Wilf |
 | 完整循环平方自由三次球必须 \(d\le43\)，并排除全部 \(v_2(d^2-d+6)\ge9\) 的维数 | [`cyclic-depth.md`](../work/cyclic-depth.md)、[`review-cyclic-depth.md`](../work/review-cyclic-depth.md)；覆盖奇偶维数，限于指定完整形状 |
 | 保留全部平方自由二次点的循环三次形状，缺失三次点有二次数量级必要下界；另有十五轴及稀疏三次影子的 Wilf 充分区域 | [`cyclic-stability.md`](../work/cyclic-stability.md)、[`review-cyclic-stability.md`](../work/review-cyclic-stability.md)；必要缺点界本身不保证几何支付 |
 | 正三次误差的两种目标切分类型、负二次进位与几何影子的联合支付准则 | [`cyclic-shadow-stability.md`](../work/cyclic-shadow-stability.md)、[`review-cyclic-shadow-stability.md`](../work/review-cyclic-shadow-stability.md)；含实际目标的十七与十四轴条件，不是一般三十一轴定理 |
+| 固定合法循环轴标签下最坏超载与最坏 \(H-C\) 的两个精确变分式、同标签取消及单轴二元和平移重叠公式 | [`cyclic-overload.md`](../work/cyclic-overload.md)、[`review-cyclic-overload.md`](../work/review-cyclic-overload.md)；一般变分最大值尚未支付，换代表未保证真实 canonical 实现 |
 | 默认升序的稳定 gcd 矩形与非负周期通量；二倍缩放加大奇数生成元的精确默认缺额 | [`ascending-renewal.md`](../work/ascending-renewal.md)、[`review-ascending-renewal.md`](../work/review-ascending-renewal.md)；对称基础半群的整个允许参数族通过，一般初始通量条件未决 |
+| 默认初始量恒为六且 conductor 无界的真实族、最大模数比较及后缀成员充分条件；全部重数三半群的默认初始量非负 | [`initial-flux.md`](../work/initial-flux.md)、[`review-initial-flux.md`](../work/review-initial-flux.md)；同一高维真实半群的辅助初始量可负，默认仍正；一般默认符号未决 |
 | 四生成元共振无限族的 Wilf 证明、旧权预算无界损失、五生成元交理想极小基数无界性及完整树目标公式 | [`cover-loss.md`](../work/cover-loss.md)；[`local-cover-boundary.md`](../work/local-cover-boundary.md)、[`review-local-cover-boundary.md`](../work/review-local-cover-boundary.md) 独立区分默认选树与完整优化 |
 
 联合证书的具体形式为：给定半群 \(S\) 和 genus 上限 \(G\ge g(S)\)，令
@@ -58,6 +63,118 @@ S_a=\langle3a+1,3a+2,\ldots,4a,12a+1,12a+2,12a+3\rangle,
 满足此联合证书而不满足所比较的任何一条原规则。这些节点在原剪枝树中确实可达。其全部后代恰有 8 个，定点遍历由访问 4 个节点减少为 1 个。对从根出发的 \(G=20\) 基准，两种规则都访问 1,405 个节点，未测到额外收益；不能将无限非冗余性误说成已测得大规模加速。
 
 ## 本批新增结论
+
+第十七批证明全部 \(e\ge m/3\) 的 Wilf 不等式，并把单轴左链扩展为允许共享顶端的任意多纯幂链。运输路线完成精确方形内部集的整个 \(m<5d\) 区域，以及两坐标支撑的末端目标 \(L_0\le4\)。另两路给出固定循环标签的精确最坏值公式和默认初始通量的严格次序边界。六路定稿均经独立全文复核，一般 Wilf 猜想仍未解决；这些结论不主张文献新颖性。
+
+### 全部三分之一密度与实际父图
+
+令 \(q=\lceil c/m\rceil\)、\(\rho=qm-c\)，以全部非零左 Apéry 元素为实际顶点，令 \(\lambda_x=\lceil(c-x)/m\rceil\)、\(N=|L|-q\)。只要 \(u+v\) 仍在左 Apéry 集中，就加入父边，允许环与 composite 端点。其分数匹配 \(\nu_f\) 对每个顶点使用至多一单位容量，环权计两次。顶点集非空时，令 \(x_*\) 为最大实际左值；它是孤立点，因而
+
+\[
+N\ge q\nu_f+\lambda_{x_*},\qquad
+e(1+\nu_f)\ge m\ \Longrightarrow\ W\ge e\lambda_{x_*}+\rho>0.
+\]
+
+当 \(e\ge m/3\) 时，\(|L|\ge3q\) 已直接支付 Wilf。其余区域 \(N<2q\) 迫使 \(\nu_f<2\)，全部非环父边只能成星或三角形。每一份左 primitive 表达都没有混合三次子表达，纯幂至多四次；若存在左纯三次根，则根唯一、混合叶至多两个，外部平方与四次值进一步限制结构。
+
+以全部非 multiplicity 左 primitive 无序对为同一个容量池，按实际左值保留互异父对，右侧优先选择任何存在的二项表示。记 \(p\) 为包括 \(m\) 的左 primitive 数、\(R=e-p\)、\(h\) 为不同左 composite 数。这个预算逐一支付三角形、至少两叶的星、全部三次根分支，以及单边星的外部平方与完整二次核。最后三或四个额外右三次值强迫 \(N\ge2q-1\)；等号型进一步给出 \(p=3,q\ge4,R\ge1\)，余量至少为 \(q-4\)。空左 Apéry、\(h\le2\)、\(e\le3\) 及没有混合左二项和的边界都有独立证明依赖。因此
+
+\[
+\boxed{e\ge m/3\quad\Longrightarrow\quad e|L|\ge c.}
+\]
+
+不同分解的碰撞没有按重数计点，最后的数值上界也不要求某个中间三次和本身为 Apéry 元素。完整证明见 [low-density-structure.md](../work/low-density-structure.md)，全文重建与分支交审见 [独立审稿](../work/review-low-density-structure.md)。一般 \(e<m/3\) 不必满足上述低密度分类，仍未由此处理。
+
+### 多轴纯幂链与未用和值容量
+
+若每两个不同非 multiplicity primitive 的和均不属于左 Apéry 集，则每份左分解只能使用一个 primitive 方向；整个 Apéry 集中任何至少三项的混合表达也被排除。不同纯幂链可以共享实际值，但共享值只能是双方的最后一个左点。把每个共享顶任归一个轴，其他参与轴只删去最后一点，便得到互不相交的完整链初段。
+
+产生无二项表示右值的轴，其左末点不会共享或被删去，因此每轴仍只有至多一个右需求 \(\varepsilon_a\)。保留各非空链的平方父对后，在 \(e\ge4\) 下有
+
+\[
+W\ge\sum_a\left(4N_{D,a}+2\lambda_a-q(h_a+\varepsilon_a)\right)\ge0.
+\]
+
+每条链使用同一个全局 conductor 和 \(q\)，共享顶的链权只计一次；\(e\le3\) 已有独立端点证明。这给出不限制密度、轴数和链长的 Wilf 充分区域，见 [additive-capacity.md](../work/additive-capacity.md) 与 [独立审稿](../work/review-additive-capacity.md)。
+
+对一般左结构，同稿把 PP、PD 允许对按实际和值 \(w\) 分组。令 \(T_w\) 为纤维总链权，\(M_w\) 为最大单对权，则全部左父对之外的最小未用容量准确为
+
+\[
+\Omega=\sum_{w\notin\operatorname{Ap}(S,m)}T_w
+       +\sum_{w\text{ 为右 Apéry 分解值}}(T_w-M_w).
+\]
+
+同和值的 PD 交换森林还能给出不重计的下界。一般 \(\Omega\) 或森林容量是否足以支付全部需求尚未证明；混合左二项和存在时，不能沿用纯轴定理的强制未用结论。
+
+### 精确方形内部集的全部稠密层
+
+对包含所有单位向量、具有循环双射标签的有限下闭集，假设其精确内部集为 \(I=\{0,x,y,x+y\}\)，其中 \(x,y\) 是不同单位向量。前批已处理 \(m\le5d-3\)，本批完成最后 \(m=5d-2,5d-1\) 两层，因此
+
+\[
+\boxed{I=\{0,x,y,x+y\},\quad m<5d
+\quad\Longrightarrow\quad\Delta\le L_0}
+\]
+
+对全部目标、全部坐标次序成立。核心平方使用两层原槽与互异的非二次根标签；只有一个核心槽时，整个形状被强制为完整轴分支或一次扩张，短核心另构造第三个未占用根位。每个外轴的单位点、混合二次点与平方点共用明确的两层容量，紧形状则给出整形状的替代分配。根池只有一个，分支之间不叠加两套证书。
+
+见 [dense-completion.md](../work/dense-completion.md) 与 [独立审稿](../work/review-dense-completion.md)。真实 multiplicity Apéry 应用由 \(W=K-H,K\ge C(B)\ge F\) 得出 Wilf；其他内部形状没有被并入该定理。
+
+### 两层图亏损的末端目标预算
+
+在 \(d\ge3\) 的两坐标支撑形状中，原证书已有 \(\Delta\le\rho_*+\delta_1+\delta_2\)，其中 \(\rho_*\) 计新旧根，\(\delta_h\) 是源高度一、二的匹配亏损。本批通过补量标签与旧根方向的约束，证明
+
+\[
+\boxed{L_0=m-1-r\le4
+\quad\Longrightarrow\quad\rho_*+\delta_1+\delta_2\le L_0.}
+\]
+
+四个高标签只允许 \(01,02,03\) 或 \(12\) 型；同下标和的两型不能共存。全部类型子集由空闲根支付，唯一的同轴例外则强迫其中一个源高度至少三，已经由旧高层槽支付。小模数另由森林条件覆盖，不要求原单位通道 Hall 条件或负纤维池。
+
+见 [graph-defect-budget.md](../work/graph-defect-budget.md)、[独立审稿](../work/review-graph-defect-budget.md)。只有真实最大目标满足 \(r\ge m-5\) 时，才直接给出该真实 Apéry 形状的 Wilf 推论。一般 \(L_0\ge5\) 的共同预算仍未知；恒等式将指定预算的失败精确写成 \(H\) 超过指定已付款，所以 \(H\le0\) 例不能作为失败证书。
+
+### 循环纤维的两个精确最大值
+
+固定合法的 \(u,m\)，保留全部平方自由零、一次与二次点。对每个非低次标签，从其非空三次纤维独立选一个代表，恰得到这一类的全部完整循环形状。同标签候选的支持两两不交；换代表保持缺失重数和未用支持不变，却可以同时保留任一固定面集的全部相对唯一正候选。
+
+若一个标签纤维至少有两个三次候选触及所选面集，其净超载贡献非正。其余部分给出最坏超载的精确逐纤维最大值；直接的最坏 \(H-C\) 则另由可行二点影子的逐纤维 \(\Gamma\) 最大值减去联合面与轴成本表示。这两个目标不能互相替代。
+
+对一个轴的全部三次候选同为 A 型或同为 B 型时，最小单轴缺失数准确为与低次标签碰撞的候选数 \(L_j\)，并有
+
+\[
+L_j=|P_j\cap(P_j+u_j)|+\varepsilon_j,
+\qquad0\le\varepsilon_j\le d,
+\]
+
+其中 \(P_j\) 是其余轴的普通二元和集合。它把当前证书要求的新信息定位为具体平移重叠，不能由全局缺点总数直接替代。见 [cyclic-overload.md](../work/cyclic-overload.md)、[独立审稿](../work/review-cyclic-overload.md)。本批没有给出违反超载证书的合法标签实例；任意代表交换也未保证真实 canonical 权重实现。
+
+### 默认初始通量的严格次序边界
+
+对完整生成元升序的无限 canonical 截面，低点散度给出
+
+\[
+A_H(c)=e|L|-K,\qquad
+\mu_H=A_H(c)+c-2g=W(H)+2|L|-K,
+\]
+
+其中 \(K\) 只计完整等权规则排除的后继。真实族
+
+\[
+H_m=\langle m,m+1,2m+3,\ldots,3m-1\rangle,
+\qquad m\ge5,
+\]
+
+满足 \(c=2m,|L|=3,K=W=m-3,A_H(c)=c,\mu_H=6\)。所以不存在一般正比例余量 \(\mu_H\ge\varepsilon c\)，且 \(K\le2|L|\) 本身失败。最大 primitive \(q\ge c\) 时，完整窗口又给出
+
+\[
+A_H(c)=U_q^{\rm asc}+E_H,\qquad E_H\ge1,
+\qquad\mu_H=(U_q^{\rm asc}-g)+|L|+E_H.
+\]
+
+在同一真实高维三进制族上，一套合法辅助次序的 \(\mu\) 对全部 \(d\ge11\) 为负，真实默认升序的 \(\mu\) 却为正，证明一般论证必须保留次序要求。后缀子幺半群的成员关系另给出有限充分证书；它在上述 \(H_m\) 的 \(m\ge7\) 已不是必要条件。
+
+见 [initial-flux.md](../work/initial-flux.md)、[独立审稿](../work/review-initial-flux.md)。独审另证明互补缺口的精确 Apéry 分组和全部重数三半群的默认 \(\mu_H\ge0\)，并给出一个具体端点和注入的三对一碰撞。一般默认初始量仍未判定；即使它非负，也不单独等价于一般 Wilf。
+
+## 第十六批结构结论
 
 第十六批从逐个分类左分解值转向可处理任意数量的加法容量，证明单一 primitive 倍数链与全部左父对的充分条件，并导出 \(e\ge m/2\) 的全 conductor 结论。运输把高次源点统一支付，将部分剩余问题压缩到低次源点或两个源高度；循环与默认升序路线分别得到正三次误差的目标结构、稳定尾部通量的非负周期式。这些是有完整证明的部分进展，一般 Wilf 猜想仍未解决。
 
@@ -1321,6 +1438,9 @@ W=\frac{2r^3+10r-3}{3}>0.
 | 任意长单一倍数链 | 三个预设半群：两个链分支与一个条件外同值三元重合例；成员闭包、最短路和全部右 Apéry 分解，单次主体 0.000291 CPU 秒 | 三个例代替无界链及参数族证明，或多方向左分解值均已覆盖 |
 | 稳定通量与累计重置 | 三个预设输入：一个真正混合减费重置、两个二倍缩放族；完整实际分解、各一个完整尾部周期及两个真实窗口，单次主体 0.001822 CPU 秒 | 一般初始量非负、默认候选已证明，或固定计算覆盖 \(H=\mathbb N\) 与最后两 primitive 互素的全部相位 |
 | 全部父对、一般方形边界、两层图匹配与正三次影子 | 四篇完整纸面推导、独立全文复核与明确有限证书，数学程序零次 | 方形基数条件无需内部形状前提、图亏损自动支付，或实际目标十七与十四轴条件等于一般三十一轴定理 |
+| 多轴纯幂链与实际和值容量 | 两个预设真实半群，完整左右 Apéry、允许对纤维与共享顶的两种归属；单次主体 0.001034 CPU 秒，设十秒 CPU 硬限 | 两例代替任意轴数、链长的定理，或一般交换森林已支付全部缺额 |
+| 默认初始量恒定族 | 仅 \(m=5,10\)，全部有限分解、低点后继、最大模数窗口及后缀成员表；单次主体 0.000533 CPU 秒，设两秒 CPU 硬限 | 初始量一般非负、辅助负值是默认反例，或两例覆盖所有排序 |
+| 三分之一密度、方形全部稠密层、末端图预算与循环变分式 | 四篇完整纸面证明及独立全文审查，数学程序零次 | \(e<m/3\)、其他内部形状、一般 \(L_0\ge5\) 或两个循环最大值已统一支付 |
 
 涉及计算的正式结果附脚本、命令与机器可读输出；纯纸面定理不虚构计算记录。两种覆盖边界搜索合计约 6 秒，截断反例发现约 0.012 秒。关键证书以精确整数、独立加法闭包或有理计算复核；一轮暴露点搜索使用 SciPy 线性规划作为筛选工具，不作为证明。没有重跑输入论文需要大规模集群的范围。证明复核采用独立推导和不同算法；本轮未做 Lean 形式化。
 
@@ -1328,11 +1448,11 @@ W=\frac{2r^3+10r-3}{3}>0.
 
 最有信息增益的问题仍是半群结构如何强制 \(K\ge H\)。相关分解把问题定位为高次移位误差之和如何受几何层数、未用正进位位置和负进位共同控制；\(C\ge J\) 与 \(C\ge J'\) 均已否定，不再要求普遍逐项支付。次数至多二、以及 \(d\le3\) 的三次形状已完整覆盖；后续几何反例搜索至少同时满足未覆盖次数与维数、\(C\ge2\) 和 \(R_{\min}+m(C+1)\le Q\)。现有 48 秒启发式搜索没有满足该筛选的样本，不构成证明。
 
-第十六批的直接加法结论允许任意长单一 primitive 倍数链，并覆盖 \(R_P\ge h\) 及 \(e\ge m/2\)。核心剩余区域是 \(R_P<h,e<m/2\) 且左分解值含多个 primitive 方向时，全部父对以外的未用容量如何受加法结构强制控制。普通余量通过也未支付附加 PF 树误差。完整运输方面，精确方形内部集已覆盖 \(m\le5d-3\) 的任意新增点；在 \(m<5d\) 内剩下两个基数层的一般低次源点分配及其他内部形状。任意两坐标支撑则已约化到两个源高度的匹配亏损，仍需未用根池与负纤维的统一支付。
+第十七批已覆盖全部 \(e\ge m/3\)，以及没有不同 primitive 混合左二项和的任意多纯幂链。直接加法的核心剩余区域因此必须满足 \(R_P<h,e<m/3\)，且确有混合左二项和。应结合实际父图的分数匹配、按和值分组的精确未用容量及交换森林，寻找不依赖 \(N\le2q\) 的共同预算；普通余量仍不能替代附加 PF 树误差。精确方形内部集的整个 \(m<5d\) 已闭合，运输应转向其他内部形状或更宽基数。两坐标支撑的 \(L_0\le4\) 也已支付；一般 \(L_0\ge5\) 仍需未用根与负纤维控制两层亏损，真正的指定证书失败必须具有 \(H>0\)。
 
-完整循环三次球的高赋值尾部已由 \(d\le43\) 的统一界闭合。保留全部二次点时，正三次误差的两种颜色结构把实际需求与负二次进位、同面几何容量联系起来；下一步是用循环标签约束控制逐面超载，不能随意移动真实目标。缺失纤维的补集方程目前只改善顶部重数，尚未闭合全部支付；单独提高二次缺点下界的固定常数仍不够。固定商的无限兼容构造不能替代完整标签。覆盖方面，三个困难实例的全部双中心对均无改善，一般树的累计误差仍待新机制。
+完整循环三次球的高赋值尾部已由 \(d\le43\) 的统一界闭合。保留全部二次点时，最坏超载与最坏 \(H-C\) 现有两个精确的面集变分式；应直接控制其逐纤维选择与联合影子成本，不能把两个目标混用。固定轴标签允许同时保留全部相对唯一正候选，缺失重数与补集不变量不能额外强迫删点；全同型单轴族要求具体普通二元和的平移重叠。尚未取得违反证书的合法轴系统，任意换代表也未保证真实 Apéry 实现。固定商的无限兼容构造不能替代完整标签。覆盖方面，三个困难实例的全部双中心对均无改善，一般树的累计误差仍待新机制。
 
-默认最大模数已有有限到达柱、完整后缀公式及稳定尾部的非负周期通量。二倍缩放族被精确归结为 \(\mu_H=A_H(c(H))+c(H)-2g(H)\) 与相位，可继续证明这个初始量非负或寻找严格负例，再把累计机制扩展到一般到达柱。单次真正混合交换也会减费，不能假设辅助起点普遍成功，或将净重置变化与舍弃正项后的粗损失预算混用。全单项式序与全下闭截面候选、\(H_m\le n\)、\(V\ge g\) 均已失败；一般默认升序 lex、全坐标排列或存在成功规则仍须区分。
+默认最大模数已有有限到达柱、完整后缀公式及稳定尾部的非负周期通量。一般初始量 \(\mu_H=A_H(c(H))+c(H)-2g(H)\) 仍可继续证明或寻求严格默认负例；全重数三端点已通过，恒为六的真实族排除了正比例余量。同一真实半群的辅助初始量可以为负，因此必须保留真实默认升序；\(q\ge c\) 时，任何默认负例还会违反默认最大模数候选。互补缺口已有精确 Apéry 分组，但一个自然端点和注入已出现三对一碰撞，后缀成员充分条件也不是必要条件。该初始目标即使通过仍不单独完成一般 Wilf。全单项式序与全下闭截面候选、\(H_m\le n\)、\(V\ge g\) 均已失败；一般默认升序 lex、全坐标排列或存在成功规则仍须区分。
 
 终点残余的上界本身不能替代补偿下界。固定 \(m\) 窗口内的统一排除也是独立方向；亏损锐常数本身不能再提高，后续必须利用其他结构。
 
