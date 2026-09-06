@@ -6,7 +6,7 @@
 
 本轮于 2026-09-06 启动。研究采用独立推导、相互复核与轻量精确计算；不联网搜索研究文献。Owner 另行允许 AI Forum 的查询、读帖、发帖和回复，论坛使用遵守其 README，发帖前须同步本地与远端。
 
-先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第十七批已证明全部 \(e\ge m/3\) 的 Wilf 不等式，并证明没有混合左二项和时、任意多纯幂链的 Wilf 定理，允许链长无界与共享顶端。运输完成精确四点方形内部集的全部 \(m<5d\)，以及两坐标支撑的末端目标 \(L_0\le4\)。循环与默认升序路线分别得到两个精确变分式和初始通量的严格次序边界。此前二次形状、小维三次形状、\(e\le3\) 与固定 multiplicity 有限约化仍有效；一般 \(e<m/3\) 的补偿机制尚未闭合。
+先读 [`output/RESULT.md`](output/RESULT.md) 获取完整阶段结果。第十八批证明：全部实际左父对图的非环边两两相交时，Wilf 不等式成立，允许任意平方环，不限制 conductor 或左元素数。由此得到全部 \(|L|\le3\lceil c/m\rceil\)，并为已证的全部 \(e\ge m/3\) 提供另一条证明。另证明 canonical Apéry 次数至多三且三次层至多使用三个 primitive 方向时的 Wilf 不等式。一般反例仍须含两条不交非环左父边，且满足 \(e<m/3\)、\(|L|>3\lceil c/m\rceil\)。此前纯幂链、运输、循环与默认升序结果继续有效；一般猜想尚未解决。
 
 ## 导航
 
@@ -121,6 +121,15 @@
 | [`work/review-ascending-renewal.md`](work/review-ascending-renewal.md) | 独立周期势函数、两个真实窗口、全部边界及程序范围的审查 |
 | [`work/low-density-structure.md`](work/low-density-structure.md) | 实际父图分数匹配、低密度全部分支与完整 \(e\ge m/3\) 定理 |
 | [`work/review-low-density-structure.md`](work/review-low-density-structure.md) | 星、三角形、纯三次根、实际碰撞和最终等号的独立全文审查 |
+| [`work/parent-matching-theorem.md`](work/parent-matching-theorem.md) | 全部非环实际左父边两两相交的 Wilf 定理、分数匹配推论与反例必要条件 |
+| [`work/low-left-boundary.md`](work/low-left-boundary.md) | 全部 \(n\le3q\) 的独立边界证明与模十三的两矩排除 |
+| [`work/review-low-left-boundary.md`](work/review-low-left-boundary.md) | 核心外 primitive、conductor 余数与完整剩余类证书的独立全文审查 |
+| [`work/small-matching-budget.md`](work/small-matching-budget.md) | 无环数限制的全部星形：三次影子、四五次纯尾链及四生成元窗口 |
+| [`work/review-small-matching-budget.md`](work/review-small-matching-budget.md) | 星形几何预算、唯一七项形状与实际值去重的独立审查 |
+| [`work/triangle-parent-budget.md`](work/triangle-parent-budget.md) | canonical 最大次数至多三且三次层至多三个方向的 Wilf 定理、二十八点差集与允许外平方的三角形 |
+| [`work/cubic-star-budget.md`](work/cubic-star-budget.md) | \(\nu_f<2\) 且有左纯三次时的独立 PP 预算，不限制混合叶数 |
+| [`work/review-cubic-star-budget.md`](work/review-cubic-star-budget.md) | 纯链、平方碰撞、加强核与任意叶吸收的逐式复核 |
+| [`work/review-small-matching-interface.md`](work/review-small-matching-interface.md) | 共同 canonical 几何接口、分支全文及相交边汇总的中央独立审查 |
 | [`work/additive-capacity.md`](work/additive-capacity.md) | 实际和值的精确未用容量、交换森林与允许共享顶端的多轴纯幂链定理 |
 | [`work/review-additive-capacity.md`](work/review-additive-capacity.md) | 纤维最小化、链归属、全部端点与两个真实预设例的独立审查 |
 | [`work/dense-completion.md`](work/dense-completion.md) | 精确方形内部集的全部 \(m<5d\)、全目标与全次序完整运输 |
@@ -146,11 +155,11 @@
 
 跨方向运输新增任意 \(q\) 维核心加至少 \(q-1\) 条纯轴分支的全目标定理，真实 multiplicity Apéry 应用给出 Wilf 充分条件，并在指定乘积下保持。真实小例首次数值覆盖非空最坏割与公共池。覆盖路线另精确判定完整树能否恢复全部重叠；真实 Helly 障碍证明某些半群的所有树均有损失，但已存实例仍有正证书。一般运输预算与优化覆盖的普遍非负性均未证明。
 
-零邻域正需求共用根池即可支付的范围已扩展至 \(m<5d\)，该范围的内部集也至多四点。第十七批进一步证明精确方形内部集在全部 \(m<5d\) 下的完整运输，覆盖任意新增点、全部目标与次序；其他内部形状仍需各自处理。对于任意 \(d\ge3\) 的两坐标支撑，顶点根和混合高层分配将剩余需求约化为两个源高度的图匹配亏损。本批证明末端目标 \(L_0=m-1-r\le4\) 的共同预算自动成立；森林、共同轴及旧单位通道条件仍有效，一般 \(L_0\ge5\) 未闭合。
+零邻域正需求共用根池即可支付的范围已扩展至 \(m<5d\)，该范围的内部集也至多四点。第十七批进一步证明精确方形内部集在全部 \(m<5d\) 下的完整运输，覆盖任意新增点、全部目标与次序；其他内部形状仍需各自处理。对于任意 \(d\ge3\) 的两坐标支撑，顶点根和混合高层分配将剩余需求约化为两个源高度的图匹配亏损。第十七批证明末端目标 \(L_0=m-1-r\le4\) 的共同预算自动成立；森林、共同轴及旧单位通道条件仍有效，一般 \(L_0\ge5\) 未闭合。
 
 最大模数的完整归约即使让所有分解变短，总收费也可无界增加；默认方向的完整交换同样可能减费。任意基础半群 \(H\) 的默认升序通量在明确阈值以后满足 \(A_H(z)=z+\kappa_H(z)\)、\(0\le\kappa_H\le q-1\)，其中 \(q\) 是最大 primitive。二倍缩放族的实际默认余量因此精确为 \(\mu_H+\kappa_H(c(H)+b)\)，其中 \(\mu_H=A_H(c(H))+c(H)-2g(H)\)。第十七批构造 \(\mu_H=6\)、conductor 无界的真实族，并证明同一高维半群的辅助 \(\mu\) 可以为负、默认 \(\mu\) 仍正；一般证明必须保留默认次序。全部重数三半群的默认初始量已通过，后缀成员关系另给出有限充分条件。一般默认初始量仍未判定，也不单独等价于 Wilf。
 
-直接加法预算已覆盖全部 \(e\ge m/3\)：实际左父图的分数匹配迫使剩余低密度结构为星、三角形或唯一纯三次根，全部右需求已逐分支支付。没有不同 primitive 混合左二项和时，另有不限制密度的多轴纯幂链定理，允许任意轴数、链长及共享顶端。此前的至多两个左分解值和右 primitive 数至少为左分解值数的定理仍有效。一般未用对容量现有实际和值纤维的精确式与交换森林下界，但尚未统一支付 \(e<m/3\) 且含混合左二项和的区域；普通余量也不能替代附加 PF 树误差。
+直接加法与 canonical 几何现已共同证明：全部实际非环左父边两两相交时，Wilf 成立。星形用三次影子和四五次纯尾链支付，四生成元的唯一剩余七项形状由 \(q=4,5\) 的右窗口直接计数；三角形允许任意外部平方。另有 canonical 最大次数至多三且三次层至多使用三个方向的定理，其唯一完整十项形状由二十八点差集排除。\(\nu_f<2\)、全部 \(n\le3q\) 和全部 \(e\ge m/3\) 均为推论；低左元素数及含左纯三次的子区域另保留不同机制的独立证明。没有混合左二项和的任意多纯幂链、至多两个左分解值和 \(R_P\ge h\) 定理继续有效。一般剩余区域必须有两条不交非环左父边，并满足 \(m>e(1+\nu_f)\)、\(n>3q\)、\(R_P<h\)。未用和值容量及交换森林的普遍支付仍未证明；普通余量也不能替代附加 PF 树误差。
 
 均匀星树在所有边际均为 \(2/t\) 的树分布中期望最优，但在 \(S_{181}\) 上仍给 \(-219/2\)，严格排除该整个平均策略。依赖支持选择的最佳星树把 \(S_{72},S_{89},S_{181}\) 的完整树证书区间收紧为 \([306,339]\)、\([409,495]\)、\([639,1441]\)。新增双中心最小割方法精确优化三例全部 501 个中心对，均不能改善对应最佳星树，尚未优化一般树。F 中心并不普遍最佳；58 个既有半群中发现五个真例，未发现 F 星证书为负的例子。
 

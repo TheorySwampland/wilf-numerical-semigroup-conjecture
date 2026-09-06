@@ -11,6 +11,8 @@
 | 结果 | 完整证明与复核 |
 | --- | --- |
 | \(e\le3\) 的 Wilf 不等式，包括 \(S=\mathbb N\) | [`modular-proof.md`](../work/modular-proof.md) 的二维下闭格基本域证明与 Apéry 推论；多方独立复核 |
+| 全部实际左父图的非环边两两相交时的 Wilf 不等式，允许任意平方环；特别包含 \(\nu_f<2\) | [`parent-matching-theorem.md`](../work/parent-matching-theorem.md)、[`small-matching-budget.md`](../work/small-matching-budget.md)、[`triangle-parent-budget.md`](../work/triangle-parent-budget.md)；分支及汇总见 [`中央独审`](../work/review-small-matching-interface.md) |
+| 全部 \(n=\lvert L\rvert\le3\lceil c/m\rceil\) 的 Wilf 不等式，不要求生成元密度 | [`parent-matching-theorem.md`](../work/parent-matching-theorem.md) 的匹配推论；独立边界与模十三证明见 [`low-left-boundary.md`](../work/low-left-boundary.md)、[`review-low-left-boundary.md`](../work/review-low-left-boundary.md) |
 | 全部 \(e\ge m/3\) 的 Wilf 不等式，不限制 conductor 或 genus；另有实际左父图的分数匹配充分条件 | [`low-density-structure.md`](../work/low-density-structure.md)、[`review-low-density-structure.md`](../work/review-low-density-structure.md)；低密度下星、三角形及纯三次根的全部分支已支付 |
 | \(c\le2m\) 的 Wilf 不等式及该范围全部等号情形 | [`counting-route.md`](../work/counting-route.md)，[`review-counting.md`](../work/review-counting.md) |
 | \(2m<c\le3m\)、\(\lvert S\cap[m,2m)\rvert\le2\) 的 Wilf 不等式 | 同上，含小参数的解析处理 |
@@ -22,6 +24,7 @@
 | 二维、坐标轴并、任意维方盒、完整子群柱体扩张的模端点下界 | [`modular-proof.md`](../work/modular-proof.md) |
 | 最大总次数至多二的全轴循环代表集，对全部目标均有 \(R\ge Q\)；真实 Apéry 应用满足 Wilf | [`quadratic-apery.md`](../work/quadratic-apery.md)，[`review-quadratic-apery.md`](../work/review-quadratic-apery.md) |
 | \(e\le4\)、canonical Apéry 分解最大总次数至多三的 Wilf 不等式；形状结论为 \(2\le d\le3\) 时 \(C\ge t\) | [`cubic-packing.md`](../work/cubic-packing.md)，[`review-cubic-packing.md`](../work/review-cubic-packing.md)；含完整十八类形状分类与逐类群排除证书 |
+| canonical Apéry 最大总次数至多三，且三次层至多使用三个 primitive 坐标时的 Wilf 不等式；一般三次层另有 \((e+1)s\ge4t\) 的影子充分条件 | [`triangle-parent-budget.md`](../work/triangle-parent-budget.md)、[`review-small-matching-interface.md`](../work/review-small-matching-interface.md)；全部非 multiplicity 坐标保留，完整十项形状用二十八点差集排除 |
 | 全次数的共享正进位位置、二分移位递推，以及 \(H=\sum\delta-U-N\) 的精确式 | [`correlated-carry.md`](../work/correlated-carry.md)，附从最短路独立重构的全目标核验 |
 | 联合后代剪枝及相对于原 A/B/C 规则的严格非冗余无限族 | [`pruning-benchmark.md`](../work/pruning-benchmark.md)；其中 \(e\le3\) 前提已由本地证明支持 |
 | 非单纯形下闭集的定量亏损界，以及固定 \(m\) 的有限 conductor 窗口 | [`deformation-route.md`](../work/deformation-route.md)，[`review-deformation.md`](../work/review-deformation.md)；锐化及独立审核见 [`deformation-sharpness.md`](../work/deformation-sharpness.md)、[`review-deformation-sharpness.md`](../work/review-deformation-sharpness.md) |
@@ -63,6 +66,85 @@ S_a=\langle3a+1,3a+2,\ldots,4a,12a+1,12a+2,12a+3\rangle,
 满足此联合证书而不满足所比较的任何一条原规则。这些节点在原剪枝树中确实可达。其全部后代恰有 8 个，定点遍历由访问 4 个节点减少为 1 个。对从根出发的 \(G=20\) 基准，两种规则都访问 1,405 个节点，未测到额外收益；不能将无限非冗余性误说成已测得大规模加速。
 
 ## 本批新增结论
+
+第十八批证明全部实际非环左父边两两相交的 Wilf 不等式，去掉了此前低左元素数、分数匹配小于二及平方环数量的限制。它同时推出全部 \(n\le3q\)，并为已有的全部 \(e\ge m/3\) 定理提供另一条证明。canonical 最大次数至多三且三次层至多使用三个坐标的形状，也在全部嵌入维数下闭合。本批以纸面证明、不同机制的交叉核对与独立全文审查为依据，没有运行新的数学程序；一般 Wilf 猜想仍未解决。
+
+### 相交左父边的全参数定理
+
+设 \(A=\operatorname{Ap}(S,m)\cap[1,c)\)，以全部实际 \(A\) 元素为顶点，只要 \(u+v\in A\) 就加入父边 \(\{u,v\}\)。允许环与 composite 端点，每个实际对只计一次。记 \(\nu_0(G)\) 为删去环后的普通匹配最大边数，\(\nu_f(G)\) 为环计双度的分数匹配数。新的结构结论为
+
+\[
+\boxed{\nu_0(G)\le1\quad\Longrightarrow\quad e|L|\ge c.}
+\]
+
+非环边两两相交的图只能是星或三角形。这个条件排除每一份混合左三次表达与纯左五次表达；它不限制环的数量，也不允许用一份选定分解图替换全部实际父图。
+
+星形由共同 canonical 截面的三次影子、四次或五次纯尾链及一个明确的四生成元窗口分支支付。三角形不能与纯左三次共存，其右三次层只能使用核心三坐标，或来自外轴的纯立方；全部外部平方也一并支付。完整汇总见 [相交左父边定理](../work/parent-matching-theorem.md)，两个分支见 [星形证明](../work/small-matching-budget.md)、[三角形证明](../work/triangle-parent-budget.md)，共同接口与最终覆盖见 [中央独立审查](../work/review-small-matching-interface.md)。
+
+### 三次影子与高次纯尾链
+
+在全部 \(d=e-1\) 个非 multiplicity primitive 坐标上，取一份向下闭且按实际 Apéry 值单射的 canonical 截面 \(B\)。若最大次数至多三，令 \(F\) 为三次层，\(t=|F|\)，\(s=|\partial F|\) 为其二次前驱数。每个前驱的高度为一，全部潜在方向权和为 \(d+2\)，三次后继按父方向合计使用 \(3t\)。所以
+
+\[
+C(B)\ge(d+2)s-3t=(e+1)s-3t,
+\qquad W=K-H\ge(e+1)s-4t.
+\]
+
+这里使用既有的 \(K\ge C(B)\) 和 \(H\le t\)。\(d\) 包含全部右 primitive 坐标，不能换成三次层的活跃方向数，也不需要补齐或修改二次层。
+
+星形三次单项式是 \(a^3,a^2b_i,ab_i^2,b_i^3\) 及外轴纯立方的任意子集。共享的中心平方只计一次，逐叶去重给出 \(3s\ge2t\)，非空三次层还满足 \(3s-2t\ge1\)。因此 \(e\ge5\) 的三次星形立即通过；\(e\le4\) 的三次端点使用此前独立完成的形状定理。
+
+存在更高次数时，只可能有同一轴 \(a\) 的四次或五次纯尾链。它在二次影子之外补充 \(a^2,a^3,a^4\) 的高度和缺失后继容量，支付更高次的 \(J'\)。四生成元仅剩完整七项三次星与四次纯尾链的配置：全部右窗口强制 \(q\in\{4,5\}\)，canonical 集大小至多十八；两种情形分别有 \(n\ge18\)、\(n\ge23\)，足以直接支付 \(c\)。若尾链达到五次，同一完整七项配置反而迫使左 \(4a\) 与右窗口矛盾，不能存在。全参数证明及局部预算边界见 [星形正文](../work/small-matching-budget.md) 和 [独立审稿](../work/review-small-matching-budget.md)。
+
+### 三次层至多三个方向
+
+本节保持 canonical 最大次数至多三的前提。对任意三次层，若活跃方向数为 \(r\)，则加权前驱计数给出 \(3t\le(r+2)s\)。因此 \(r\le3,e\ge6\) 时，前述几何预算已经足够。
+
+在 \(e=5\) 时，三坐标的非完整三次层仍满足 \(2t\le3s\)。唯一例外候选是完整十项三次层，它强制 \(\Delta_3^3\subseteq B\)。取 \(E=\Delta_2^3,D=\Delta_1^3\)，则 \(E+D\subseteq B\) 使线性标签在差集上也单射，但
+
+\[
+|E-D|=10+3\cdot6=28,
+\qquad |B|\le20+5=25,
+\]
+
+矛盾。结合此前 \(e\le4\) 的端点，得到
+
+\[
+\boxed{\max\deg B\le3,
+\quad\text{三次层至多使用三个坐标}
+\quad\Longrightarrow\quad W\ge0.}
+\]
+
+允许三角形外的平方时，canonical 三次层再添若干互异外轴纯立方。非完整核心仍满足影子比例；完整核心在 \(e\ge6\) 由几何预算支付，在 \(e=5\) 时整个 \(B\) 仍至多二十六点，继续被二十八点差集排除。因此三角形推论也无需限制分数匹配数。全部范围、实际碰撞与共同截面的处理见 [三方向正文](../work/triangle-parent-budget.md) 及 [中央独审](../work/review-small-matching-interface.md)。
+
+### 低左元素数与独立 PP 证明
+
+对任意非空实际左 Apéry 集，最大实际左值 \(x_*\) 为父图孤立点。令 \(N=n-q\)，既有分数匹配证书给出
+
+\[
+N\ge q\nu_f(G)+\lambda_{x_*},\qquad
+e(1+\nu_f(G))\ge m\Longrightarrow W>0.
+\]
+
+由 \(n\le3q\) 得 \(\nu_f<2\)，继而 \(\nu_0\le1\)，所以
+
+\[
+\boxed{n\le3q\quad\Longrightarrow\quad W\ge0.}
+\]
+
+当 \(e\ge m/3\) 时，\(\nu_f<2\) 使用结构定理，\(\nu_f\ge2\) 使用匹配证书，同样得到 Wilf。空左 Apéry、普通半群与 \(\mathbb N\) 均另有直接边界证明。
+
+本批还保留两份不同机制的证明。第一份从旧低密度分类直接补齐 \(N=2q\) 的完整二次核边界，核心外链权强迫 \(p\le4\)；最后的 \(m=13,e=4\) 配置既能由 conductor 余数支付，也被完整剩余类的一次、二次矩排除，见 [低左元素数正文](../work/low-left-boundary.md) 与 [独审](../work/review-low-left-boundary.md)。第二份用实际 PP 保留池、右候选的取整界和加强核，证明 \(\nu_f<2\) 且有纯左三次时任意多混合叶均可支付，见 [全叶数 PP 预算](../work/cubic-star-budget.md) 与 [独审](../work/review-cubic-star-budget.md)。后者有明确的分数匹配前提，不被冒称为任意平方环的独立 PP 证明。
+
+这些结论尚未解决一般图。一个可能的反例现在必须同时具有两条不交非环实际左父边，并满足
+
+\[
+m>e(1+\nu_f(G)),\qquad e<m/3,\qquad n>3q.
+\]
+
+已有的 \(R_P\ge h\)、无混合左二项和及其他充分区域也继续有效。必要条件不能当作反例构造的充分条件。
+
+## 第十七批结构结论
 
 第十七批证明全部 \(e\ge m/3\) 的 Wilf 不等式，并把单轴左链扩展为允许共享顶端的任意多纯幂链。运输路线完成精确方形内部集的整个 \(m<5d\) 区域，以及两坐标支撑的末端目标 \(L_0\le4\)。另两路给出固定循环标签的精确最坏值公式和默认初始通量的严格次序边界。六路定稿均经独立全文复核，一般 Wilf 猜想仍未解决；这些结论不主张文献新颖性。
 
@@ -1441,6 +1523,7 @@ W=\frac{2r^3+10r-3}{3}>0.
 | 多轴纯幂链与实际和值容量 | 两个预设真实半群，完整左右 Apéry、允许对纤维与共享顶的两种归属；单次主体 0.001034 CPU 秒，设十秒 CPU 硬限 | 两例代替任意轴数、链长的定理，或一般交换森林已支付全部缺额 |
 | 默认初始量恒定族 | 仅 \(m=5,10\)，全部有限分解、低点后继、最大模数窗口及后缀成员表；单次主体 0.000533 CPU 秒，设两秒 CPU 硬限 | 初始量一般非负、辅助负值是默认反例，或两例覆盖所有排序 |
 | 三分之一密度、方形全部稠密层、末端图预算与循环变分式 | 四篇完整纸面证明及独立全文审查，数学程序零次 | \(e<m/3\)、其他内部形状、一般 \(L_0\ge5\) 或两个循环最大值已统一支付 |
+| 第十八批相交左父边、任意星形、三方向三次层与低左元素数 | 全部新增定理及独立审查均为纸面工作，数学程序零次；低维三次端点沿用既有完整分类 | 含两条不交非环父边的一般图已经支付，或本批重新运行了旧形状分类 |
 
 涉及计算的正式结果附脚本、命令与机器可读输出；纯纸面定理不虚构计算记录。两种覆盖边界搜索合计约 6 秒，截断反例发现约 0.012 秒。关键证书以精确整数、独立加法闭包或有理计算复核；一轮暴露点搜索使用 SciPy 线性规划作为筛选工具，不作为证明。没有重跑输入论文需要大规模集群的范围。证明复核采用独立推导和不同算法；本轮未做 Lean 形式化。
 
@@ -1448,7 +1531,9 @@ W=\frac{2r^3+10r-3}{3}>0.
 
 最有信息增益的问题仍是半群结构如何强制 \(K\ge H\)。相关分解把问题定位为高次移位误差之和如何受几何层数、未用正进位位置和负进位共同控制；\(C\ge J\) 与 \(C\ge J'\) 均已否定，不再要求普遍逐项支付。次数至多二、以及 \(d\le3\) 的三次形状已完整覆盖；后续几何反例搜索至少同时满足未覆盖次数与维数、\(C\ge2\) 和 \(R_{\min}+m(C+1)\le Q\)。现有 48 秒启发式搜索没有满足该筛选的样本，不构成证明。
 
-第十七批已覆盖全部 \(e\ge m/3\)，以及没有不同 primitive 混合左二项和的任意多纯幂链。直接加法的核心剩余区域因此必须满足 \(R_P<h,e<m/3\)，且确有混合左二项和。应结合实际父图的分数匹配、按和值分组的精确未用容量及交换森林，寻找不依赖 \(N\le2q\) 的共同预算；普通余量仍不能替代附加 PF 树误差。精确方形内部集的整个 \(m<5d\) 已闭合，运输应转向其他内部形状或更宽基数。两坐标支撑的 \(L_0\le4\) 也已支付；一般 \(L_0\ge5\) 仍需未用根与负纤维控制两层亏损，真正的指定证书失败必须具有 \(H>0\)。
+第十八批已覆盖全部非环实际左父边两两相交的图，允许任意平方环，也已证明全部 \(n\le3q\)。结合此前全部 \(e\ge m/3\)、多轴纯幂链与 \(R_P\ge h\) 的定理，一般剩余区域必须有两条不交非环父边，并满足 \(R_P<h\)、\(m>e(1+\nu_f)\)、\(e<m/3\)、\(n>3q\)。应把实际父图、共同 canonical 高次层、按和值分组的未用容量及交换森林结合起来，研究这些已经出现两个不交父对的结构；不再把星形或三角形作为未决瓶颈。canonical 最大次数至多三且三次层至多三个方向时已完整支付；保持最大次数前提的更一般形状也先检查 \((e+1)|\partial F|\ge4|F|\)。普通余量仍不能替代附加 PF 树误差。
+
+精确方形内部集的整个 \(m<5d\) 已闭合，运输应转向其他内部形状或更宽基数。两坐标支撑的 \(L_0\le4\) 也已支付；一般 \(L_0\ge5\) 仍需未用根与负纤维控制两层亏损，真正的指定证书失败必须具有 \(H>0\)。
 
 完整循环三次球的高赋值尾部已由 \(d\le43\) 的统一界闭合。保留全部二次点时，最坏超载与最坏 \(H-C\) 现有两个精确的面集变分式；应直接控制其逐纤维选择与联合影子成本，不能把两个目标混用。固定轴标签允许同时保留全部相对唯一正候选，缺失重数与补集不变量不能额外强迫删点；全同型单轴族要求具体普通二元和的平移重叠。尚未取得违反证书的合法轴系统，任意换代表也未保证真实 Apéry 实现。固定商的无限兼容构造不能替代完整标签。覆盖方面，三个困难实例的全部双中心对均无改善，一般树的累计误差仍待新机制。
 
