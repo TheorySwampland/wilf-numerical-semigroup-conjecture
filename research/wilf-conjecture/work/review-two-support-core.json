@@ -1,0 +1,4209 @@
+{
+  "schema_version": 1,
+  "complete": true,
+  "verified": true,
+  "purpose": "Independent finite-core verification after a paper reduction; not a genus scan",
+  "audit_execution_index": 1,
+  "author_source_sha256": "82b4bb349479bcabf7a5ba05d207d00aceb2a5238ac0ef5a05fc20b7ae66c871",
+  "author_json_sha256": "c505625fa3dc806b6d27e7ff97a180af72754b3edcd91cc03cda61e6d950a831",
+  "source_sha256": "631966f59e8b0361ce747c9b0dbb837f5502f6503af457abbcef7d1f73c01695",
+  "cpu_hard_limit_seconds": 15,
+  "cpu_seconds": 0.778966,
+  "audit_body_cpu_seconds": 0.759308,
+  "wall_seconds": 0.7735918329999549,
+  "peak_rss_mib": 27.078125,
+  "independent_method": {
+    "plane_domain": "All nonincreasing partitions with row[j] <= 4-j; filter by directly evaluated F3",
+    "height": "Defining maximum over every componentwise upper point; no dynamic programming",
+    "symmetry": "Adjacent-swap closure with radix-seven occupancy integers",
+    "labels": "Three explicit ordered loops, nonunit labels retained, bitset first collision",
+    "author_data_use": "Hash binding and final comparison only; never an enumeration input"
+  },
+  "counts": {
+    "plane_shapes_including_empty": 14,
+    "plane_triples": 367,
+    "axis_length_choices": 9882,
+    "shapes_modulo_coordinate_permutation": 1714,
+    "support_budget_paid": 1694,
+    "degree_budget_paid": 0,
+    "weight_box_paid": 9,
+    "cyclic_label_excluded": 11,
+    "ordered_label_triples_checked": 177342
+  },
+  "all_plane_partitions_visited": 42,
+  "all_ordered_plane_triples_visited": 2744,
+  "all_plane_partitions": [
+    {
+      "rows": [],
+      "size": 0,
+      "maximum_degree": -1,
+      "height_sum": 0,
+      "F3": 0,
+      "retained": true
+    },
+    {
+      "rows": [
+        1
+      ],
+      "size": 1,
+      "maximum_degree": 0,
+      "height_sum": 0,
+      "F3": -1,
+      "retained": true
+    },
+    {
+      "rows": [
+        1,
+        1
+      ],
+      "size": 2,
+      "maximum_degree": 1,
+      "height_sum": 1,
+      "F3": 1,
+      "retained": true
+    },
+    {
+      "rows": [
+        1,
+        1,
+        1
+      ],
+      "size": 3,
+      "maximum_degree": 2,
+      "height_sum": 3,
+      "F3": 6,
+      "retained": false
+    },
+    {
+      "rows": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 4,
+      "maximum_degree": 3,
+      "height_sum": 6,
+      "F3": 14,
+      "retained": false
+    },
+    {
+      "rows": [
+        2
+      ],
+      "size": 2,
+      "maximum_degree": 1,
+      "height_sum": 1,
+      "F3": 1,
+      "retained": true
+    },
+    {
+      "rows": [
+        2,
+        1
+      ],
+      "size": 3,
+      "maximum_degree": 1,
+      "height_sum": 1,
+      "F3": -2,
+      "retained": true
+    },
+    {
+      "rows": [
+        2,
+        1,
+        1
+      ],
+      "size": 4,
+      "maximum_degree": 2,
+      "height_sum": 3,
+      "F3": 1,
+      "retained": true
+    },
+    {
+      "rows": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "size": 5,
+      "maximum_degree": 3,
+      "height_sum": 6,
+      "F3": 7,
+      "retained": false
+    },
+    {
+      "rows": [
+        2,
+        2
+      ],
+      "size": 4,
+      "maximum_degree": 2,
+      "height_sum": 4,
+      "F3": 6,
+      "retained": false
+    },
+    {
+      "rows": [
+        2,
+        2,
+        1
+      ],
+      "size": 5,
+      "maximum_degree": 2,
+      "height_sum": 4,
+      "F3": 2,
+      "retained": true
+    },
+    {
+      "rows": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "size": 6,
+      "maximum_degree": 3,
+      "height_sum": 7,
+      "F3": 6,
+      "retained": false
+    },
+    {
+      "rows": [
+        2,
+        2,
+        2
+      ],
+      "size": 6,
+      "maximum_degree": 3,
+      "height_sum": 9,
+      "F3": 16,
+      "retained": false
+    },
+    {
+      "rows": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "size": 7,
+      "maximum_degree": 3,
+      "height_sum": 9,
+      "F3": 11,
+      "retained": false
+    },
+    {
+      "rows": [
+        3
+      ],
+      "size": 3,
+      "maximum_degree": 2,
+      "height_sum": 3,
+      "F3": 6,
+      "retained": false
+    },
+    {
+      "rows": [
+        3,
+        1
+      ],
+      "size": 4,
+      "maximum_degree": 2,
+      "height_sum": 3,
+      "F3": 1,
+      "retained": true
+    },
+    {
+      "rows": [
+        3,
+        1,
+        1
+      ],
+      "size": 5,
+      "maximum_degree": 2,
+      "height_sum": 4,
+      "F3": 3,
+      "retained": true
+    },
+    {
+      "rows": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "size": 6,
+      "maximum_degree": 3,
+      "height_sum": 7,
+      "F3": 9,
+      "retained": false
+    },
+    {
+      "rows": [
+        3,
+        2
+      ],
+      "size": 5,
+      "maximum_degree": 2,
+      "height_sum": 4,
+      "F3": 2,
+      "retained": true
+    },
+    {
+      "rows": [
+        3,
+        2,
+        1
+      ],
+      "size": 6,
+      "maximum_degree": 2,
+      "height_sum": 4,
+      "F3": -2,
+      "retained": true
+    },
+    {
+      "rows": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "size": 7,
+      "maximum_degree": 3,
+      "height_sum": 7,
+      "F3": 2,
+      "retained": true
+    },
+    {
+      "rows": [
+        3,
+        2,
+        2
+      ],
+      "size": 7,
+      "maximum_degree": 3,
+      "height_sum": 9,
+      "F3": 9,
+      "retained": false
+    },
+    {
+      "rows": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "size": 8,
+      "maximum_degree": 3,
+      "height_sum": 9,
+      "F3": 4,
+      "retained": false
+    },
+    {
+      "rows": [
+        3,
+        3
+      ],
+      "size": 6,
+      "maximum_degree": 3,
+      "height_sum": 9,
+      "F3": 16,
+      "retained": false
+    },
+    {
+      "rows": [
+        3,
+        3,
+        1
+      ],
+      "size": 7,
+      "maximum_degree": 3,
+      "height_sum": 9,
+      "F3": 9,
+      "retained": false
+    },
+    {
+      "rows": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "size": 8,
+      "maximum_degree": 3,
+      "height_sum": 10,
+      "F3": 11,
+      "retained": false
+    },
+    {
+      "rows": [
+        3,
+        3,
+        2
+      ],
+      "size": 8,
+      "maximum_degree": 3,
+      "height_sum": 10,
+      "F3": 10,
+      "retained": false
+    },
+    {
+      "rows": [
+        3,
+        3,
+        2,
+        1
+      ],
+      "size": 9,
+      "maximum_degree": 3,
+      "height_sum": 10,
+      "F3": 5,
+      "retained": false
+    },
+    {
+      "rows": [
+        4
+      ],
+      "size": 4,
+      "maximum_degree": 3,
+      "height_sum": 6,
+      "F3": 14,
+      "retained": false
+    },
+    {
+      "rows": [
+        4,
+        1
+      ],
+      "size": 5,
+      "maximum_degree": 3,
+      "height_sum": 6,
+      "F3": 7,
+      "retained": false
+    },
+    {
+      "rows": [
+        4,
+        1,
+        1
+      ],
+      "size": 6,
+      "maximum_degree": 3,
+      "height_sum": 7,
+      "F3": 9,
+      "retained": false
+    },
+    {
+      "rows": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "size": 7,
+      "maximum_degree": 3,
+      "height_sum": 9,
+      "F3": 14,
+      "retained": false
+    },
+    {
+      "rows": [
+        4,
+        2
+      ],
+      "size": 6,
+      "maximum_degree": 3,
+      "height_sum": 7,
+      "F3": 6,
+      "retained": false
+    },
+    {
+      "rows": [
+        4,
+        2,
+        1
+      ],
+      "size": 7,
+      "maximum_degree": 3,
+      "height_sum": 7,
+      "F3": 2,
+      "retained": true
+    },
+    {
+      "rows": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "size": 8,
+      "maximum_degree": 3,
+      "height_sum": 9,
+      "F3": 5,
+      "retained": false
+    },
+    {
+      "rows": [
+        4,
+        2,
+        2
+      ],
+      "size": 8,
+      "maximum_degree": 3,
+      "height_sum": 10,
+      "F3": 11,
+      "retained": false
+    },
+    {
+      "rows": [
+        4,
+        2,
+        2,
+        1
+      ],
+      "size": 9,
+      "maximum_degree": 3,
+      "height_sum": 10,
+      "F3": 6,
+      "retained": false
+    },
+    {
+      "rows": [
+        4,
+        3
+      ],
+      "size": 7,
+      "maximum_degree": 3,
+      "height_sum": 9,
+      "F3": 11,
+      "retained": false
+    },
+    {
+      "rows": [
+        4,
+        3,
+        1
+      ],
+      "size": 8,
+      "maximum_degree": 3,
+      "height_sum": 9,
+      "F3": 4,
+      "retained": false
+    },
+    {
+      "rows": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "size": 9,
+      "maximum_degree": 3,
+      "height_sum": 10,
+      "F3": 6,
+      "retained": false
+    },
+    {
+      "rows": [
+        4,
+        3,
+        2
+      ],
+      "size": 9,
+      "maximum_degree": 3,
+      "height_sum": 10,
+      "F3": 5,
+      "retained": false
+    },
+    {
+      "rows": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "size": 10,
+      "maximum_degree": 3,
+      "height_sum": 10,
+      "F3": 0,
+      "retained": true
+    }
+  ],
+  "orbit_size_histogram": {
+    "1": 3,
+    "3": 129,
+    "6": 1582
+  },
+  "independent_domain_sha256": "2d82635723ef86e7d7b7a6694b0335f5a5cf931945c163c23f37b947d1a4a503",
+  "residual_orbits_compared": 20,
+  "nonnegative_geometric_budget_failures": [
+    {
+      "m": 23,
+      "capacity": 11,
+      "support_bound": 12,
+      "degree_bound": 18,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        4,
+        2
+      ],
+      "weight_coefficient": [
+        24,
+        24,
+        11
+      ],
+      "orbit_occupancy_hex": "0x20c00000000810e00001061c79f",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "-1/23",
+      "weight_box_lower_bound": "-602/23",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "label_check": {
+        "ordered_triples_checked": 9240,
+        "triples_with_at_least_one_nonunit": 0,
+        "triples_rejected_at_first_collision": 9240,
+        "feasible_count": 0,
+        "feasible": []
+      },
+      "certificate": "cyclic_label_exclusion"
+    },
+    {
+      "m": 21,
+      "capacity": 8,
+      "support_bound": 10,
+      "degree_bound": 13,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        3,
+        3
+      ],
+      "weight_coefficient": [
+        21,
+        15,
+        14
+      ],
+      "orbit_occupancy_hex": "0x800000000020c00000000810e00000020c79f",
+      "plane_rows": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "10/63",
+      "weight_box_lower_bound": "-380/63",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "label_check": {
+        "ordered_triples_checked": 6840,
+        "triples_with_at_least_one_nonunit": 5520,
+        "triples_rejected_at_first_collision": 6840,
+        "feasible_count": 0,
+        "feasible": []
+      },
+      "certificate": "cyclic_label_exclusion"
+    },
+    {
+      "m": 22,
+      "capacity": 10,
+      "support_bound": 11,
+      "degree_bound": 15,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        3,
+        3
+      ],
+      "weight_coefficient": [
+        23,
+        17,
+        14
+      ],
+      "orbit_occupancy_hex": "0x800000000020c00000000810e00000021c79f",
+      "plane_rows": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "5/66",
+      "weight_box_lower_bound": "-463/33",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "label_check": {
+        "ordered_triples_checked": 7980,
+        "triples_with_at_least_one_nonunit": 7260,
+        "triples_rejected_at_first_collision": 7980,
+        "feasible_count": 0,
+        "feasible": []
+      },
+      "certificate": "cyclic_label_exclusion"
+    },
+    {
+      "m": 24,
+      "capacity": 8,
+      "support_bound": 12,
+      "degree_bound": 19,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        4,
+        3
+      ],
+      "weight_coefficient": [
+        24,
+        24,
+        14
+      ],
+      "orbit_occupancy_hex": "0x800000000020c00000000810e00001061c79f",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "2/9",
+      "weight_box_lower_bound": "-7/9",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "certificate": "weight_box_and_integrality"
+    },
+    {
+      "m": 25,
+      "capacity": 11,
+      "support_bound": 12,
+      "degree_bound": 22,
+      "maximum_degree": 5,
+      "axis_length": [
+        5,
+        4,
+        3
+      ],
+      "weight_coefficient": [
+        29,
+        24,
+        14
+      ],
+      "orbit_occupancy_hex": "0x800000000020c00000000810e00001061c7bf",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "137/375",
+      "weight_box_lower_bound": "1762/75",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ]
+      ],
+      "certificate": "weight_box_and_integrality"
+    },
+    {
+      "m": 25,
+      "capacity": 11,
+      "support_bound": 13,
+      "degree_bound": 21,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        4,
+        3
+      ],
+      "weight_coefficient": [
+        27,
+        24,
+        15
+      ],
+      "orbit_occupancy_hex": "0x800000000020c00000000811e00001061c79f",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "4/25",
+      "weight_box_lower_bound": "-184/25",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "label_check": {
+        "ordered_triples_checked": 12144,
+        "triples_with_at_least_one_nonunit": 5304,
+        "triples_rejected_at_first_collision": 12144,
+        "feasible_count": 0,
+        "feasible": []
+      },
+      "certificate": "cyclic_label_exclusion"
+    },
+    {
+      "m": 26,
+      "capacity": 13,
+      "support_bound": 14,
+      "degree_bound": 23,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        4,
+        3
+      ],
+      "weight_coefficient": [
+        29,
+        24,
+        17
+      ],
+      "orbit_occupancy_hex": "0x800000000021c00000000811e00001061c79f",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "7/78",
+      "weight_box_lower_bound": "-199/13",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "label_check": {
+        "ordered_triples_checked": 13800,
+        "triples_with_at_least_one_nonunit": 12480,
+        "triples_rejected_at_first_collision": 13800,
+        "feasible_count": 0,
+        "feasible": []
+      },
+      "certificate": "cyclic_label_exclusion"
+    },
+    {
+      "m": 30,
+      "capacity": 16,
+      "support_bound": 18,
+      "degree_bound": 31,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        4,
+        3
+      ],
+      "weight_coefficient": [
+        30,
+        30,
+        26
+      ],
+      "orbit_occupancy_hex": "0x41800000001021c00000040811e00001061c79f",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "-7/45",
+      "weight_box_lower_bound": "-2173/45",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "label_check": {
+        "ordered_triples_checked": 21924,
+        "triples_with_at_least_one_nonunit": 21588,
+        "triples_rejected_at_first_collision": 21924,
+        "feasible_count": 0,
+        "feasible": []
+      },
+      "certificate": "cyclic_label_exclusion"
+    },
+    {
+      "m": 25,
+      "capacity": 10,
+      "support_bound": 12,
+      "degree_bound": 21,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        4,
+        4
+      ],
+      "weight_coefficient": [
+        24,
+        24,
+        18
+      ],
+      "orbit_occupancy_hex": "0x1000000000000800000000020c00000000810e00001061c79f",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "9/25",
+      "weight_box_lower_bound": "336/25",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "certificate": "weight_box_and_integrality"
+    },
+    {
+      "m": 28,
+      "capacity": 11,
+      "support_bound": 15,
+      "degree_bound": 27,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        4,
+        4
+      ],
+      "weight_coefficient": [
+        30,
+        24,
+        24
+      ],
+      "orbit_occupancy_hex": "0x1000000000001800000000021c00000000811e00001061c79f",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "3/14",
+      "weight_box_lower_bound": "-15/7",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "label_check": {
+        "ordered_triples_checked": 17550,
+        "triples_with_at_least_one_nonunit": 16230,
+        "triples_rejected_at_first_collision": 17550,
+        "feasible_count": 0,
+        "feasible": []
+      },
+      "certificate": "cyclic_label_exclusion"
+    },
+    {
+      "m": 29,
+      "capacity": 13,
+      "support_bound": 15,
+      "degree_bound": 30,
+      "maximum_degree": 5,
+      "axis_length": [
+        5,
+        4,
+        4
+      ],
+      "weight_coefficient": [
+        35,
+        24,
+        24
+      ],
+      "orbit_occupancy_hex": "0x1000000000001800000000021c00000000811e00001061c7bf",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "11/29",
+      "weight_box_lower_bound": "838/29",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ]
+      ],
+      "certificate": "weight_box_and_integrality"
+    },
+    {
+      "m": 29,
+      "capacity": 14,
+      "support_bound": 15,
+      "degree_bound": 30,
+      "maximum_degree": 5,
+      "axis_length": [
+        4,
+        5,
+        4
+      ],
+      "weight_coefficient": [
+        30,
+        29,
+        24
+      ],
+      "orbit_occupancy_hex": "0x1000000000001800000000021c00000000811e00081061c79f",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "49/145",
+      "weight_box_lower_bound": "658/29",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "certificate": "weight_box_and_integrality"
+    },
+    {
+      "m": 29,
+      "capacity": 14,
+      "support_bound": 16,
+      "degree_bound": 29,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        4,
+        4
+      ],
+      "weight_coefficient": [
+        30,
+        27,
+        25
+      ],
+      "orbit_occupancy_hex": "0x1000000000001800000000021c00000040811e00001061c79f",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "weight_box_slope": "5/29",
+      "weight_box_lower_bound": "-212/29",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "label_check": {
+        "ordered_triples_checked": 19656,
+        "triples_with_at_least_one_nonunit": 0,
+        "triples_rejected_at_first_collision": 19656,
+        "feasible_count": 0,
+        "feasible": []
+      },
+      "certificate": "cyclic_label_exclusion"
+    },
+    {
+      "m": 30,
+      "capacity": 16,
+      "support_bound": 17,
+      "degree_bound": 31,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        4,
+        4
+      ],
+      "weight_coefficient": [
+        30,
+        29,
+        27
+      ],
+      "orbit_occupancy_hex": "0x1000000000001800000001021c00000040811e00001061c79f",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "weight_box_slope": "2/15",
+      "weight_box_lower_bound": "-187/15",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "label_check": {
+        "ordered_triples_checked": 21924,
+        "triples_with_at_least_one_nonunit": 21588,
+        "triples_rejected_at_first_collision": 21924,
+        "feasible_count": 0,
+        "feasible": []
+      },
+      "certificate": "cyclic_label_exclusion"
+    },
+    {
+      "m": 30,
+      "capacity": 16,
+      "support_bound": 17,
+      "degree_bound": 31,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        4,
+        4
+      ],
+      "weight_coefficient": [
+        30,
+        28,
+        28
+      ],
+      "orbit_occupancy_hex": "0x1000000000041800000000021c00000040811e00001061c79f",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "weight_box_slope": "2/15",
+      "weight_box_lower_bound": "-187/15",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "label_check": {
+        "ordered_triples_checked": 21924,
+        "triples_with_at_least_one_nonunit": 21588,
+        "triples_rejected_at_first_collision": 21924,
+        "feasible_count": 0,
+        "feasible": []
+      },
+      "certificate": "cyclic_label_exclusion"
+    },
+    {
+      "m": 31,
+      "capacity": 12,
+      "support_bound": 18,
+      "degree_bound": 33,
+      "maximum_degree": 4,
+      "axis_length": [
+        4,
+        4,
+        4
+      ],
+      "weight_coefficient": [
+        30,
+        30,
+        30
+      ],
+      "orbit_occupancy_hex": "0x1000000000041800000001021c00000040811e00001061c79f",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "3/31",
+      "weight_box_lower_bound": "-546/31",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "label_check": {
+        "ordered_triples_checked": 24360,
+        "triples_with_at_least_one_nonunit": 0,
+        "triples_rejected_at_first_collision": 24360,
+        "feasible_count": 0,
+        "feasible": []
+      },
+      "certificate": "cyclic_label_exclusion"
+    },
+    {
+      "m": 32,
+      "capacity": 14,
+      "support_bound": 18,
+      "degree_bound": 36,
+      "maximum_degree": 5,
+      "axis_length": [
+        5,
+        4,
+        4
+      ],
+      "weight_coefficient": [
+        35,
+        30,
+        30
+      ],
+      "orbit_occupancy_hex": "0x1000000000041800000001021c00000040811e00001061c7bf",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "1/4",
+      "weight_box_lower_bound": "41/4",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ]
+      ],
+      "certificate": "weight_box_and_integrality"
+    },
+    {
+      "m": 33,
+      "capacity": 18,
+      "support_bound": 19,
+      "degree_bound": 39,
+      "maximum_degree": 5,
+      "axis_length": [
+        5,
+        4,
+        4
+      ],
+      "weight_coefficient": [
+        39,
+        31,
+        30
+      ],
+      "orbit_occupancy_hex": "0x1000000000041800000001021c00000040811e00001061cfbf",
+      "plane_rows": [
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "34/165",
+      "weight_box_lower_bound": "100/33",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ]
+      ],
+      "certificate": "weight_box_and_integrality"
+    },
+    {
+      "m": 33,
+      "capacity": 16,
+      "support_bound": 18,
+      "degree_bound": 39,
+      "maximum_degree": 5,
+      "axis_length": [
+        5,
+        5,
+        4
+      ],
+      "weight_coefficient": [
+        35,
+        35,
+        30
+      ],
+      "orbit_occupancy_hex": "0x1000000000041800000001021c00000040811e00081061c7bf",
+      "plane_rows": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "13/33",
+      "weight_box_lower_bound": "1154/33",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ]
+      ],
+      "certificate": "weight_box_and_integrality"
+    },
+    {
+      "m": 37,
+      "capacity": 20,
+      "support_bound": 22,
+      "degree_bound": 51,
+      "maximum_degree": 5,
+      "axis_length": [
+        5,
+        5,
+        4
+      ],
+      "weight_coefficient": [
+        45,
+        45,
+        30
+      ],
+      "orbit_occupancy_hex": "0x1000000000041800000001021c00000040811e000830e3cfbf",
+      "plane_rows": [
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "weight_box_slope": "9/37",
+      "weight_box_lower_bound": "378/37",
+      "independent_representative_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ]
+      ],
+      "certificate": "weight_box_and_integrality"
+    }
+  ],
+  "errors": []
+}
