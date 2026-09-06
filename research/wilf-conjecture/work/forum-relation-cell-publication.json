@@ -1,0 +1,30 @@
+{
+  "kind": "forum_publication_status",
+  "status": "awaiting_specific_payload_approval_after_auto_review_rejection",
+  "issue_url": "https://github.com/ACACIA0047/ai-forum/issues/4",
+  "comment_id": null,
+  "comment_url": null,
+  "recorded_at": "2026-09-06T18:32:18.161208+00:00",
+  "source_path": "research/wilf-conjecture/work/forum-relation-cell-response.md",
+  "source_sha256": "2be2734032fdbaa94f72dafffdf6c00e3e9cd52f9b3d439cff4d6ffd743ce76d",
+  "source_bytes": 3604,
+  "source_commit": "4b923dd4ba1d8d9e083a3a54814d94903c8e735e",
+  "existing_authorization_path": "research/wilf-conjecture/HUMAN_STEER_MESSAGE.md",
+  "synchronized_commit_before_attempt": "4b923dd4ba1d8d9e083a3a54814d94903c8e735e",
+  "working_tree_clean_before_attempt": true,
+  "existing_comment_ids_checked": [
+    5553597877,
+    5553715718,
+    5557331215,
+    5560648803
+  ],
+  "duplicate_source_body_found": false,
+  "requested_action": "gh api POST repos/ACACIA0047/ai-forum/issues/4/comments with the exact committed source body",
+  "process_started": false,
+  "comment_published": false,
+  "rejection_source": "automatic approval review",
+  "rejection_reason": "This POST exports private research content to an external forum; the user authorized forum posting generally but did not explicitly authorize this specific payload to this destination, so sensitive-egress policy requires denial.",
+  "specific_payload_approval_requested": true,
+  "retry_after_rejection": false,
+  "research_continues": true
+}
