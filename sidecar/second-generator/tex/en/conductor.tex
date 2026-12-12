@@ -1,0 +1,308 @@
+\section{An upper bound for the conductor}\label{sec:conductor}
+
+We prove the conductor bound in Theorem~\ref{thm:window}. Throughout this section assume $4\le e<m$ and $W\le 0$. Our aim is to show that
+\begin{equation*}
+    \mu=\frac{|L|}{m}+\frac{m-1}{2m}<1000,
+    \qquad M<1000em.
+\end{equation*}
+We use line reflections and collisions modulo $m$ as in \cite[Lemmas~2.6 and 2.7]{Svoray}. We first allow the translation length to vary with a threshold. This gives a direction with a long step. Comparing the other steps with this one lets us count collisions again, now using only unit translations. All terminating decimals in the proof denote exact rational numbers.
+
+\subsection{Reflection on a coordinate line}
+
+Choose $X$ uniformly from $I$. Write
+\begin{equation*}
+    Q=\frac{M}{m},\qquad t_i=\frac{p_i}{m},\qquad
+    Y_i=t_i X_i,\qquad V=Q-\sum_{i=1}^{d}Y_i,\qquad u=V-D_X.
+\end{equation*}
+We use $V(x)$ for the value at $X=x$, and likewise for other random variables. Since $D_X=\lfloor V\rfloor$ and $u=(m-1-j_X)/m$ is uniform on the $m$ equally spaced points $0,1/m,\ldots,(m-1)/m$, we have $\mathbb{E}V=\mu$.
+
+Let $T_i(x)$ be the point with largest $i$th coordinate on the $i$-line through $x$ in $I$. Set
+\begin{equation*}
+    g_i(x)=V(T_i(x)),\qquad \delta_i=\mathbb{E}g_i,\qquad
+    \delta=\frac{1}{d}\sum_{i=1}^{d}\delta_i.
+\end{equation*}
+Reflection on each line interchanges $Y_i$ and $V-g_i$. Thus $\mathbb{E}Y_i=\mu-\delta_i$, whence
+\begin{equation}\label{cond:mean}
+    Q=(d+1)\mu-d\delta,\qquad
+    W=dm\delta-\frac{(d-1)(m-1)}{2}.
+\end{equation}
+In particular, $d\delta\le(d-1)\mathbb{E}u$ and $\delta<1/2$.
+
+We record the special case of \cite[Lemma~5.3]{Svoray} that we need. Having more than twice as many large generators as remaining directions simplifies the counting argument.
+
+\begin{lemma}\label{cond:large}
+    If $G\subseteq\{1,\ldots,d\}$ has size $g=|G|>2(d-g)$, then $2p_i\le M+m-1$ for some $i\in G$.
+\end{lemma}
+
+\begin{proof}
+    Put $s_0(x)=|\{i:x_i>0\}|$ and write $r_+=\max\{r,0\}$. Following \cite[(4.8)]{Svoray}, we bound the rounding error. Reflection in direction $i$ gives
+    \begin{equation*}
+        |L|=\sum_{x\in I}\left\lfloor g_i(x)+t_i x_i\right\rfloor
+        \ge \sum_{x\in I}\left(D_{T_i(x)}+\lfloor t_i x_i\rfloor\right).
+    \end{equation*}
+    Each line top occurs with the length of its line as multiplicity, so the terms $D_{T_i(x)}$ sum to $B$ over $x,i$. The number of gaps is $c-|L|=\sum_{x\in I}\lfloor w(x)/m\rfloor$. Subtracting this from $d|L|$ and combining the floors gives
+    \begin{equation*}
+        W\ge B-\sum_{x\in I}(s_0(x)-1)_+.
+    \end{equation*}
+
+    Suppose $2p_i>M+m-1$ for all $i\in G$, and put $b=d-g$. Each point has at most one occurrence of a coordinate in $G$, counting multiplicity. Let $H$ consist of the points with such an occurrence. Split the other points into $C_+$ and $C_0$ according as they do or do not admit a unit extension in $G$. Write $s(x)=|\{i\notin G:x_i>0\}|$.
+
+    For every $x\in C_+$ choose one extension in $H$. This is injective since the added coordinate is uniquely determined by the image. The errors on $H$ and $C_+$ together are at most $2\sum_{x\in H}s(x)$. From each point of $H$, deleting one unit in an occupied direction outside $G$ leaves a point of $H$ with positive depth $D$. Each resulting point has at most $b$ such preimages, so $\sum_{x\in H}s(x)\le b\sum_{x\in H}D_x$.
+
+    A point $x\in C_0$ with $D_x>0$ has error at most $b$. If $D_x=0$, then $w(x)\ge c$. Keep one coordinate with largest $x_i p_i$ fixed and, for each other occupied coordinate $j$, assign one unit of error to $y=x-\mathbf{e}_j$. We have $D_y>0$ and $w(y)\ge w(x)/2\ge c/2$. Hence $y\in C_0$, since $c/2+p_i>M$ for $i\in G$. Each such $y$ receives at most $b$ units. Consequently
+    \begin{equation*}
+        \sum_{x\in I}(s_0(x)-1)_+\le 2b\sum_{x\in H\cup C_0}D_x,
+        \qquad B\ge g\sum_{x\in H\cup C_0}D_x.
+    \end{equation*}
+    The second inequality holds because all directions in $G$ are blocked on $H\cup C_0$.
+
+    The common sum of depths is positive. Indeed, $m>e$ gives a point of degree at least two. If there is such a point in $H$, delete a unit outside $G$ to obtain a point of positive depth in $H$. Otherwise delete a unit from a point of degree at least two. Its nonzero predecessor has positive depth and lies in $C_0$, since an extension in $G$ would give a point of degree at least two in $H$. We conclude that $W>0$, a contradiction.
+\end{proof}
+
+\subsection{Counting congruent translates}
+
+\begin{lemma}\label{cond:collision}
+    Fix $P\subseteq I$ and a set $J$ of $h$ directions. For $i\in J$ choose an integer $b_i\ge 1$ and put $v_i=b_i\mathbf{e}_i$. Form the set
+    \begin{equation*}
+        P\cup\bigcup_{i\in J}\{y-v_i:y\in P,\ y_i<b_i\}.
+    \end{equation*}
+    Let $K$ be its cardinality and let $Z$ count the pairs $(z,i)\in P\times J$ with $z+v_i\notin I$. Then
+    \begin{equation*}
+        \max\left\{K-m,\frac{K(K-m)}{2m}\right\}\le hZ.
+    \end{equation*}
+\end{lemma}
+
+\begin{proof}
+    Each translated point has a unique negative coordinate, so the displayed union is disjoint. Extend $w$ linearly to $\mathbb{Z}^d$ and count unordered pairs of distinct points with congruent weights modulo $m$. If the residue counts are $n_0,\ldots,n_{m-1}$, the number of collisions is $\sum_r\binom{n_r}{2}$. The two lower bounds follow from $\binom{n}{2}\ge n-1$ and $\sum_r n_r^2\ge K^2/m$.
+
+    There are no collisions within $P$ or within a single translate. A collision between $z\in P$ and $y-v_i$ forces $z+v_i\notin I$, since $z+v_i$ and $y$ have different $i$th coordinates and congruent weights. In a collision between $z-v_j$ and $y-v_i$ with $j\ne i$, the points $z+v_i$ and $y+v_j$ have different $i$th coordinates, and their weights are congruent. At least one lies outside $I$. Assign each collision to one of the resulting pairs counted by $Z$. Fix $(z,i)$ and specify whether $z$ was left in place or translated in some given direction $j\ne i$. Its resulting residue determines $y$ uniquely. This leaves at most $h$ collisions per pair.
+\end{proof}
+
+Let $F(r)=\Pr(V<r)$ and define, for $s>0$,
+\begin{equation*}
+    H(s)=\mathbb{E}(1-V/s)_+=\frac{1}{s}\int_0^s F(r)\,\mathrm{d}r.
+\end{equation*}
+
+\begin{lemma}\label{cond:threshold}
+    Let $h,n$ be positive integers with $h\le d$ and put $\alpha=1+1/h$. Then
+    \begin{equation*}
+        H(s)\ge \alpha^{-n}\left(1-\frac{\mu}{2^n s}\right)
+        -\frac{h\delta}{(\alpha-1/2)s}.
+    \end{equation*}
+\end{lemma}
+
+\begin{proof}
+    Choose the $h$ directions with smallest $\delta_i$ for $J$. For each $r>0$ apply Lemma~\ref{cond:collision} with $P=\{y\in I:V(y)\ge r\}$ and $b_i=\lceil r/t_i\rceil$. Translating the points of $P$ with $y_i\ge b_i$ back by $b_i$ steps gives an injection into $\{V\ge 2r\}$ by downward closure. Each direction thus adds at least $m(F(2r)-F(r))$ points outside $I$. Writing $Z(r)$ for $Z$, the bound $K-m\le hZ(r)$ gives
+    \begin{equation*}
+        F(2r)\le\alpha F(r)+Z(r)/m.
+    \end{equation*}
+    The maximum distance available from $z$ in direction $i$, in units of weight divided by $m$, is $V(z)-g_i(z)$. Thus $(z,i)$ contributes precisely for $V(z)-g_i(z)<r\le V(z)$. Integrating gives
+    \begin{equation*}
+        \frac{1}{m}\int_0^\infty Z(r)\,\mathrm{d}r
+        =\sum_{i\in J}\delta_i\le h\delta,\qquad
+        H(2s)\le\alpha H(s)+\frac{h\delta}{s}.
+    \end{equation*}
+    Iterate this last inequality backwards from $H(2^ns)\ge 1-\mu/(2^ns)$ and use $\sum_{k\ge 0}2^{-k}\alpha^{-k-1}=1/(\alpha-1/2)$.
+\end{proof}
+
+\subsection{Choosing a reference step}
+
+Suppose from now on that $\mu\ge 1000$. By \eqref{cond:mean},
+\begin{equation}\label{cond:Q}
+    0.9995(d+1)\mu<(d+1)\mu-d/2<Q\le(d+1)\mu.
+\end{equation}
+Retain the directions with small mean at the line top. More precisely, let
+\begin{equation*}
+    a=\min\{4,d/2\},\quad G=\{i:\delta_i\le a\},\quad
+    g=|G|,\quad b=d-g,\quad
+    T=\max_{i\in G}t_i,\quad t=\min_{i\in G}t_i.
+\end{equation*}
+Since $\sum_i\delta_i<d/2$, we have $g=d$ for $d\le 8$ and $g>7d/8$ in all cases. Fix $j\in G$ with $t_j=T$, and put $R=Q/T$.
+
+\begin{lemma}\label{cond:step}
+    We have $T>250$ and
+    \begin{equation*}
+        R\le
+        \begin{cases}
+            16 & (g=3),\\
+            3g+3 & (g\ge 4).
+        \end{cases}
+    \end{equation*}
+\end{lemma}
+
+\begin{proof}
+    If $T\le s$, then for every $i\in G$ we have
+    \begin{equation*}
+        \mathbb{E}\big[Y_i(1-V/s)_+\big]
+        \le t_i\sum_{k\ge 0}(1-kt_i/s)_+\le s.
+    \end{equation*}
+    Indeed, on a line of $\ell+1$ points, point $k$ counted from the top, starting at zero, has $Y_i=(\ell-k)t_i$ and $V\ge kt_i$. Average along that line, using $(\ell-k)/(\ell+1)\le 1$. For the second inequality put $z=s/t_i\ge 1$. The sum is $2-1/z\le z$ for $1\le z\le 2$, and at most $1+z/2\le z$ by integration for $z\ge 2$.
+
+    For the other $b$ directions use $\mathbb{E}Y_i\le\mu$. Since $\sum_iY_i=Q-V$, this gives $(Q-s)H(s)\le gs+b\mu$. For $0<\theta=s/\mu<1$, Lemma~\ref{cond:threshold} and \eqref{cond:Q} would then imply
+    \begin{equation*}
+        \left(\frac{h}{h+1}\right)^n\left(1-\frac{1}{2^n\theta}\right)
+        -\frac{h}{2000(1/2+1/h)\theta}
+        < H(s)<\frac{g\theta+b}{d+1-d/2000-\theta}.
+    \end{equation*}
+    The following choices give incompatible bounds. In the middle row the right side is largest at $d=8$. In the last row use $b<d/8$ and bound the denominator below by $0.9995d$.
+    \begin{center}
+        \begin{tabular}{cccccc}
+            \toprule
+            $d$ & $\theta$ & $h$ & $n$ & Lower bound & Upper bound \\
+            \midrule
+            $3$ & $1/4$ & $3$ & $4$ & $0.230$ & $0.201$ \\
+            $4\le d\le 8$ & $1/3$ & $4$ & $3$ & $0.310$ & $0.308$ \\
+            $d\ge 9$ & $2/5$ & $9$ & $4$ & $0.530$ & $0.476$ \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    Thus $T>\theta\mu$ in each row. The bounds follow from $Q\le(d+1)\mu$, using $\tfrac{5}{2}(d+1)<3(g+1)$ in the last row.
+\end{proof}
+
+\subsection{Comparison of step lengths}
+
+Write $q(r)=\Pr(V\ge r)$, $A=q(t)$ and $\pi=q(T/2)$. Since $V-g_j$ is a nonnegative multiple of $T$, we have
+\begin{equation}\label{cond:residue}
+    g_j\ge V-T\lfloor V/T\rfloor,\qquad
+    \mathbb{E}\big[V\mathbf{1}_{V<T}\big]\le\delta_j\le a.
+\end{equation}
+Set $\xi=\pi-2a/T$. The interval $[T/2,T)$ has probability at most $2a/T$, so both $A$ and $\pi$ are at least $\xi$.
+
+\begin{lemma}\label{cond:mass}
+    The following bounds hold.
+    \begin{equation*}
+        T\xi>
+        \begin{cases}
+            0.20\mu & (g=3),\\
+            0.24\mu & (g\ge 4),
+        \end{cases}
+        \qquad
+        A\ge k\frac{R}{R+g},\qquad
+        k=
+        \begin{cases}
+            0.96 & (g=3),\\
+            0.84 & (g\ge 4).
+        \end{cases}
+    \end{equation*}
+\end{lemma}
+
+\begin{proof}
+    For $i\in G$ we claim
+    \begin{equation*}
+        \mathbb{E}\big[(Y_i-V)\mathbf{1}_{V<T/2}\big]\le T\pi.
+    \end{equation*}
+    On an $i$-line number the points from the top by $0\le r\le\ell$, so $Y_i=(\ell-r)t_i$ and $V=g_i+rt_i$. If the part with $V<T/2$ is nonempty, let $h$ be its last index. The sum of $Y_i-V$ over this part is at most $(h+1)(\ell-h)t_i$. For $h=0$ we have $t_i\le T$, and for $h\ge 1$ we have $(h+1)t_i\le 2ht_i<T$. The sum is therefore at most $T$ times the number of remaining points.
+
+    Sum $Q=V+\sum_i Y_i$ on $\{V<T/2\}$ and use \eqref{cond:residue} for $V$ and $\mathbb{E}Y_i\le\mu$ outside $G$. This yields
+    \begin{equation*}
+        Q(1-\pi)\le(g+1)a+gT\pi+b\mu.
+    \end{equation*}
+    By \eqref{cond:Q}, $d<8g/7$ and $a\le 4$, we obtain
+    \begin{equation*}
+        (R+g)T\xi
+        \ge Q-b\mu-(g+1)a-2a(R+g)
+        >0.995(g+1)\mu-2a(R+g).
+    \end{equation*}
+    If $g=3$ then $d=3$, $2a=3$ and $R+g\le 19$. Otherwise $2a\le 8$ and $R+g\le 4(g+1)$ by Lemma~\ref{cond:step}. Dividing by $R+g$ gives the bounds on $T\xi$. Dividing instead by $Q\le(d+1)\mu$ gives the bounds on $A(R+g)/R$, since $0.995-3\cdot 19/4000>0.96$ and $(0.995-32/1000)\cdot 7/8>0.84$.
+\end{proof}
+
+\begin{lemma}\label{cond:close}
+    We have $t\ge 0.96T$ and $R>1.9$.
+\end{lemma}
+
+\begin{proof}
+    Suppose $t_i\le T/2$ for some $i\in G$ and set $n=\lfloor T/t_i\rfloor\ge 2$. On an $i$-line the residues of $V$ modulo $T$ are obtained by successively adding $t_i$ and reducing, starting from the top. In any block of at most $n$ consecutive points, the circular distance between two residues is at least $t_i$. If the line has $l\le n$ points, its mean residue is at least $(l-1)t_i/2$, the mean of $Y_i$ on that line. On a longer line, partition into blocks of length $n$ and discard the final incomplete block. The full blocks contain at least half the points, so the mean residue on the whole line is at least $(n-1)t_i/4\ge T/12$. Using \eqref{cond:residue} on both kinds of lines and reflecting in direction $i$, we obtain
+    \begin{equation*}
+        a\ge\delta_j\ge \frac{1}{12}\mathbb{E}\min\{Y_i,T\}
+        =\frac{1}{12}\mathbb{E}\min\{V-g_i,T\}
+        \ge\frac{T\pi/2-a}{12}>a,
+    \end{equation*}
+    where the last step uses Lemma~\ref{cond:mass}. Thus $t_i>T/2$ for every $i\in G$.
+
+    Now two adjacent residues on an $i$-line have sum at least $T-t_i$. Each point belongs to at most two adjacent pairs. The total number of adjacent pairs in direction $i$ is $m\Pr(X_i>0)$, and reflection gives
+    \begin{equation*}
+        \Pr(X_i>0)=\Pr(V>g_i)\ge\pi-\Pr(g_i\ge T/2)\ge\xi.
+    \end{equation*}
+    Hence $(T-t_i)\xi\le 2\delta_j\le 2a$. Lemma~\ref{cond:mass} gives $2a/(T\xi)<0.04$, so $t\ge 0.96T$. Finally $g>2b$, so Lemma~\ref{cond:large} gives $2t\le Q+1$. It follows that $R\ge 1.92-1/T>1.9$.
+\end{proof}
+
+\subsection{Mass in the first band}
+
+For $x\in I$ write
+\begin{equation*}
+    b_G(x)=\sum_{\substack{i\in G\\x+\mathbf{e}_i\notin I}}(1+x_i),
+    \qquad \sigma_G=\sum_{i\in G}\Pr(X_i>0).
+\end{equation*}
+We will use the bound
+\begin{equation}\label{cond:blocked}
+    \mathbb{E}[b_G D_X]\le\sigma_G\le gA.
+\end{equation}
+Indeed, counting the line tops with their multiplicities gives $\mathbb{E}[b_G V]=\sum_{i\in G}\delta_i$. Let $a_G(x)$ count the legal unit extensions of $x$ in $G$. Counting each edge at its upper endpoint gives $\mathbb{E}a_G=\sigma_G$. Since $b_G\ge g-a_G$ and $0\le u<1$, we have
+\begin{align*}
+    \mathbb{E}[b_G D_X]
+    &\le \sigma_G+\sum_{i\in G}\delta_i-g\mathbb{E}u\\
+    &\le \sigma_G-\mathbb{E}u+\sum_{i\notin G}(\mathbb{E}u-\delta_i)
+    \le \sigma_G.
+\end{align*}
+Here we used $d\delta\le(d-1)\mathbb{E}u$ and $\delta_i>a$ for $i\notin G$. A legal extension in $G$ requires $V\ge t$, proving \eqref{cond:blocked}.
+
+Let $A'=q(t+T)$ and $\beta=A-A'=\Pr(t\le V<t+T)$. We claim that
+\begin{equation}\label{cond:band}
+    \beta\ge A\frac{g}{R+g-1}\left(0.96-\frac{1}{t+T-1}\right).
+\end{equation}
+From each $y$ with $V(y)\ge t+T$, give the proposed extension in direction $i\in G$ weight $t_i(y_i+1)$. Every legal extension ends at a point $x$ with $V(x)\ge t$, where its weight is $t_i x_i$. Thus the total incoming weight at $x$ is at most $\sum_{i\in G}Y_i(x)$. After subtracting the contribution of $\sum_{i\in G}Y_i(y)$ on the starting set and dividing by $m$, we get
+\begin{align*}
+    A'\sum_{i\in G}t_i
+    &\le \mathbb{E}\left[\mathbf{1}_{t\le V<t+T}\sum_{i\in G}Y_i\right]
+        +T\mathbb{E}\left[b_G\mathbf{1}_{V\ge t+T}\right]\\
+    &\le (Q-t)\beta+\frac{TgA}{t+T-1}.
+\end{align*}
+The last step uses \eqref{cond:blocked}, since $D_X\ge t+T-1$ on the starting set. Substitute $A'=A-\beta$ and use
+\begin{equation*}
+    \sum_{i\in G}t_i\ge 0.96gT,\qquad
+    Q-t+\sum_{i\in G}t_i\le Q+(g-1)T,
+\end{equation*}
+where the minimum $t$ occurs in the sum. This proves \eqref{cond:band}.
+
+\subsection{The second collision count}
+
+Apply Lemma~\ref{cond:collision} with $P=\{y\in I:V(y)\ge t\}$, $J=G$ and $b_i=1$. Write $N=K/m$. For each $i\in G$, the points of $P$ with $y_i>0$ inject into $\{V\ge 2t\}$ by deleting $\mathbf{e}_i$. Hence
+\begin{equation*}
+    N\ge A+g(A-q(2t))
+    \ge A+g\left(\beta-\frac{a}{0.92T}\right).
+\end{equation*}
+Indeed, $[2t,t+T)\subseteq[1.92T,2T)$, where the residue modulo $T$ is at least $0.92T$, so \eqref{cond:residue} bounds the probability of this interval. By \eqref{cond:band} we get
+\begin{equation}\label{cond:lower}
+    N\ge A\left(1+\frac{7g^2}{8(R+g-1)}\right).
+\end{equation}
+To check the coefficient, note that $t+T-1>489$ and
+\begin{multline*}
+    0.96-\frac{1}{t+T-1}-\frac{a(R+g-1)}{0.92TAg}\\
+    >0.96-\frac{1}{489}-\frac{1}{0.92}
+    \max\left\{\frac{1.5\cdot 6}{200},\frac{4\cdot 4.5}{240}\right\}
+    >\frac{7}{8}.
+\end{multline*}
+Here $(R+g-1)/g\le 6$ for $g=3$ and at most $4.5$ for $g\ge 4$ by Lemma~\ref{cond:step}. The bounds on $TA$ follow from $A\ge\xi$ and Lemma~\ref{cond:mass}.
+
+On the other hand, each pair counted by $Z$ contributes at least $t-1$ to the sum of $b_G D_X$ over $I$. Lemma~\ref{cond:collision} and \eqref{cond:blocked} give
+\begin{equation*}
+    N(N-1)\le\frac{2gZ}{m}\le\frac{2g^2 A}{t-1}
+    <0.0021gRA,
+\end{equation*}
+since $t-1>0.956T$ and $Q>999.5g$. Divide by $N$ and apply \eqref{cond:lower}. As $R+g-1\le 4g+6$ in both cases, we obtain
+\begin{equation*}
+    N-1<\frac{0.0021gR}{1+7g^2/(8(4g+6))}
+    <0.0021\cdot\frac{32}{7}R<0.01R.
+\end{equation*}
+
+Combining this with Lemma~\ref{cond:mass} and \eqref{cond:lower} forces $P_g(R)<0$, where
+\begin{equation*}
+    P_g(r)=kr\left(r+g-1+\frac{7g^2}{8}\right)
+    -(1+0.01r)(r+g)(r+g-1).
+\end{equation*}
+The coefficients of $r^3$ and $r^2$ are negative, so $P_g$ is concave for $r>0$. By Lemmas~\ref{cond:step} and \ref{cond:close}, it suffices to check positivity at the two endpoints. For $g=3$ we have $P_3(1.9)=2.00451$ and $P_3(16)=0.72$. For $g\ge 4$, writing $z=g-4$, we have
+\begin{align*}
+    P_g(1.9)&=0.3775z^2+1.7628z+0.70511,\\
+    P_g(3g+3)&=1.725z^3+15.905z^2+38.78z+9.9.
+\end{align*}
+Both are positive. This contradiction proves $\mu<1000$. Finally \eqref{cond:mean} gives $M=mQ\le em\mu<1000em$, as required.

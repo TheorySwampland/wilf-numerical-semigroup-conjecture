@@ -1,0 +1,33 @@
+\section{Wilf 数为负的必要条件}\label{sec:graph}
+
+设 $W<0$。
+由第~\ref{sec:section} 节知 $c>3m$。
+作如下唯一分解
+\begin{equation}\label{eq:scale}
+    c=3km+h,\qquad 1\le h\le3m,\qquad p_i=km+u_i.
+\end{equation}
+以下分两种情形。
+当 $c>4m$ 时，假设 $3p\ge c$。
+当 $3m<c\le4m$ 时，假设定理~\ref{thm:four} 的局部条件成立。
+后一情形中 $k=1$ 且 $h\le m$。
+两种情形中，$u_i>0$ 对所有 $i$ 都成立。
+
+在 $[d]$ 上作图，在 $i$ 与 $\ell$ 之间连边的充要条件为
+\begin{equation}\label{eq:graph}
+    y=\mathbf{e}_i+\mathbf{e}_{\ell}\in I,\qquad D_y\ge k.
+\end{equation}
+环计一个邻居。
+只有 $I$ 中选定的分解才给出边。
+由于 $p_i>km$，每个三次点的每个二次面都是图中的边。
+延伸 $(y,i)$ 的重数为 $y_i+1$，即使基点为平方也如此。
+按此约定，三次点中坐标的三次出现恰好各计一次。
+
+当 $c>4m$ 时，保留全部顶点，令 $C=[d]$。
+在第四层，取定理~\ref{thm:four} 中删点后保留的顶点集 $C$。
+若 $C\ne\varnothing$，取 $a\in C$ 使得
+\begin{equation*}
+    s=u_a=\min_{i\in C}u_i.
+\end{equation*}
+
+我们先用 \eqref{eq:normal} 证明图中必须有足够多的边，同时说明重新分配扣除量时如何处理邻居较少的顶点。
+在两种情形中，差额的负部称为缺额，正部称为盈余。

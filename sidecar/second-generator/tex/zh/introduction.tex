@@ -1,0 +1,61 @@
+\begin{summary}
+将数值半群的最小生成元从小到大排列，记前两项为 $m$ 和 $p$，导子为 $c$，嵌入维数为 $e$。我们证明只要 $3p\ge c$，Wilf 不等式就成立。这包括等号情形，且 $c/m$ 无须有上界。在第四层，条件可放宽至 $4p\ge c+m-1$，还可通过删点把检验范围缩小到部分生成元。证明将整数 $c$ 在 Apéry 集对应的一个导子区间内重新分配。利用同一计数还可证明，当 $4\le e<m$ 且 Wilf 数非正时，必有 $c+m-1<1000em$，在 $e\ge21$ 时还有 $m>e^3/10$。这些界尚未解决一般猜想。
+\end{summary}
+
+\section{第二生成元}\label{sec:intro}
+
+设 $S$ 为 $\mathbb{N}=\{0,1,\ldots\}$ 的余有限加法子幺半群。其重数 $m$ 是最小正元素。不能写成 $S$ 中两个正元素之和的正元素称为最小生成元。由归纳法可知它们生成 $S$，其个数 $e$ 称为嵌入维数。记导子、导子以下的元素集和 Wilf 数分别为
+\begin{equation*}
+    c=\min\{n\in\mathbb{N}:n+\mathbb{N}\subseteq S\},\qquad
+    L=S\cap[0,c),\qquad W=e|L|-c.
+\end{equation*}
+Wilf 的问题 \cite{Wilf} 是 $W\ge0$ 是否恒成立。若 $S=\mathbb{N}$，则 $e=m=1$，$c=0$ 且 $L=\varnothing$，恰有等号。以下设 $S\ne\mathbb{N}$。将全部最小生成元依次排列，并约定
+\begin{equation*}
+    m<p_1<\cdots<p_d,\qquad d=e-1,\qquad p=p_1,\qquad M=c+m-1.
+\end{equation*}
+因此 $p$ 是这张表的第二项。等于或大于导子的最小生成元也计入 $e$。
+
+\begin{theorem}\label{thm:second}
+若 $3p\ge c$，则 $e|L|\ge c$。
+\end{theorem}
+
+即使 $3p=c$，深度 $\lceil c/m\rceil$ 也可任意大，见第~\ref{sec:scope} 节。当 $3p>M$ 时，Apéry 元不可能有三项分解。当 $c\le3p\le M$ 时，三项分解仍可出现，其权重落在 $[3p,M]\subseteq[c,M]$。这些分解的二次面恰好提供了重新分配所需的信息。
+
+第四层有更强的判据。按定义~\ref{def:section}，对每个 Apéry 元各选一个分解，使所选分解构成下闭集 $I$。在指标 $1,\ldots,d$ 上作图，当 $\mathbf{e}_i+\mathbf{e}_{\ell}\in I$ 且 $p_i+p_{\ell}<c$ 时，在 $i,\ell$ 之间连边。环计一个邻居。逐次删去在当前图中至多有一个邻居的顶点，记最后保留的顶点集为 $C$。
+
+\begin{theorem}\label{thm:four}
+设 $3m<c\le4m$。若存在一个截面 $I$，使所有 $i\in C$ 都满足 $4p_i\ge M$，则 $W\ge0$。这包括 $C=\varnothing$ 的情形。特别地，$4p\ge M$ 是充分条件。
+\end{theorem}
+
+即使不对 $p$ 加下界，同一计数恒等式仍给出定量限制。在这里要区分 $W<0$ 与 $W\le0$。例如半群 $\{0\}\cup[m,\infty)$ 满足 $e=m$ 和 $W=0$。
+
+\begin{theorem}\label{thm:window}
+设 $4\le e<m$ 且 $W\le0$。则
+\begin{equation}\label{eq:upper}
+    \mu:=\frac{|L|}{m}+\frac{m-1}{2m}<1000,
+    \qquad M<1000em.
+\end{equation}
+此外，
+\begin{align}
+    m&>\binom{(3e+7)/4}{3}>\frac{9e^3}{128}
+       &&(18\le e\le20),\label{eq:smallcube}\\
+    m&>\frac{36}{343}e^3-\frac{e}{7}>\frac{e^3}{10}
+       &&(e\ge21).\label{eq:cube}
+\end{align}
+\end{theorem}
+
+\subsection{与先行工作的关系}
+
+Eliahou 证明了浅层条件 $c\le3m$ \cite[命题~3.11、3.13 及推论~6.5]{Eliahou} 和密度条件 $m\le3e$ \cite{Graph} 下的 Wilf 不等式。在第四层，文献 \cite{Eliahou} 推论~7.2 要求小于 $c$ 的每个最小生成元均严格小于 $m+(c-3m)/3$。定理~\ref{thm:four} 则对选定截面中保留下来的指标给出下界。用图研究 Apéry 和的先例见 \cite[定义~14]{Graph} 和 \cite[第~2 节]{Spirito}。
+
+Spirito 在 \cite{Spirito} 的定理~5.2 和命题~5.3 中假设 $3p>c+m$，并对 $m$ 和 $e$ 加以限制。其命题~5.5 保留这个严格不等式，并假设 $e\ge10$ 和 $m\mid c$。定理~\ref{thm:second} 去掉了这些附加假设，并涵盖 $3p=c$。Yu 在 \cite[定理~1]{Yu} 中证明了当 $3\le e<m$ 且 $(m,e)\ne(4,3)$ 时有 $W\ge 2p/m-(e-2)(m-1)/2$，在例外情形中将 $2p$ 换成 $p+3$。这给出了另一个关于第二生成元的充分条件。
+
+Svoray 的预印本 \cite[定理~A]{Svoray} 对 $4\le e<m$ 且 $W\le0$ 的情形给出有限约化，并在小于 $c$ 的最小生成元至多有四个时证明了 Wilf 不等式。我们采用该文的逐方向计数，进一步发展其引理~2.7 的平移方法。本文完整证明所需估计，无须使用全局有限性。在同一非正范围内，由 \eqref{eq:upper} 得
+\begin{equation*}
+    \lambda=\frac{M}{m(e-1)}<\frac{1000e}{e-1}\le\frac{4000}{3}.
+\end{equation*}
+文献 \cite[命题~5.5]{Svoray} 给出的显式上界是 $10^{10^{30}}$。这里比较的是无量纲比值 $\lambda$。Tanaka 在 \cite[定理~1.2 和 1.4]{Tanaka} 中讨论固定 $e$ 时的有限性，且在 $e\ge3$ 时给出充分条件 $M\ge m(e-2)(m-1)$。Collier 在 \cite[定理~1.1 和 1.2]{Collier} 中证明反例必须满足 $25m>8e^2+12e$，并结合有限核算排除了 $m\le4e$。本文的论证不依赖该核算，也不依赖文献 \cite{DEF} 中按属给出的计算验证。
+
+\subsection{证明思路}
+
+先沿 $I$ 的各坐标方向计数，再将总扣除量 $c$ 分配到 $[c,M]$ 的 $m$ 个位置上（第~\ref{sec:section} 节）。第一次分配表明，若 $W<0$，则二次点构成的图必然稠密（第~\ref{sec:graph} 节）。第二次分配将可能的缺额集中到区间起始的一段，使得沿最小保留生成元延伸时能找到盈余或受阻贡献（第~\ref{sec:shift} 节）。对各次数分别应用第一次计数，再合计所有位置，便可估计重数。若在取整之前沿同样的坐标线求和，再数平移后余数相同的点对，就能控制导子。第~\ref{sec:multiplicity}、\ref{sec:conductor} 节的这两个论证从不同方向限制了定理~\ref{thm:second} 留下的范围。

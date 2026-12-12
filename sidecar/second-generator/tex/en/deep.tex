@@ -1,0 +1,109 @@
+\subsection{The graph for \texorpdfstring{$c>4m$}{c > 4m}}\label{sub:deep}
+
+Assume $c>4m$ and $3p\ge c$. Here $C=[d]$, $a=1$ and $s=u_a$, so $3s\ge h$.
+Let $P$ be the number of edges and $T$ the number of cubic points in $I$.
+Write $\delta_i$ for the number of neighbors of $i$, counting a loop once.
+For $h>m$ put $v=\#\{i\in[d]\mid u_i\ge h\}$, and for $h\le m$ put $v=0$.
+
+\begin{lemma}\label{deep:density}
+If $W<0$, then $3p\le M$, $s<\min\{m,h\}$ and
+\begin{equation*}
+    (d+2)P<4T,\qquad
+    P>\frac{9d^{2}-4}{32},\qquad
+    P\ge d+\max\{v-1,0\}.
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+Since $4p\ge c+p>M$, every point in $I$ has degree at most three.
+Every cubic point has weight at least $c$ and hence depth zero.
+By \eqref{eq:round}, the summands in \eqref{eq:normal} for points of degree at most two are nonnegative.
+For a cubic point $x$ we have
+\begin{equation*}
+    R_x\ge\left\lceil\frac{c-2j_x}{m}\right\rceil
+    \ge\left\lceil\frac{c-j_x}{m}\right\rceil-1.
+\end{equation*}
+Thus $B<T$, and some cubic point gives a negative summand.
+In particular $3p\le M$.
+Each occurrence of a coordinate contributes at least $k$ to $R_x$, and at least $k+1$ if $j_x<s$.
+Hence a negative summand requires both $j_x\ge s$ and $\lceil(c-j_x)/m\rceil>3k$, giving $s\le j_x<\min\{m,h\}$.
+
+Every quadratic face $y$ of a cubic point satisfies $w(y)\le M-p$ and thus $D_y\ge k$.
+The extensions from the $P$ edges have total multiplicity $(d+2)P$.
+Each cubic point $x$ accounts for exactly $\sum_i x_i=3$ successful extensions counted with multiplicity.
+Consequently
+\begin{equation*}
+    k\bigl((d+2)P-3T\bigr)\le B<T.
+\end{equation*}
+Since $k\ge1$, this gives $(d+2)P<4T$.
+Writing $P=x(x+1)/2$ with $x\ge0$, we obtain $x>(3d-2)/4$ from \eqref{eq:cubic} and hence $P>(9d^{2}-4)/32$.
+
+An edge with endpoints $i,\ell$ satisfies $u_i+u_{\ell}\le h+m-1$.
+The vertices counted by $v$ therefore span no edges, including loops.
+Also $s<h$ excludes $a$ from this set, so
+\begin{equation*}
+    \frac{v(v+1)}{2}\le\frac{d(d+1)}{2}-P,\qquad v\le d-1.
+\end{equation*}
+For $d\ge6$ we have $(9d^{2}-4)/32\ge2d-2$, which suffices.
+For $d=1,2,3,4,5$ the respective lower bounds on $P$ are $1,2,3,5,7$ by integrality.
+The bound on the number of missing edges gives $v\le2$ for $d=4$ and $v\le3$ for $d=5$.
+The only remaining possibility for failure is $d=3$, $P=3$, $v=2$.
+Then the edges are the loop at $a$ and the two edges joining $a$ to the other vertices.
+Every cubic point must contain $a$ at least twice, so $T\le3$, contradicting $5P<4T$.
+\end{proof}
+
+\begin{lemma}\label{lem:low}
+Suppose $W<0$, $0\le f_j\le3$ and $f_j=0$ for $j\ge s$.
+Measure the deficit at $x$ by $\max\{0,3k+f_{j_x}-R_x\}$.
+Assign each deficient quadratic point of depth zero that contains an index $i\ne a$ with $\delta_i\le1$ to one such index.
+Also assign $\mathbf{e}_i$ to $i$ whenever $i\ne a$ and $\delta_i=0$.
+For each $i$, the blocked pairs $(y,i)$ with $y$ an edge or $y=\mathbf{e}_a$ suffice to cover all deficits assigned to $i$.
+\end{lemma}
+
+\begin{proof}
+Fix $i\ne a$ with $\delta_i\le1$.
+We have $R_{\mathbf{e}_i}=3k+\lceil h/m\rceil$.
+By \eqref{eq:round}, a quadratic point $x$ satisfies $R_x\ge3k$, with $R_x\ge3k+1$ if $j_x<s<h$.
+Thus every assigned deficit is at most two, and a deficient quadratic point must have $j_x<s$.
+
+At most $d-1$ quadratic points are assigned to $i$.
+Indeed, if $\delta_i=1$, the neighbor of $i$ gives a quadratic point of positive depth.
+If $\delta_i=0$, the points $\mathbf{e}_a+\mathbf{e}_i$ and $2\mathbf{e}_i$ cannot both be assigned to $i$.
+For if $p+p_i\ge c$, then $3p\le M$ gives
+\begin{equation}\label{deep:square}
+    2p_i-c\ge c-2p\ge p-m+1>s,
+\end{equation}
+so $2\mathbf{e}_i$, if present, has no deficit.
+Including the possible unit vector, we have at most $d-\delta_i$ assigned points.
+
+If an edge $y$ extends successfully in direction $i$, every index occurring in $y$ must be a neighbor of $i$.
+There are at most $\delta_i$ successes, since for $\delta_i=1$ only the square of the unique neighbor can extend.
+The blocked pairs from edges in direction $i$ therefore contribute at least $k(P-\delta_i)$.
+For $k\ge2$ this is at least $2(d-\delta_i)$ by Lemma~\ref{deep:density}.
+
+It remains to consider $k=1$, when $c>4m$ implies $h>m$.
+The unit vector has deficit at most one.
+Suppose a quadratic point $x=\mathbf{e}_i+\mathbf{e}_{\ell}$ assigned to $i$ has deficit greater than one.
+Then $j=j_x<s$ and $R_x=3k+1$ by integrality.
+Since $D_x=0$ and $k=1$, we get
+\begin{equation*}
+    \left\lceil\frac{u_i-j}{m}\right\rceil+
+    \left\lceil\frac{u_{\ell}-j}{m}\right\rceil=2,\qquad
+    u_i+u_{\ell}=m+h+j.
+\end{equation*}
+Both ceilings are positive, hence both equal one.
+It follows that $u_i,u_{\ell}\ge h$.
+There are at most $\max\{v-1,0\}$ such points with $\ell\ne i$.
+Allowing one unit for each assigned point and one more for each of these mixed quadratics costs at most
+\begin{equation*}
+    d-\delta_i+\max\{v-1,0\}\le P-\delta_i.
+\end{equation*}
+
+If $2\mathbf{e}_i$ needs a second unit, then $2p_i\ge c$ and $j_{2\mathbf{e}_i}<s$.
+Put $y=\mathbf{e}_a+\mathbf{e}_i$.
+If $y\notin I$, the blocked pair $(\mathbf{e}_a,i)$ supplies a unit since $3p\le M$ gives $D_{\mathbf{e}_a}\ge2k$.
+If $y\in I$, then \eqref{deep:square} forces $p+p_i<c$, so $y$ is an edge as $k=1$.
+The pair $(y,i)$ is blocked because $p+2p_i>M$.
+Its contribution $2D_y\ge2$ supplies at least one unit beyond the one counted in the bound $P-\delta_i$.
+Different indices use disjoint pairs because their directions differ.
+\end{proof}

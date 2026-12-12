@@ -1,0 +1,308 @@
+\section{导子的上界}\label{sec:conductor}
+
+本节证明定理~\ref{thm:window} 中的导子上界。始终假设 $4\le e<m$ 且 $W\le 0$。我们要证明
+\begin{equation*}
+    \mu=\frac{|L|}{m}+\frac{m-1}{2m}<1000,
+    \qquad M<1000em.
+\end{equation*}
+我们沿用 \cite[引理~2.6 和 2.7]{Svoray} 中的坐标线反射和模 $m$ 碰撞计数。第一次计数时让平移长度随阈值而变，由此找到一个步长较大的方向。将其余步长与它比较后，第二次计数就只需沿坐标方向平移一个单位。证明中的有限小数均表示精确的有理数。
+
+\subsection{坐标线上的反射}
+
+在 $I$ 中均匀选取 $X$。记
+\begin{equation*}
+    Q=\frac{M}{m},\qquad t_i=\frac{p_i}{m},\qquad
+    Y_i=t_i X_i,\qquad V=Q-\sum_{i=1}^{d}Y_i,\qquad u=V-D_X.
+\end{equation*}
+以 $V(x)$ 表示 $X=x$ 时的取值，其他随机变量也用这一约定。由 $D_X=\lfloor V\rfloor$ 和 $u=(m-1-j_X)/m$ 在 $m$ 个等距点 $0,1/m,\ldots,(m-1)/m$ 上均匀分布，得 $\mathbb{E}V=\mu$。
+
+在 $I$ 中沿第 $i$ 个坐标方向取过 $x$ 的线段，记其第 $i$ 个坐标最大的端点为 $T_i(x)$。令
+\begin{equation*}
+    g_i(x)=V(T_i(x)),\qquad \delta_i=\mathbb{E}g_i,\qquad
+    \delta=\frac{1}{d}\sum_{i=1}^{d}\delta_i.
+\end{equation*}
+逐线反射交换 $Y_i$ 与 $V-g_i$。因此 $\mathbb{E}Y_i=\mu-\delta_i$，从而
+\begin{equation}\label{cond:mean}
+    Q=(d+1)\mu-d\delta,\qquad
+    W=dm\delta-\frac{(d-1)(m-1)}{2}.
+\end{equation}
+特别地，$d\delta\le(d-1)\mathbb{E}u$ 且 $\delta<1/2$。
+
+下面给出 \cite[引理~5.3]{Svoray} 在本节所需范围内的证明。这里大生成元的个数超过其余方向数的两倍，计数可以简化。
+
+\begin{lemma}\label{cond:large}
+    若 $G\subseteq\{1,\ldots,d\}$，$g=|G|>2(d-g)$，则存在 $i\in G$ 使 $2p_i\le M+m-1$。
+\end{lemma}
+
+\begin{proof}
+    先按 \cite[式~(4.8)]{Svoray} 的方法估计取整误差。记 $s_0(x)=|\{i:x_i>0\}|$，$r_+=\max\{r,0\}$。沿第 $i$ 个方向反射得
+    \begin{equation*}
+        |L|=\sum_{x\in I}\left\lfloor g_i(x)+t_i x_i\right\rfloor
+        \ge \sum_{x\in I}\left(D_{T_i(x)}+\lfloor t_i x_i\rfloor\right).
+    \end{equation*}
+    每个线顶出现的次数等于该线的点数，故 $D_{T_i(x)}$ 对 $x,i$ 求和正得 $B$。按余数计数，缺口总数为 $c-|L|=\sum_{x\in I}\lfloor w(x)/m\rfloor$。从 $d|L|$ 中减去这个总数，再合并各项的下取整，得到
+    \begin{equation*}
+        W\ge B-\sum_{x\in I}(s_0(x)-1)_+.
+    \end{equation*}
+
+    反设对所有 $i\in G$ 都有 $2p_i>M+m-1$，并记 $b=d-g$。每个点在 $G$ 中的坐标之和至多为一。将这个和为一的点组成 $H$，其余点按能否沿 $G$ 中某一方向延伸一步分为 $C_+$ 和 $C_0$。记 $s(x)=|\{i\notin G:x_i>0\}|$。
+
+    对每个 $x\in C_+$ 选一个落在 $H$ 中的延伸。由像点能唯一识别新增的坐标，故这是单射。于是 $H$ 和 $C_+$ 的误差之和至多为 $2\sum_{x\in H}s(x)$。从 $H$ 中一点沿每个占用的非 $G$ 方向各退一步，所得点仍在 $H$ 且深度 $D$ 为正。每个点至多由 $b$ 种方式得到，故 $\sum_{x\in H}s(x)\le b\sum_{x\in H}D_x$。
+
+    若 $x\in C_0$ 且 $D_x>0$，其自身误差至多为 $b$。若 $D_x=0$，则 $w(x)\ge c$。保留一个使 $x_i p_i$ 最大的坐标，对其余每个占用的坐标 $j$，给 $y=x-\mathbf{e}_j$ 分配一份误差。此时 $D_y>0$ 且 $w(y)\ge w(x)/2\ge c/2$。因 $i\in G$ 时 $c/2+p_i>M$，故 $y\in C_0$。每个这样的 $y$ 至多收到 $b$ 份。综上，
+    \begin{equation*}
+        \sum_{x\in I}(s_0(x)-1)_+\le 2b\sum_{x\in H\cup C_0}D_x,
+        \qquad B\ge g\sum_{x\in H\cup C_0}D_x.
+    \end{equation*}
+    第二个不等式用到了 $H\cup C_0$ 上沿 $G$ 的所有方向均受阻。
+
+    两式中的深度之和为正。事实上，$m>e$ 保证存在次数至少为二的点。若 $H$ 中有这样的点，沿非 $G$ 方向退一步即得 $H$ 中深度为正的点。否则从任一次数至少为二的点退一步，所得非零点深度为正且属于 $C_0$，因为沿 $G$ 延伸会得到 $H$ 中次数至少为二的点。于是 $W>0$，矛盾。
+\end{proof}
+
+\subsection{平移后的同余计数}
+
+\begin{lemma}\label{cond:collision}
+    取 $P\subseteq I$ 和由 $h$ 个方向组成的集合 $J$。对 $i\in J$ 选整数 $b_i\ge 1$，置 $v_i=b_i\mathbf{e}_i$。考虑集合
+    \begin{equation*}
+        P\cup\bigcup_{i\in J}\{y-v_i:y\in P,\ y_i<b_i\}.
+    \end{equation*}
+    记其基数为 $K$，并记满足 $z+v_i\notin I$ 的 $(z,i)\in P\times J$ 的个数为 $Z$。则
+    \begin{equation*}
+        \max\left\{K-m,\frac{K(K-m)}{2m}\right\}\le hZ.
+    \end{equation*}
+\end{lemma}
+
+\begin{proof}
+    每个平移所得的点恰有一个负坐标，故上述并集不交。将 $w$ 线性延拓到 $\mathbb{Z}^d$，把权重模 $m$ 同余的两个不同点组成的无序对称为一次碰撞。设各余数类的点数为 $n_0,\ldots,n_{m-1}$，则碰撞数为 $\sum_r\binom{n_r}{2}$。两个下界分别来自 $\binom{n}{2}\ge n-1$ 与 $\sum_r n_r^2\ge K^2/m$。
+
+    $P$ 内部和每个平移集合内部都没有碰撞。若 $z\in P$ 与 $y-v_i$ 碰撞，则 $z+v_i$ 与 $y$ 权重同余而第 $i$ 个坐标不同，故 $z+v_i\notin I$。若 $z-v_j$ 与 $y-v_i$ 碰撞且 $j\ne i$，则 $z+v_i$ 与 $y+v_j$ 的第 $i$ 个坐标也不同，权重却同余，故至少一个在 $I$ 外。把每次碰撞分给由此得到的一个计入 $Z$ 的对。固定 $(z,i)$ 后，只要指定 $z$ 留在原处还是沿哪个 $j\ne i$ 平移，余数就唯一确定了 $y$。故每对至多分到 $h$ 次碰撞。
+\end{proof}
+
+令 $F(r)=\Pr(V<r)$，对 $s>0$ 定义
+\begin{equation*}
+    H(s)=\mathbb{E}(1-V/s)_+=\frac{1}{s}\int_0^s F(r)\,\mathrm{d}r.
+\end{equation*}
+
+\begin{lemma}\label{cond:threshold}
+    设 $h,n$ 为正整数，$h\le d$，并置 $\alpha=1+1/h$。则
+    \begin{equation*}
+        H(s)\ge \alpha^{-n}\left(1-\frac{\mu}{2^n s}\right)
+        -\frac{h\delta}{(\alpha-1/2)s}.
+    \end{equation*}
+\end{lemma}
+
+\begin{proof}
+    选取 $\delta_i$ 最小的 $h$ 个方向组成 $J$。对每个 $r>0$，取 $P=\{y\in I:V(y)\ge r\}$ 和 $b_i=\lceil r/t_i\rceil$，应用引理~\ref{cond:collision}。由下闭性，$P$ 中满足 $y_i\ge b_i$ 的点可沿该方向后退 $b_i$ 步，单射到 $\{V\ge 2r\}$ 中。因此每个方向在 $I$ 外至少增加 $m(F(2r)-F(r))$ 个点。将 $Z$ 记作 $Z(r)$，由 $K-m\le hZ(r)$ 得
+    \begin{equation*}
+        F(2r)\le\alpha F(r)+Z(r)/m.
+    \end{equation*}
+    从 $z$ 沿方向 $i$ 最多能增加的权重除以 $m$ 等于 $V(z)-g_i(z)$。故 $(z,i)$ 恰在 $V(z)-g_i(z)<r\le V(z)$ 时计入。积分得
+    \begin{equation*}
+        \frac{1}{m}\int_0^\infty Z(r)\,\mathrm{d}r
+        =\sum_{i\in J}\delta_i\le h\delta,\qquad
+        H(2s)\le\alpha H(s)+\frac{h\delta}{s}.
+    \end{equation*}
+    从 $H(2^ns)\ge 1-\mu/(2^ns)$ 出发反向迭代最后一个不等式，再用 $\sum_{k\ge 0}2^{-k}\alpha^{-k-1}=1/(\alpha-1/2)$ 即得结论。
+\end{proof}
+
+\subsection{参照步长的选取}
+
+以下反设 $\mu\ge 1000$。由 \eqref{cond:mean} 得
+\begin{equation}\label{cond:Q}
+    0.9995(d+1)\mu<(d+1)\mu-d/2<Q\le(d+1)\mu.
+\end{equation}
+选取线顶均值较小的方向。具体地，令
+\begin{equation*}
+    a=\min\{4,d/2\},\quad G=\{i:\delta_i\le a\},\quad
+    g=|G|,\quad b=d-g,\quad
+    T=\max_{i\in G}t_i,\quad t=\min_{i\in G}t_i.
+\end{equation*}
+因 $\sum_i\delta_i<d/2$，当 $d\le 8$ 时有 $g=d$，且总有 $g>7d/8$。固定 $j\in G$ 使 $t_j=T$，并置 $R=Q/T$。
+
+\begin{lemma}\label{cond:step}
+    有 $T>250$，且
+    \begin{equation*}
+        R\le
+        \begin{cases}
+            16 & (g=3),\\
+            3g+3 & (g\ge 4).
+        \end{cases}
+    \end{equation*}
+\end{lemma}
+
+\begin{proof}
+    假设 $T\le s$。对每个 $i\in G$ 有
+    \begin{equation*}
+        \mathbb{E}\big[Y_i(1-V/s)_+\big]
+        \le t_i\sum_{k\ge 0}(1-kt_i/s)_+\le s.
+    \end{equation*}
+    事实上，在有 $\ell+1$ 个点的坐标线上，从线顶起以零为首项编号，第 $k$ 个点满足 $Y_i=(\ell-k)t_i$ 及 $V\ge kt_i$。取线内平均并用 $(\ell-k)/(\ell+1)\le 1$ 即得第一步。第二步令 $z=s/t_i\ge 1$。当 $1\le z\le 2$ 时，和式为 $2-1/z\le z$。当 $z\ge 2$ 时，积分比较给出上界 $1+z/2\le z$。
+
+    对其余 $b$ 个方向使用 $\mathbb{E}Y_i\le\mu$。由 $\sum_iY_i=Q-V$ 得 $(Q-s)H(s)\le gs+b\mu$。取 $0<\theta=s/\mu<1$，再用引理~\ref{cond:threshold} 和 \eqref{cond:Q}，就有
+    \begin{equation*}
+        \left(\frac{h}{h+1}\right)^n\left(1-\frac{1}{2^n\theta}\right)
+        -\frac{h}{2000(1/2+1/h)\theta}
+        < H(s)<\frac{g\theta+b}{d+1-d/2000-\theta}.
+    \end{equation*}
+    下表的取值使两个界相矛盾。第二行的右端在 $d=8$ 时最大。末行用 $b<d/8$，并以 $0.9995d$ 为分母的下界。
+    \begin{center}
+        \begin{tabular}{cccccc}
+            \toprule
+            $d$ & $\theta$ & $h$ & $n$ & 下界 & 上界 \\
+            \midrule
+            $3$ & $1/4$ & $3$ & $4$ & $0.230$ & $0.201$ \\
+            $4\le d\le 8$ & $1/3$ & $4$ & $3$ & $0.310$ & $0.308$ \\
+            $d\ge 9$ & $2/5$ & $9$ & $4$ & $0.530$ & $0.476$ \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    故各行都有 $T>\theta\mu$。由 $Q\le(d+1)\mu$ 即得结论，其中末行还用到 $\tfrac{5}{2}(d+1)<3(g+1)$。
+\end{proof}
+
+\subsection{步长的比较}
+
+记 $q(r)=\Pr(V\ge r)$，$A=q(t)$，$\pi=q(T/2)$。由于 $V-g_j$ 是 $T$ 的非负整数倍，
+\begin{equation}\label{cond:residue}
+    g_j\ge V-T\lfloor V/T\rfloor,\qquad
+    \mathbb{E}\big[V\mathbf{1}_{V<T}\big]\le\delta_j\le a.
+\end{equation}
+令 $\xi=\pi-2a/T$。区间 $[T/2,T)$ 的概率至多为 $2a/T$，故 $A$ 和 $\pi$ 均不小于 $\xi$。
+
+\begin{lemma}\label{cond:mass}
+    有下列估计。
+    \begin{equation*}
+        T\xi>
+        \begin{cases}
+            0.20\mu & (g=3),\\
+            0.24\mu & (g\ge 4),
+        \end{cases}
+        \qquad
+        A\ge k\frac{R}{R+g},\qquad
+        k=
+        \begin{cases}
+            0.96 & (g=3),\\
+            0.84 & (g\ge 4).
+        \end{cases}
+    \end{equation*}
+\end{lemma}
+
+\begin{proof}
+    对 $i\in G$，先证
+    \begin{equation*}
+        \mathbb{E}\big[(Y_i-V)\mathbf{1}_{V<T/2}\big]\le T\pi.
+    \end{equation*}
+    在一条沿方向 $i$ 的线上，从线顶起按 $0\le r\le\ell$ 编号，则 $Y_i=(\ell-r)t_i$，$V=g_i+rt_i$。若 $V<T/2$ 的部分非空，记其末项编号为 $h$。在这部分求和，$Y_i-V$ 之和至多为 $(h+1)(\ell-h)t_i$。当 $h=0$ 时有 $t_i\le T$，当 $h\ge 1$ 时有 $(h+1)t_i\le 2ht_i<T$。故该和至多为余下点数的 $T$ 倍。
+
+    在 $\{V<T/2\}$ 上对 $Q=V+\sum_i Y_i$ 求和，对 $V$ 用 \eqref{cond:residue}，对 $G$ 外的方向用 $\mathbb{E}Y_i\le\mu$，得到
+    \begin{equation*}
+        Q(1-\pi)\le(g+1)a+gT\pi+b\mu.
+    \end{equation*}
+    结合 \eqref{cond:Q}、$d<8g/7$ 和 $a\le 4$，有
+    \begin{equation*}
+        (R+g)T\xi
+        \ge Q-b\mu-(g+1)a-2a(R+g)
+        >0.995(g+1)\mu-2a(R+g).
+    \end{equation*}
+    若 $g=3$，则 $d=3$，$2a=3$ 且 $R+g\le 19$。否则 $2a\le 8$ 且由引理~\ref{cond:step} 得 $R+g\le 4(g+1)$。两边除以 $R+g$ 得到 $T\xi$ 的下界。改除以 $Q\le(d+1)\mu$ 即得 $A(R+g)/R$ 的下界，因为 $0.995-3\cdot 19/4000>0.96$，$(0.995-32/1000)\cdot 7/8>0.84$。
+\end{proof}
+
+\begin{lemma}\label{cond:close}
+    有 $t\ge 0.96T$ 及 $R>1.9$。
+\end{lemma}
+
+\begin{proof}
+    假设某个 $i\in G$ 满足 $t_i\le T/2$，令 $n=\lfloor T/t_i\rfloor\ge 2$。沿方向 $i$ 的坐标线从线顶往回走，$V$ 模 $T$ 的余数每步增加 $t_i$ 后再取模。在连续至多 $n$ 个点中，任意两个余数的圆周距离至少为 $t_i$。若全线只有 $l\le n$ 个点，平均余数至少为 $(l-1)t_i/2$，即 $Y_i$ 在线上的均值。若全线更长，将其按每 $n$ 个点分组，舍去末尾不足一组的部分。完整各组至少占全线点数的一半，故全线平均余数至少为 $(n-1)t_i/4\ge T/12$。对这两类线使用 \eqref{cond:residue}，再沿方向 $i$ 反射，得到
+    \begin{equation*}
+        a\ge\delta_j\ge \frac{1}{12}\mathbb{E}\min\{Y_i,T\}
+        =\frac{1}{12}\mathbb{E}\min\{V-g_i,T\}
+        \ge\frac{T\pi/2-a}{12}>a,
+    \end{equation*}
+    末步用到了引理~\ref{cond:mass}。矛盾，故对所有 $i\in G$ 都有 $t_i>T/2$。
+
+    现在沿方向 $i$ 的线上相邻两点的余数之和至少为 $T-t_i$。每个点至多计入两对相邻点，沿方向 $i$ 共有 $m\Pr(X_i>0)$ 对。由反射得
+    \begin{equation*}
+        \Pr(X_i>0)=\Pr(V>g_i)\ge\pi-\Pr(g_i\ge T/2)\ge\xi.
+    \end{equation*}
+    故 $(T-t_i)\xi\le 2\delta_j\le 2a$。引理~\ref{cond:mass} 给出 $2a/(T\xi)<0.04$，于是 $t\ge 0.96T$。最后，由 $g>2b$ 和引理~\ref{cond:large} 得 $2t\le Q+1$，从而 $R\ge 1.92-1/T>1.9$。
+\end{proof}
+
+\subsection{第一条带内的质量}
+
+对 $x\in I$，记
+\begin{equation*}
+    b_G(x)=\sum_{\substack{i\in G\\x+\mathbf{e}_i\notin I}}(1+x_i),
+    \qquad \sigma_G=\sum_{i\in G}\Pr(X_i>0).
+\end{equation*}
+下文要用到估计
+\begin{equation}\label{cond:blocked}
+    \mathbb{E}[b_G D_X]\le\sigma_G\le gA.
+\end{equation}
+事实上，按重数计线顶得 $\mathbb{E}[b_G V]=\sum_{i\in G}\delta_i$。记 $a_G(x)$ 为 $x$ 沿 $G$ 中各方向合法延伸一步的方式数。把每条边计在上端便得 $\mathbb{E}a_G=\sigma_G$。由 $b_G\ge g-a_G$ 和 $0\le u<1$ 得
+\begin{align*}
+    \mathbb{E}[b_G D_X]
+    &\le \sigma_G+\sum_{i\in G}\delta_i-g\mathbb{E}u\\
+    &\le \sigma_G-\mathbb{E}u+\sum_{i\notin G}(\mathbb{E}u-\delta_i)
+    \le \sigma_G.
+\end{align*}
+这里用到了 $d\delta\le(d-1)\mathbb{E}u$，且 $i\notin G$ 时 $\delta_i>a$。沿 $G$ 合法延伸还要求 $V\ge t$，故 \eqref{cond:blocked} 成立。
+
+置 $A'=q(t+T)$，$\beta=A-A'=\Pr(t\le V<t+T)$。我们证明
+\begin{equation}\label{cond:band}
+    \beta\ge A\frac{g}{R+g-1}\left(0.96-\frac{1}{t+T-1}\right).
+\end{equation}
+从每个满足 $V(y)\ge t+T$ 的点 $y$ 出发，给沿方向 $i\in G$ 的延伸赋权 $t_i(y_i+1)$。合法延伸的终点 $x$ 满足 $V(x)\ge t$，边权等于 $t_i x_i$。故 $x$ 处的入边总权至多为 $\sum_{i\in G}Y_i(x)$。两边相减时抵消起点集合上的 $\sum_{i\in G}Y_i(y)$，再除以 $m$，得到
+\begin{align*}
+    A'\sum_{i\in G}t_i
+    &\le \mathbb{E}\left[\mathbf{1}_{t\le V<t+T}\sum_{i\in G}Y_i\right]
+        +T\mathbb{E}\left[b_G\mathbf{1}_{V\ge t+T}\right]\\
+    &\le (Q-t)\beta+\frac{TgA}{t+T-1}.
+\end{align*}
+末步用到起点集合上 $D_X\ge t+T-1$ 以及 \eqref{cond:blocked}。代入 $A'=A-\beta$，并用
+\begin{equation*}
+    \sum_{i\in G}t_i\ge 0.96gT,\qquad
+    Q-t+\sum_{i\in G}t_i\le Q+(g-1)T,
+\end{equation*}
+其中第二式利用了最小值 $t$ 在和式中出现。由此得到 \eqref{cond:band}。
+
+\subsection{第二次碰撞计数}
+
+在引理~\ref{cond:collision} 中取 $P=\{y\in I:V(y)\ge t\}$，$J=G$ 及 $b_i=1$。记 $N=K/m$。对每个 $i\in G$，$P$ 中满足 $y_i>0$ 的点减去 $\mathbf{e}_i$ 后单射到 $\{V\ge 2t\}$ 中。因此
+\begin{equation*}
+    N\ge A+g(A-q(2t))
+    \ge A+g\left(\beta-\frac{a}{0.92T}\right).
+\end{equation*}
+事实上，$[2t,t+T)\subseteq[1.92T,2T)$，其中模 $T$ 的余数至少为 $0.92T$，故可用 \eqref{cond:residue} 控制该区间的概率。结合 \eqref{cond:band} 得到
+\begin{equation}\label{cond:lower}
+    N\ge A\left(1+\frac{7g^2}{8(R+g-1)}\right).
+\end{equation}
+为核对系数，注意 $t+T-1>489$，且
+\begin{multline*}
+    0.96-\frac{1}{t+T-1}-\frac{a(R+g-1)}{0.92TAg}\\
+    >0.96-\frac{1}{489}-\frac{1}{0.92}
+    \max\left\{\frac{1.5\cdot 6}{200},\frac{4\cdot 4.5}{240}\right\}
+    >\frac{7}{8}.
+\end{multline*}
+这里由引理~\ref{cond:step}，当 $g=3$ 时 $(R+g-1)/g\le 6$，当 $g\ge 4$ 时该比值至多为 $4.5$。对 $TA$ 的估计来自 $A\ge\xi$ 和引理~\ref{cond:mass}。
+
+另一方面，每个计入 $Z$ 的对给 $b_G D_X$ 在 $I$ 上的总和至少贡献 $t-1$。由引理~\ref{cond:collision} 和 \eqref{cond:blocked} 得
+\begin{equation*}
+    N(N-1)\le\frac{2gZ}{m}\le\frac{2g^2 A}{t-1}
+    <0.0021gRA,
+\end{equation*}
+这里用到 $t-1>0.956T$ 及 $Q>999.5g$。将两边除以 $N$，再用 \eqref{cond:lower}。两种情形均有 $R+g-1\le 4g+6$，得
+\begin{equation*}
+    N-1<\frac{0.0021gR}{1+7g^2/(8(4g+6))}
+    <0.0021\cdot\frac{32}{7}R<0.01R.
+\end{equation*}
+
+结合引理~\ref{cond:mass} 与 \eqref{cond:lower}，必有 $P_g(R)<0$，其中
+\begin{equation*}
+    P_g(r)=kr\left(r+g-1+\frac{7g^2}{8}\right)
+    -(1+0.01r)(r+g)(r+g-1).
+\end{equation*}
+因 $r^3$ 和 $r^2$ 的系数均为负，$P_g$ 在 $r>0$ 上为凹函数。由引理~\ref{cond:step} 和 \ref{cond:close}，只需验证区间两端均取正值。当 $g=3$ 时，$P_3(1.9)=2.00451$，$P_3(16)=0.72$。当 $g\ge 4$ 时，记 $z=g-4$，则
+\begin{align*}
+    P_g(1.9)&=0.3775z^2+1.7628z+0.70511,\\
+    P_g(3g+3)&=1.725z^3+15.905z^2+38.78z+9.9.
+\end{align*}
+两式均为正，矛盾。故 $\mu<1000$。最后由 \eqref{cond:mean} 得 $M=mQ\le em\mu<1000em$，导子上界得证。

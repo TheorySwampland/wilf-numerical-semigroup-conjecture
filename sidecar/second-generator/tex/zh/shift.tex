@@ -1,0 +1,107 @@
+\section{沿最小保留生成元重新分配}\label{sec:shift}
+
+现在一并证明定理~\ref{thm:second} 和~\ref{thm:four}。沿用反设 $W<0$ 及第~\ref{sec:graph} 节的两种情形。两种情形都有 $C\ne\varnothing$ 且 $0<s<\min\{m,h\}$。令
+\begin{equation*}
+    r=h-3s.
+\end{equation*}
+当 $c>4m$ 时，有 $r\le0$。在第四层，$4p_a\ge M$ 等价于 $r\le s+1$。只有后一情形才可能出现正的 $r$。
+
+\subsection{在各位置之间移动扣除量}
+
+每个位置先扣除 $3k$，给剩余的 $h$ 份依次标上 $0,\ldots,h-1$。若当前标号至少为 $s$，就把这一份往左移 $s$，每份至多移动两次。这样，落在位置 $j$ 的份数为
+\begin{equation}\label{eq:target}
+    f_j=\mathbf{1}_{j<s}+\mathbf{1}_{j<\min\{s,h-s\}}+\mathbf{1}_{j+2s<h}
+    \qquad(0\le j<m).
+\end{equation}
+事实上，当 $r\le0$ 时有 $h-2s\le s$，否则有 $h\le m$，故最后所有份额都落在上述范围内。因此 $\sum_j f_j=h$，且
+\begin{equation}\label{eq:second}
+    W=B+\sum_{x\in I}\Delta_x,\qquad
+    \Delta_x=R_x-3k-f_{j_x}.
+\end{equation}
+这里只沿用第~\ref{sec:graph} 节推出的数量关系。从 \eqref{eq:second} 开始重新计数，所有盈余与受阻贡献均可使用。
+
+当 $j<s$ 时，$f_j\ge2$ 和 $f_j=3$ 分别等价于 $j+s<h$ 和 $j+2s<h$。当 $j\ge s$ 时，\eqref{eq:target} 中只有第三项可能为正，正好发生在 $r>0$ 时的区间 $[s,s+r)$ 上。该区间中的每个整数都满足
+\begin{equation}\label{eq:band}
+    2j\le2(s+r-1)\le h-1.
+\end{equation}
+这些位置处有 $k=1$，且 $R_x\ge4$，因为次数至多为三时可用 \eqref{eq:round}，次数更高时只需数坐标的出现次数。又在所有位置上都有 $R_x\ge3k$，次数至多为二时用 \eqref{eq:round}，其余次数用 $p_i>km$ 即得。因此 $j_x\ge s$ 时 $\Delta_x$ 不会为负。
+
+在第四层，即使对 $I_C$ 外的点，缺额也至多为二。事实上，$f_j=3$ 蕴含 $2j<h$，故此时仍有 $R_x\ge4$。由引理~\ref{lem:deletion} 可补足 $I_C$ 外全部缺额。当 $c>4m$ 时，对引理~\ref{lem:low} 所分配的点应用该引理。以下只用支撑于 $C$ 的点和属于 $C$ 的方向。
+
+余下每个缺额点均满足 $j=j_x<s$，每次坐标出现在 $R_x$ 中至少贡献 $k+1$。故 $|x|\le2$，二次点必有 $D_x\le k$，由 \eqref{eq:round} 知每点至多缺二。只须证明 $B$ 中尚未动用的部分和 \eqref{eq:second} 中的正差足以补齐这些缺额。
+
+\subsection{深度小于 \texorpdfstring{$k$}{k} 的二次点}
+
+设余下的缺额点 $x=\mathbf{e}_i+\mathbf{e}_{\ell}$ 的深度为零。两个指标在 $C$ 上的图中均有至少两个邻居。当 $c>4m$ 时，除引理~\ref{lem:low} 已处理的情形外，只需注意若 $x$ 含 $a$，则另一指标没有邻居，这是因为 $p_a+p_{\ell}\ge c$ 且 $p_a$ 最小。此时还有 $3p_a\le M$，故 $2p_a<c$。在第四层，每个保留指标都至少有两个邻居，同样排除了含 $a$ 的情形。
+
+对 $x$ 支撑中每个\emph{不同}的指标 $i$，写 $x-\mathbf{e}_i=\mathbf{e}_{\ell}$。对保留图中每条含 $i$ 的边 $y$，从 $(y,\ell)$ 取 $(y_{\ell}+1)/2$ 份。因 $w(y)+p_{\ell}\ge c+p_a>M$，该对必受阻。两指标相异时至少有四个半份。平方时，每个邻居至少给一份，且至少有两个邻居。给定 $(y,\ell)$，每个属于 $y$ 的支撑的不同指标至多申请一次，因为该指标与 $\ell$ 确定了 $x$。故总取用量至多为 $y_{\ell}+1\le(y_{\ell}+1)D_y$。所有这些方向均异于 $a$ 且至少有两个邻居。
+
+若 $0<D_x<k$，则由 $M-w(x)<km$ 知所有方向均受阻。以 $x$ 为基点的受阻对共贡献 $(d+2)D_x\ge2$。这只可能发生在 $c>4m$ 时，且该基点不对应图中的边。
+
+\subsection{深度为 \texorpdfstring{$k$}{k} 的二次点}
+
+这类点 $x$ 若有缺额，则 $f_j=3$ 且恰缺一份。它对应的两个偏移量 $u,u'$ 满足
+\begin{equation}\label{eq:sum}
+    u+u'=h+j>2(j+s).
+\end{equation}
+若 $(x,a)$ 受阻，取其贡献。否则 $z=x+\mathbf{e}_a$ 的权重为 $c+j+s$，深度为零，位置为 $j+s<m$。因 $u,u'$ 至少有一个大于 $j+s$，故 $R_z\ge3k+1$。只有当 $j<r$ 且必要时交换两个偏移量后有 $u\le j+s$，这一步才可能不足。事实上 $f_{j+s}=\mathbf{1}_{j<r}$，若两个偏移量都大于 $j+s$，则即使在这个区间中也至少盈余一份。
+
+剩下的情形要求 $r>0$，故 $k=1$。记 $t=\min\{r,s\}$。由 \eqref{eq:sum} 得
+\begin{equation*}
+    u=s+\alpha,\qquad u'=h-s+\beta,\qquad
+    \alpha,\beta\ge0,\qquad \alpha+\beta=j<t.
+\end{equation*}
+将 $C$ 内两个不交指标集的元素各自任意编号，记这两个集合为
+\begin{equation*}
+    U=\{i:s\le u_i<s+t\},\qquad H=\{i:h-s\le u_i<h-s+t\}.
+\end{equation*}
+每个尚有缺额的点在两组中各用一个指标。将相应的 $(U_i,H_{\ell})$ 配给
+\begin{equation}\label{eq:pair}
+    \begin{cases}
+        \{U_i,U_{\ell}\} & i>\ell,\\
+        \{H_i,H_{\ell}\} & i\le\ell.
+    \end{cases}
+\end{equation}
+花括号表示允许重复的无序对。由下标的大小关系知右端的指标均存在。按规定的顺序排列右端的两个下标即可还原原像，故这是一个单射。它从不使用 $U$ 内的平方。
+
+每个配得的组内对均能给出一份。若其二次点不在截面中，就从一个单位点沿另一方向的受阻对取用。两个偏移量都小于 $h$，故基点深度为三。若二次点在截面中，则 $U$ 内所配的两个偏移量是不同的整数，和介于 $2s+1$ 与 $2s+2t-2\le h-2$ 之间。故深度为二，位置至少为 $2s+1\ge s+r$。在 $H$ 内，两个偏移量之和减 $h$ 属于 $[s+r,h-2]$，故深度为一，位置就在该区间。两种情形都有 $f=0$ 且 $R\ge4$，前者由深度得到，后者由 \eqref{eq:round} 得到。
+
+\subsection{单位点与原点}
+
+记 $q=\lceil h/m\rceil$。次数至多为一的点 $x$ 若有缺额，则缺额为 $\rho=f_j-q>0$，故 $q\le2$ 且 $\rho\le2$。试沿 $a$ 走 $\rho$ 步。先计算这几步给出的贡献，再处理第四层可能出现的两种例外。
+
+若 $x=\mathbf{e}_i$，则 $D_x\ge2k$，并且若 $x+\mathbf{e}_a\in I$，其深度至少为 $k$。确实，有邻居时由 $p_a$ 在 $C$ 中最小得 $p_i+p_a\le M-km$。在大深度情形，余下的指标中只有 $a$ 可能孤立，此时 $3p_a\le M$ 给出同一结论。故第一步若受阻，至少可取两份。第二步若受阻，因基点含 $a$，也至少可取两份。对原点亦有相同估计，且第一步必成功。
+
+若 $z=\mathbf{e}_i+l\mathbf{e}_a\in I$，将 $D_z$ 与原先那一次出现的 $i$ 的贡献合并，得到精确公式
+\begin{equation}\label{eq:unit}
+    R_z-3k=\left\lceil\frac{h-ls}{m}\right\rceil
+           +l\,\mathbf{1}_{j_z<s}.
+\end{equation}
+这由 $w(z)+mD_z=c+j_z$ 与 $s<m$ 推出，也适用于 $i=a$。
+
+若从单位点出发的第一步发生回绕，则 $j+s\ge m$。由于 $j+s<h$，可知 $q=2$，$f_j=3$，$\rho=1$，且 $j+2s<h\le2m$。中间位置 $j+s-m$ 小于 $s$，但 $h-s>m$，故在 \eqref{eq:unit} 中取 $l=1$ 得 $R_z-3k\ge3$。中间点没有缺额。再走一步，若成功则位置为 $j+2s-m\in[s,m)$，且由 $r\le0$ 知 $f=0$。此时 \eqref{eq:unit} 给出一份。若受阻，贡献也足够。
+
+在原点处 $j=qm-h$，第一步不会回绕。当 $q=1$ 时这由 $s<h$ 得到。当 $q=2$ 时由 $j+2s<h$ 得 $h>m+s$。对第一步不回绕的所有情形，只有 $q=1$ 且 $j+2s<h\le m$ 时才需要第二步。因此，对于 $1\le l\le\rho$，成功各步的位置均为 $j+ls\in[s,m)$。这些点都有 $R\ge3k+1$，从单位点出发时用 \eqref{eq:unit} 即得。从原点出发时，第一步有 $R=3k+q$，若需要第二步，则由 \eqref{eq:round} 及 $j+2s<h$ 得到所需结论。
+
+上述不回绕的各步若实际用到，每步可得一份，只可能被以下两项扣减
+\begin{equation}\label{eq:exceptions}
+    f_{j+s}=\mathbf{1}_{j<r},\qquad
+    f_{j+2s}=\mathbf{1}_{\{h=4s+1,\ j=0\}},
+\end{equation}
+两者非零都要求 $r>0$。此时在第四层，有 $q=1$，且 $j<r$ 蕴含 $\rho=2$。
+
+\subsection{两种例外}
+
+对 \eqref{eq:exceptions} 中的第一种损失，设两步都成功，否则受阻贡献已足够。从原点出发时，再沿 $a$ 走第三步。若成功，则 $3\mathbf{e}_a$ 的深度为一，位置为 $j+3s=m-r\ge3s\ge s+r$。因此 $f=0$ 且 $R\ge4$。若受阻，从 $(2\mathbf{e}_a,a)$ 取一份。
+
+对 $x=\mathbf{e}_i$，取引理~\ref{lem:deletion} 中的 $i_*$，令 $v=u_{i_*}$。有 $s+r\le\lceil h/2\rceil\le v<h$。此时 $D_x=2$，因为深度为三会给出 $j=m+u_i-h\ge s$。故 $u_i=h+j$。若 $j+v<m$，就取 $(x,i_*)$ 的受阻贡献或相应后继的盈余。事实上该后继的深度为一，位置为 $j+v\ge s+r$，此处有 $f=0$ 且 $u_i>j+v$。若 $j+v\ge m$，则 $2p_i>p_i+p_{i_*}\ge c$。令 $y=\mathbf{e}_i+\mathbf{e}_a$，因 $D_y=1$ 且 $i\ne a$，受阻对 $(y,i)$ 贡献两份。由于 $y$ 本身深度为正，前面的半份分配中仅有 $2\mathbf{e}_i$ 能向该对申请。故至少还剩一份。
+
+\eqref{eq:exceptions} 中的第二种损失在整个截面上至多出现一次，因为 $j=0$ 只出现一次。此时 $4p_a=M$。若 $3\mathbf{e}_a\in I$，则其深度为一，且因 $p_{i_*}>p_a$，$(3\mathbf{e}_a,i_*)$ 受阻，可补足最后一份。否则纯 $a$ 轴上的首个受阻对为 $(\mathbf{e}_a,a)$ 或 $(2\mathbf{e}_a,a)$。两者在各自适用的情形下均贡献六份，先前至多已给原点两份。
+
+\subsection{分配互斥与结论}
+
+沿 $a$ 的每段路径都始于缺额点。各个成功后继的位置至少为 $s$，唯一的例外是回绕时的中间点，前面已证它没有缺额。同一坐标线上两条路径不能相交，否则起点靠后的路径将从另一条路径的成功后继出发。因而没有重复使用盈余或末端的受阻对。这些步骤用到的二次基点深度均至少为 $k$。先前从图的边取用的受阻贡献则都沿异于 $a$ 的方向。
+
+\eqref{eq:pair} 中另取的二次点两项偏移量都小于 $h$，且不含平方 $2\mathbf{e}_a$。沿 $i_*$ 另取的二次点恰有一项偏移量至少为 $h$，且不含 $a$。这一情形中从缺额单位点沿 $a$ 得到的二次点既含 $a$，又有一项偏移量至少为 $h$。以单位点为基点的相应受阻对也可据此区分。与半份分配唯一可能的重合已在上面对 $(y,i)$ 的计算中扣除。最后以三次点为基点的受阻对如需动用，此前也从未用过。
+
+因此 \eqref{eq:second} 给出 $W\ge0$，矛盾。定理~\ref{thm:four} 得证。在第四层，$3p\ge c$ 蕴含每个非空保留集上都有 $3s\ge h$。再结合 $c>4m$ 的情形和第~\ref{sec:section} 节的浅层结果，即得定理~\ref{thm:second}。

@@ -1,0 +1,82 @@
+\section{Counting in a conductor interval}\label{sec:section}
+
+The Apéry set $\operatorname{Ap}(S,m)=\{w\in S:w-m\notin S\}$ consists of the least element of $S$ in each residue class modulo $m$. Its maximum is $M=c+m-1$, since $c-1$ is the last gap. No factorization of an Apéry element uses $m$. Conversely every $p_i$ is in the Apéry set, by minimality. In particular $e\le m$.
+
+\begin{definition}\label{def:section}
+A \emph{section} is a down-set $I\subseteq\mathbb{N}^{d}$ on which
+\begin{equation*}
+    w(x)=\sum_{i=1}^{d}p_i x_i
+\end{equation*}
+maps bijectively onto $\operatorname{Ap}(S,m)$. Downward closure means that $0\le y_i\le x_i$ for every $i$ and $x\in I$ imply $y\in I$. Write $|x|=\sum_i x_i$ for the degree, $\mathbf{e}_i$ for a unit vector and $[d]=\{1,\ldots,d\}$. A face of $x$ is $x-\mathbf{e}_i$ for some $x_i>0$.
+\end{definition}
+
+Such a section exists by choosing the lexicographically first factorization of each Apéry element \cite{Zhai,Svoray}. Indeed, a subexpression is again in the Apéry set, since otherwise one could subtract $m$ from the original element. Replacing the subexpression by an earlier factorization would improve the original one. All sections contain $0$ and the $d$ unit vectors. We fix any section, with no further assumption on the choice of factorizations.
+
+\subsection{Position and depth}
+
+For $x\in I$ put
+\begin{equation}\label{eq:position}
+    D_x=\left\lfloor\frac{M-w(x)}{m}\right\rfloor,\qquad
+    j_x=w(x)+mD_x-c.
+\end{equation}
+The first element of the class in $[c,\infty)$ is $c+j_x$. Thus $D_x$, the depth of the point, is the number of elements of its class in $L$. The positions $j_x$ run through $0,\ldots,m-1$ exactly once. In particular $\sum_xD_x=|L|$.
+
+An extension of $y$ in direction $i$ succeeds when $y+\mathbf{e}_i\in I$. Otherwise we call $(y,i)$ a \emph{blocked pair}. Its contribution is $(y_i+1)D_y$. Define
+\begin{equation*}
+    B=\sum_{y\in I}\sum_{i:\,y+\mathbf{e}_i\notin I}(y_i+1)D_y,\qquad
+    R_x=D_x+\sum_{i=1}^{d}x_i\left\lceil\frac{p_i-j_x}{m}\right\rceil.
+\end{equation*}
+
+\begin{lemma}[Directional count]\label{lem:identity}
+For every section,
+\begin{align}
+    W&=B+\sum_{x\in I}R_x-c,\label{eq:identity}\\
+    R_x&\ge\left\lceil\frac{c-(|x|-1)j_x}{m}\right\rceil.\label{eq:round}
+\end{align}
+In degrees zero and one, $R_x=\lceil c/m\rceil$.
+\end{lemma}
+
+\begin{proof}
+For $x_i>0$, the depth increases by $\lceil(p_i-j_x)/m\rceil$ on passing to $x-\mathbf{e}_i$. Hence
+\begin{align*}
+ \sum_{x:\,x_i>0}x_i(D_{x-\mathbf{e}_i}-D_x)
+    &=\sum_{y:\,y+\mathbf{e}_i\in I}(y_i+1)D_y-\sum_{x\in I}x_iD_x\\
+    &=|L|-\sum_{y:\,y+\mathbf{e}_i\notin I}(y_i+1)D_y.
+\end{align*}
+Sum over $i$ and add $\sum_xD_x$. This proves \eqref{eq:identity}, a form of Svoray’s identity \cite[Lemma~2.6, (2.4)]{Svoray}, with fractional part $(m-1-j_x)/m$. Combining the ceilings and using $w(x)+mD_x=c+j_x$ proves \eqref{eq:round}. Equality in the stated low degrees follows directly.
+\end{proof}
+
+We may subtract any totals indexed by the positions as long as they sum to $c$. The natural first choice counts the integers in $[0,c)$ congruent to $j$ modulo $m$. It gives
+\begin{equation}\label{eq:normal}
+    W=B+\sum_{x\in I}\left(R_x-\left\lceil\frac{c-j_x}{m}\right\rceil\right).
+\end{equation}
+In degrees at most two all differences are nonnegative by \eqref{eq:round}. Every occurrence of a coordinate contributes at least one since $p_i>m$. Thus for $c\le3m$ the higher degrees also suffice, recovering the shallow case of Eliahou \cite{Eliahou}. The first possible loss at larger depth comes from a cubic point, and is at most one. The important freedom in \eqref{eq:identity} is that we can change the totals once we know where such losses force other points to occur.
+
+\subsection{The shadow estimate}
+
+For a family $F$ of points of degree $r\ge1$, write $\partial F$ for the set of distinct faces. We give the real-parameter multiset bound of Bekmetjev, Brightwell, Czygrinow and Hurlbert \cite[Theorem~1.7]{BBC}
+in the form used by Svoray \cite[Lemma~7.1]{Svoray}. Binomial coefficients with real upper argument are defined by the falling product divided by the factorial.
+
+\begin{lemma}\label{lem:shadow}
+If $|F|=\binom{z}{r}$ with $z\ge r$, then $|\partial F|\ge\binom{z-1}{r-1}$.
+In particular, if $P$ quadratic points contain all faces of $T$ cubic points, then
+\begin{equation}\label{eq:cubic}
+    P=\frac{x(x+1)}{2},\quad x\ge0
+    \qquad\Longrightarrow\qquad 3T\le(x+2)P.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For $u=\binom{z}{r}>0$ with $z>r-1$ put $\psi_r(u)=\binom{z-1}{r-1}$, and put $\psi_r(0)=0$. These functions are nondecreasing and concave. Indeed, for $r\ge2$ put $P(z)=\binom{z-1}{r-1}$. Differentiation of $u=zP(z)/r$ gives
+\begin{equation*}
+    \frac{dP}{du}=\frac{r}{z+P/P'},\qquad
+    \frac{P}{P'}=\left(\sum_{i=1}^{r-1}\frac{1}{z-i}\right)^{-1}.
+\end{equation*}
+The denominator increases. The case $r=1$ is immediate.
+
+Induct on the degree and the number of coordinates. A singleton, degree one or one coordinate is immediate. In one chosen direction, split $F$ into $F_0$, where that coordinate vanishes, and $\mathbf{e}_i+G$. Put $u=|F|>1$ and $v=|G|$. The shadow contains $G$ and also the disjoint union of $\partial F_0$ and $\mathbf{e}_i+\partial G$. Thus
+\begin{equation*}
+    |\partial F|\ge\max\{v,\ \psi_r(u-v)+\psi_{r-1}(v)\}.
+\end{equation*}
+If $v\le\psi_r(u)$, the second term is at least $\psi_r(u)$ by concavity, since Pascal’s identity gives this value at both endpoints. Otherwise the first term suffices. For $T>0$ write $T=\binom{z}{3}$. Then $\binom{z-1}{2}\le P$, so $z\le x+2$, giving \eqref{eq:cubic}. For $T=0$ it is immediate.
+\end{proof}

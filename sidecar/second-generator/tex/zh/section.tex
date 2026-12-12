@@ -1,0 +1,123 @@
+\section{导子区间上的计数}\label{sec:section}
+
+Apéry 集 $\operatorname{Ap}(S,m)=\{w\in S:w-m\notin S\}$ 由 $S$ 在模 $m$ 的各剩余类中的最小元组成。
+它的最大元为 $M=c+m-1$，因为 $c-1$ 是最大缺口。
+Apéry 元的任何分解都不含 $m$。
+反过来，由生成元的极小性，每个 $p_i$ 都属于 Apéry 集。
+特别地，$e\le m$。
+
+\begin{definition}\label{def:section}
+设 $I\subseteq\mathbb{N}^{d}$ 为下闭集。
+若权重函数
+\begin{equation*}
+    w(x)=\sum_{i=1}^{d}p_i x_i
+\end{equation*}
+给出该集合到 $\operatorname{Ap}(S,m)$ 的双射，则称该下闭集为一个\emph{截面}。
+下闭是指，若 $0\le y_i\le x_i$ 对每个 $i$ 都成立，且 $x\in I$，则 $y\in I$。
+用 $|x|=\sum_i x_i$ 表示次数，$\mathbf{e}_i$ 表示单位向量，并记 $[d]=\{1,\ldots,d\}$。
+点 $x$ 的面是形如 $x-\mathbf{e}_i$ 的点，其中 $x_i>0$。
+\end{definition}
+
+对每个 Apéry 元取字典序最小的分解，即得一个截面 \cite{Zhai,Svoray}。
+事实上，分解中的任一子和仍是 Apéry 元，否则原来的元素减去 $m$ 后仍属于半群。
+若子和有字典序更小的分解，代入后就得到原来元素的一个字典序更小的分解。
+每个截面都包含 $0$ 和全部 $d$ 个单位向量。
+以下固定任一截面，对分解的选取不作其他假设。
+
+\subsection{位置与深度}
+
+对 $x\in I$，令
+\begin{equation}\label{eq:position}
+    D_x=\left\lfloor\frac{M-w(x)}{m}\right\rfloor,\qquad
+    j_x=w(x)+mD_x-c.
+\end{equation}
+该点的权重所在的剩余类在 $[c,\infty)$ 中的最小元为 $c+j_x$。
+因此该点的深度 $D_x$ 等于该剩余类在 $L$ 中的元素个数。
+各点的位置 $j_x$ 恰好遍历 $0,\ldots,m-1$ 一次。
+特别地，$\sum_xD_x=|L|$。
+
+从 $y$ 沿方向 $i$ 的延伸在 $y+\mathbf{e}_i\in I$ 时成功。
+否则称 $(y,i)$ 为\emph{受阻对}，其贡献为 $(y_i+1)D_y$。
+定义
+\begin{equation*}
+    B=\sum_{y\in I}\sum_{i:\,y+\mathbf{e}_i\notin I}(y_i+1)D_y,\qquad
+    R_x=D_x+\sum_{i=1}^{d}x_i\left\lceil\frac{p_i-j_x}{m}\right\rceil.
+\end{equation*}
+
+\begin{lemma}[按方向计数]\label{lem:identity}
+对任一截面，有
+\begin{align}
+    W&=B+\sum_{x\in I}R_x-c,\label{eq:identity}\\
+    R_x&\ge\left\lceil\frac{c-(|x|-1)j_x}{m}\right\rceil.\label{eq:round}
+\end{align}
+当次数为零或一时，$R_x=\lceil c/m\rceil$。
+\end{lemma}
+
+\begin{proof}
+当 $x_i>0$ 时，在该点的深度上加 $\lceil(p_i-j_x)/m\rceil$，即得面 $x-\mathbf{e}_i$ 的深度。
+因此
+\begin{align*}
+ \sum_{x:\,x_i>0}x_i(D_{x-\mathbf{e}_i}-D_x)
+    &=\sum_{y:\,y+\mathbf{e}_i\in I}(y_i+1)D_y-\sum_{x\in I}x_iD_x\\
+    &=|L|-\sum_{y:\,y+\mathbf{e}_i\notin I}(y_i+1)D_y.
+\end{align*}
+对 $i$ 求和，再加上 $\sum_xD_x$，即得 \eqref{eq:identity}。
+这是 Svoray 恒等式 \cite[引理~2.6, (2.4)]{Svoray} 的一种写法，其中的小数部分为 $(m-1-j_x)/m$。
+合并各上取整项，再用 $w(x)+mD_x=c+j_x$，即得 \eqref{eq:round}。
+次数为零或一时的等式可直接验证。
+\end{proof}
+
+我们可以按位置任意分配各点的扣除量，只需总和为 $c$。
+初次分配时，取 $[0,c)$ 中与 $j$ 模 $m$ 同余的整数个数作为相应位置的扣除量。
+由此得到
+\begin{equation}\label{eq:normal}
+    W=B+\sum_{x\in I}\left(R_x-\left\lceil\frac{c-j_x}{m}\right\rceil\right).
+\end{equation}
+由 \eqref{eq:round} 知，次数至多为二的点的差额均非负。
+由于 $p_i>m$，每个坐标每出现一次至少贡献一。
+因此当 $c\le3m$ 时，更高次点的差额也均非负，这就重新得到了 Eliahou 关于浅层的结论 \cite{Eliahou}。
+在更深的层中，缺额最早可能出现在三次点，且每个三次点至多缺一。
+式 \eqref{eq:identity} 的灵活之处在于，一旦知道这些缺额迫使哪些位置出现其他点，我们就可以重新分配扣除量。
+
+\subsection{下影子估计}
+
+设 $F$ 是由次数为 $r\ge1$ 的点组成的族，记 $\partial F$ 为其所有不同的面组成的集合。
+下面给出 Bekmetjev、Brightwell、Czygrinow 和 Hurlbert \cite[定理~1.7]{BBC} 的实参数多重集下影子界，采用 Svoray \cite[引理~7.1]{Svoray} 所用的形式。
+上标为实数的二项式系数定义为下降阶乘除以下标的阶乘。
+
+\begin{lemma}\label{lem:shadow}
+若 $|F|=\binom{z}{r}$ 且 $z\ge r$，则 $|\partial F|\ge\binom{z-1}{r-1}$。
+特别地，若 $P$ 个二次点包含了 $T$ 个三次点的所有面，则
+\begin{equation}\label{eq:cubic}
+    P=\frac{x(x+1)}{2},\quad x\ge0
+    \qquad\Longrightarrow\qquad 3T\le(x+2)P.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+对 $u=\binom{z}{r}>0$ 且 $z>r-1$，令 $\psi_r(u)=\binom{z-1}{r-1}$，并令 $\psi_r(0)=0$。
+这些函数均为非减的凹函数。
+事实上，当 $r\ge2$ 时，令 $P(z)=\binom{z-1}{r-1}$。
+对 $u=zP(z)/r$ 求导得
+\begin{equation*}
+    \frac{dP}{du}=\frac{r}{z+P/P'},\qquad
+    \frac{P}{P'}=\left(\sum_{i=1}^{r-1}\frac{1}{z-i}\right)^{-1}.
+\end{equation*}
+第一式右端的分母递增。
+当 $r=1$ 时结论显然。
+
+对次数和坐标数作归纳。
+若族中只有一个点，或次数为一，或只有一个坐标，结论均显然。
+选定一个坐标方向，将 $F$ 分为该坐标为零的部分 $F_0$ 和其余部分 $\mathbf{e}_i+G$。
+令 $u=|F|>1$，$v=|G|$。
+下影子包含 $G$，也包含 $\partial F_0$ 与 $\mathbf{e}_i+\partial G$ 的不交并。
+因此
+\begin{equation*}
+    |\partial F|\ge\max\{v,\ \psi_r(u-v)+\psi_{r-1}(v)\}.
+\end{equation*}
+若 $v\le\psi_r(u)$，则由帕斯卡恒等式，第二项在区间两端的值均为 $\psi_r(u)$，故由凹性知该项在区间内不小于此值。
+否则第一项已足够。
+当 $T>0$ 时，写 $T=\binom{z}{3}$。
+于是 $\binom{z-1}{2}\le P$，故 $z\le x+2$，即得 \eqref{eq:cubic}。
+当 $T=0$ 时结论显然。
+\end{proof}

@@ -1,0 +1,61 @@
+\begin{summary}
+Let $m$ and $p$ be the first two minimal generators, in increasing order, of a numerical semigroup with conductor $c$ and embedding dimension $e$. We prove Wilf’s inequality whenever $3p\ge c$, including equality and with no bound on $c/m$. At depth four it suffices that $4p\ge c+m-1$, and a deletion argument restricts this test to a subset of the generators. The proof redistributes the integer $c$ over the positions of the Apéry set in one conductor interval. We also use the same count to show that a nonpositive Wilf number with $4\le e<m$ forces $c+m-1<1000em$ and, for $e\ge21$, $m>e^3/10$. These bounds leave the general conjecture open.
+\end{summary}
+
+\section{The second generator}\label{sec:intro}
+
+Let $S$ be a cofinite additive submonoid of $\mathbb{N}=\{0,1,\ldots\}$. Its multiplicity $m$ is its least positive element. Its minimal generators are the positive elements that are not sums of two positive elements of $S$. They generate $S$ by induction, and their number $e$ is the embedding dimension. Put
+\begin{equation*}
+    c=\min\{n\in\mathbb{N}:n+\mathbb{N}\subseteq S\},\qquad
+    L=S\cap[0,c),\qquad W=e|L|-c.
+\end{equation*}
+Wilf’s question \cite{Wilf} asks whether $W\ge0$ always holds. If $S=\mathbb{N}$, then $e=m=1$, $c=0$ and $L=\varnothing$, giving equality. Henceforth $S\ne\mathbb{N}$. Order the entire minimal generating set as
+\begin{equation*}
+    m<p_1<\cdots<p_d,\qquad d=e-1,\qquad p=p_1,\qquad M=c+m-1.
+\end{equation*}
+In particular $p$ is second in this list. Generators at or above the conductor count towards $e$.
+
+\begin{theorem}\label{thm:second}
+If $3p\ge c$, then $e|L|\ge c$.
+\end{theorem}
+
+The depth $\lceil c/m\rceil$ can be arbitrarily large even when $3p=c$ (Section~\ref{sec:scope}). A useful distinction is that $3p>M$ excludes all three-term factorizations of Apéry elements, whereas for $c\le3p\le M$ they may still occur, with weight in $[3p,M]\subseteq[c,M]$. Their two-term faces indicate where to redistribute the count.
+
+There is a stronger test at depth four. Choose a downward closed set $I$ of factorizations, one for each Apéry element as in Definition~\ref{def:section}. On the indices $1,\ldots,d$ join $i,\ell$ when $\mathbf{e}_i+\mathbf{e}_{\ell}\in I$ and $p_i+p_{\ell}<c$. Count a loop as one neighbor. Repeatedly delete a vertex with at most one current neighbor, and denote the surviving set by $C$.
+
+\begin{theorem}\label{thm:four}
+Suppose $3m<c\le4m$. If for some section $I$ one has $4p_i\ge M$ for all $i\in C$, then $W\ge0$. This includes $C=\varnothing$. In particular, $4p\ge M$ suffices.
+\end{theorem}
+
+The same counting identity gives quantitative restrictions in the absence of a lower bound on $p$. The distinction between $W<0$ and $W\le0$ matters here. For example, the semigroups $\{0\}\cup[m,\infty)$ have $e=m$ and $W=0$.
+
+\begin{theorem}\label{thm:window}
+Suppose $4\le e<m$ and $W\le0$. Then
+\begin{equation}\label{eq:upper}
+    \mu:=\frac{|L|}{m}+\frac{m-1}{2m}<1000,
+    \qquad M<1000em.
+\end{equation}
+In addition,
+\begin{align}
+    m&>\binom{(3e+7)/4}{3}>\frac{9e^3}{128}
+       &&(18\le e\le20),\label{eq:smallcube}\\
+    m&>\frac{36}{343}e^3-\frac{e}{7}>\frac{e^3}{10}
+       &&(e\ge21).\label{eq:cube}
+\end{align}
+\end{theorem}
+
+\subsection{Relation to earlier work}
+
+Eliahou proved the depth bound $c\le3m$ \cite[Propositions~3.11, 3.13 and Corollary~6.5]{Eliahou} and the density criterion $m\le3e$ \cite{Graph}. At depth four his Corollary~7.2 in \cite{Eliahou} applies when every minimal generator below $c$ is strictly less than $m+(c-3m)/3$. Theorem~\ref{thm:four} instead imposes a lower bound on the surviving indices of a chosen section. Graphs of Apéry sums already occur in \cite[Definition~14]{Graph} and \cite[Section~2]{Spirito}.
+
+Spirito’s Theorem~5.2 and Proposition~5.3 in \cite{Spirito} assume $3p>c+m$ and impose further bounds on $m$ and $e$. His Proposition~5.5 keeps the strict inequality and assumes $e\ge10$ and $m\mid c$. Theorem~\ref{thm:second} removes these auxiliary hypotheses and reaches $3p=c$. Yu \cite[Theorem~1]{Yu} obtains $W\ge 2p/m-(e-2)(m-1)/2$ when $3\le e<m$ and $(m,e)\ne(4,3)$, with $p+3$ replacing $2p$ for that pair. This gives a different sufficient condition involving the second generator.
+
+Svoray \cite[Theorem~A]{Svoray} gives a finite reduction for $4\le e<m$, $W\le0$, and proves Wilf’s inequality when at most four minimal generators are below $c$. We use his directional count and develop the translation argument of his Lemma~2.7. We prove all the estimates needed here, independently of the finiteness assertion. For the same nonpositive range, \eqref{eq:upper} gives
+\begin{equation*}
+    \lambda=\frac{M}{m(e-1)}<\frac{1000e}{e-1}\le\frac{4000}{3}.
+\end{equation*}
+The explicit bound in \cite[Proposition~5.5]{Svoray} is $10^{10^{30}}$. This comparison is for the dimensionless ratio $\lambda$. Tanaka \cite[Theorems~1.2 and 1.4]{Tanaka} treats finiteness at fixed $e$ and gives the sufficient condition $M\ge m(e-2)(m-1)$ for $e\ge3$. Collier \cite[Theorems~1.1 and 1.2]{Collier} obtains $25m>8e^2+12e$ for a counterexample and also excludes $m\le4e$ with a finite check. We use neither that check nor a genus cutoff such as the one in \cite{DEF}.
+
+\subsection{Outline}
+
+We count along each coordinate of $I$ and subtract a total of $c$ distributed over the $m$ positions of $[c,M]$ (Section~\ref{sec:section}). The first distribution forces a dense graph of quadratic points if $W<0$ (Section~\ref{sec:graph}). The second puts the possible deficits near the start of the interval, so that adding the least retained generator takes us to a surplus or to a blocked extension (Section~\ref{sec:shift}). The multiplicity estimate comes from applying the same first count in every degree and using the positions jointly. For the conductor estimate we sum on the same coordinate lines before rounding and count translates with equal residues. These two arguments in Sections~\ref{sec:multiplicity} and~\ref{sec:conductor} give complementary constraints on the range left by Theorem~\ref{thm:second}.

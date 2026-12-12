@@ -1,0 +1,164 @@
+\section{A cubic lower bound for the multiplicity}\label{sec:multiplicity}
+
+In the proof of Lemma~\ref{deep:density}, the contribution of the $P=\binom{x+1}{2}$ edges to $B$ was at least $(d+2)P-3T$, while the $T$ cubic points had total deficit at most $T$.
+This forced $x>(3d-2)/4$ in a counterexample.
+We now count extensions from the lower shadow in each degree.
+The same threshold will appear for the cubic family itself, with no restriction on the conductor.
+
+\subsection{Blocked extensions by degree}
+
+Put $F_r=\{x\in I:|x|=r\}$, $A_r=|F_r|$ and $H_x=\lceil(c-j_x)/m\rceil-R_x$.
+By \eqref{eq:normal} we have $W=B-\sum_{x\in I}H_x$.
+For $x\in F_r$, \eqref{eq:round} gives
+\begin{equation}\label{mult:round}
+    H_x\le
+    \left\lceil\frac{c-j_x}{m}\right\rceil
+    -\left\lceil\frac{c-(r-1)j_x}{m}\right\rceil
+    \le\max\{r-2,0\}.
+\end{equation}
+Indeed, the difference of the arguments of the ceilings is $(r-2)j_x/m$, and $0\le j_x<m$.
+
+For $r\ge2$, let $B_r$ count the blocked extensions from $y\in\partial F_r$, giving each pair $(y,i)$ multiplicity $y_i+1$.
+Every $y\in\partial F_r$ has a successor whose weight exceeds $w(y)+m$, so $D_y\ge1$.
+The shadows for different $r$ are disjoint.
+At each $y$ the multiplicities $y_i+1$ sum to $d+r-1$, and the successful extensions into each $x\in F_r$ have total multiplicity $\sum_i x_i=r$.
+Thus, as in the proof of \cite[Lemma~7.2]{Svoray},
+\begin{equation}\label{mult:boundary}
+    B\ge\sum_{r\ge2}B_r,\qquad
+    B_r=(d+r-1)|\partial F_r|-rA_r.
+\end{equation}
+
+For each nonempty $F_r$ with $r\ge2$, write $A_r=\binom{r+a_r-1}{r}$ with $1\le a_r\le d$.
+For $0\le j\le r$, iterating Lemma~\ref{lem:shadow} gives at least $\binom{j+a_r-1}{j}$ distinct points $y\in F_j$ with $y\le x$ for some $x\in F_r$.
+For $j=r-1$ this bounds $|\partial F_r|$ from below.
+Summing over $j$ gives $\binom{r+a_r}{r}$ by Pascal's identity, and $I$ contains all $d$ unit vectors in degree one.
+Consequently
+\begin{equation}\label{mult:shadow}
+    B_r\ge\frac{r(d-a_r)}{r+a_r-1}A_r,\qquad
+    m\ge\binom{r+a_r}{r}+d-a_r.
+\end{equation}
+
+\subsection{Summation along truncated coordinate lines}
+
+The bound in \eqref{mult:round} grows with $r$, whereas the coefficient of $A_r$ in \eqref{mult:shadow} is at most $d$.
+For high degrees we sum along coordinate lines as in \cite[Lemma~2.6]{Svoray}, keeping the contribution at the first point of each truncated line.
+
+\begin{lemma}\label{mult:tail}
+    Let $s_x=|\{i:x_i>0\}|$.
+    For every integer $K\ge3$,
+    \[
+        \sum_{|x|\ge K}H_x
+        \le (K+1)A_K+\sum_{|x|>K}(s_x+1).
+    \]
+\end{lemma}
+
+\begin{proof}
+    Set $J_x=j_x/m$ and $\gamma=c/m$.
+    When $x_i>0$, subtracting the identities for $j_x$ and $j_{x-\mathbf{e}_i}$ gives
+    \[
+        J_x-J_{x-\mathbf{e}_i}
+        =\frac{p_i}{m}-\left\lceil\frac{p_i-j_x}{m}\right\rceil.
+    \]
+    Since $D_x+w(x)/m=\gamma+J_x$, it follows that
+    \[
+        H_x=\lceil\gamma-J_x\rceil-\gamma-J_x
+        +\sum_{i:x_i>0}x_i(J_x-J_{x-\mathbf{e}_i}).
+    \]
+    The term outside the sum is at most one.
+
+    Fix a line parallel to $\mathbf{e}_i$.
+    By downward closure, the points with $x_i>0$ and $|x|\ge K$, if any, have $x_i=u,\ldots,v$ for some $u\ge1$.
+    When $x_i=k$ on this line, abbreviate $J_x$ to $J_k$.
+    Since $0\le J_k<1$,
+    \[
+        \sum_{k=u}^{v}k(J_k-J_{k-1})
+        =vJ_v-\sum_{k=u}^{v-1}J_k-uJ_{u-1}
+        \le (v-u+1)+(u-1).
+    \]
+    Summing $v-u+1$ over the segments counts one unit for each positive coordinate of each point.
+    If $u>1$, the predecessor of the first point still has positive $i$th coordinate, so its degree is below $K$.
+    Thus the first point has degree $K$.
+    At any $x\in F_K$ the extra terms $u-1$ sum to at most $\sum_{i:x_i>0}(x_i-1)=K-s_x$, which proves the claim.
+\end{proof}
+
+
+\subsection{Counting the positions together}
+
+A cubic point can lose one unit, but the positions allowing this loss occupy at most half the conductor interval. To use this observation even in the presence of higher degrees, write
+\begin{equation*}
+    \eta_j=\left\lceil\frac{c-j}{m}\right\rceil
+            -\left\lceil\frac{c-2j}{m}\right\rceil,\qquad 0\le j<m.
+\end{equation*}
+Let $[z]_a$ denote the least nonnegative residue modulo $a$. With $g=\gcd(2,m)$ we have
+\begin{equation}\label{mult:position}
+    \eta_j\in\{0,1\},\qquad
+    \sum_{j=0}^{m-1}\eta_j=\frac{m+g-2}{2}-[-c]_g\le\frac{m}{2}.
+\end{equation}
+Indeed $m\lceil(c-aj)/m\rceil=c-aj+[aj-c]_m$. The residues for $a=1$ are a permutation of $0,\ldots,m-1$. For $a=2$ they are $[-c]_g+gi$, $0\le i<m/g$, each repeated $g$ times. Subtraction gives the formula.
+
+For $|x|=r$, \eqref{eq:round} gives $H_x\le\eta_{j_x}+\max\{r-3,0\}$. Since all the positions are distinct and $\eta_j\ge0$, it follows for $K\ge4$ that
+\begin{equation}\label{mult:average}
+    \sum_{x\in I}H_x\le\frac{m}{2}
+    +\sum_{4\le r<K}(r-3)A_r+\sum_{|x|\ge K}H_x.
+\end{equation}
+This counts the available positions only once across all degrees below $K$.
+
+\subsection{The critical degree}
+
+\begin{proof}[Proof of the multiplicity bound in Theorem~\ref{thm:window}]
+    Let $18\le e<m$. For $r\ge3$, the coefficient of $A_r$ in \eqref{mult:shadow} exceeds $r-2$ precisely when
+    \begin{equation*}
+        a_r<b_r:=\frac{rd}{2(r-1)}-\frac{r-2}{2}.
+    \end{equation*}
+    In particular $b_3=(3d-2)/4$. Set
+    \begin{equation*}
+        (u,K)=
+        \begin{cases}
+            (b_3,\lfloor d/2\rfloor) & 17\le d\le19,\\
+            ((6d-8)/7,\lceil d/2\rceil) & d\ge20.
+        \end{cases}
+    \end{equation*}
+    We prove $W>0$ whenever $m\le M_d:=\binom{u+3}{3}$. The two formulas for $M_d$ are precisely the first lower bounds in \eqref{eq:smallcube} and \eqref{eq:cube}. Their final comparisons follow by expansion.
+
+    We first check
+    \begin{equation}\label{mult:cutoff}
+        M_d<\binom{K+4}{4}<2^{K+1}.
+    \end{equation}
+    For $d=17,18,19$ the values of $M_d$ are $61427/128,560,83013/128$, while the middle values are $495,715,715$. For $d\ge20$ we have $M_d<\binom{d/2+4}{4}$. At $d=20$ this is $969<1001$. Thereafter the logarithmic derivative of $M_d$ is less than $3/(d-1/6)$, and that of the binomial coefficient is
+    \begin{equation*}
+        \sum_{i=1}^{4}\frac{1}{d+2i}\ge\frac{4}{d+5}>\frac{3}{d-1/6}.
+    \end{equation*}
+    For the last comparison in \eqref{mult:cutoff}, start at $K=8$ with $495<512$ and use the successive ratio $(K+5)/(K+1)<2$.
+
+    If $4\le r<K$, then
+    \begin{equation*}
+        r+b_r=\frac{d}{2}+\frac{d}{2(r-1)}+\frac{r+2}{2}\ge K+4.
+    \end{equation*}
+    For $r=4$ this is immediate, and for $r\ge5$ the last two terms sum to at least $9/2$. Symmetry and unimodality give
+    \begin{equation*}
+        \binom{r+b_r}{r}\ge\binom{K+4}{r}\ge\binom{K+4}{4}>m.
+    \end{equation*}
+    Thus by \eqref{mult:shadow} we have $a_r<b_r$ in every nonempty degree in this range.
+
+    For $r\ge K$, a nonempty $F_r$ must have $a_r<4$, since otherwise \eqref{mult:shadow} would give $m\ge\binom{r+4}{4}$. Hence
+    \begin{equation*}
+        \frac{B_r}{A_r}\ge\frac{r(d-a_r)}{r+a_r-1}
+        \ge\frac{K(d-4)}{K+3}\ge K+1+\epsilon,\qquad
+        \epsilon=\begin{cases}0&d<20,\\1/2&d\ge20.\end{cases}
+    \end{equation*}
+    The last step uses $K\ge8$ and $d-K\ge9$, both at least ten for $d\ge20$. All $2^{s_x}$ zero-one vectors supported on $\operatorname{supp}(x)$ belong to $I$, so $2^{s_x}\le m<2^{K+1}$. By Lemma~\ref{mult:tail},
+    \begin{equation}\label{mult:paid}
+        \sum_{r\ge K}B_r\ge\sum_{|x|\ge K}H_x+\epsilon\sum_{r\ge K}A_r.
+    \end{equation}
+
+    First suppose $F_3$ is empty. Downward closure excludes every higher degree and $m>e$ gives $A_2>0$. Now \eqref{mult:round}--\eqref{mult:shadow} give $W\ge B_2>0$ unless $a_2=d$. In that case $I$ consists of all points of degree at most two and $m=\binom{d+2}{2}$. All unordered sums of two elements of $\{0,p_1,\ldots,p_d\}$, allowing repetitions, are distinct modulo $m$. The nonzero ordered differences are then distinct as well, since $a-b=a'-b'\ne0$ modulo $m$ implies $a+b'=a'+b$ and hence $a=a'$, $b=b'$. This would require $d(d+1)\le m-1$, impossible for $d>1$.
+
+    Otherwise put $a=a_3$. By \eqref{mult:shadow} we have $a\le u$, and equality is impossible because $m\ge M_d+d-u>M_d$ would follow. If $a<b_3$, then $B_3>A_3$ and the pointwise bound \eqref{mult:round} below $K$, together with \eqref{mult:paid}, proves $W>0$.
+
+    It remains to consider $d\ge20$ and $b_3\le a<u$. Use \eqref{mult:average} instead. In degrees $4\le r<K$ the bound $B_r\ge(r-2)A_r$ leaves at least $A_r$ after subtracting $(r-3)A_r$. Above the cutoff, \eqref{mult:paid} leaves at least $A_r/2$ per degree in total. These amounts cover the corresponding shares of $m/2$. There are at most $(d+1)(d+2)/2$ points in degrees at most two. Thus
+    \begin{align*}
+        2W&\ge 2B_3-A_3-\frac{(d+1)(d+2)}{2}\\
+            &\ge\frac{a(a+1)(6d-7a-2)}{6}-\frac{(d+1)(d+2)}{2}.
+    \end{align*}
+    The first term on the last line decreases on $[b_3,u]$, since $6d-7a-2\le a+2$ and $(2a+1)(a+2)<7a(a+1)$. At $a=u$ it is $u(u+1)$. As $u\ge4d/5$ and $d\ge20$, this exceeds $(d+1)(d+2)/2$. Hence $W>0$ in the last case as well.
+\end{proof}

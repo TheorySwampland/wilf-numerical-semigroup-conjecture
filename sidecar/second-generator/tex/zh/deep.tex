@@ -1,0 +1,109 @@
+\subsection{\texorpdfstring{$c>4m$}{c > 4m} 时的图}\label{sub:deep}
+
+设 $c>4m$ 且 $3p\ge c$。此时 $C=[d]$，$a=1$，$s=u_a$，故 $3s\ge h$。
+记图的边数为 $P$，$I$ 中的三次点数为 $T$。
+记 $i$ 的邻居数为 $\delta_i$，环计一个邻居。
+当 $h>m$ 时令 $v=\#\{i\in[d]\mid u_i\ge h\}$，当 $h\le m$ 时令 $v=0$。
+
+\begin{lemma}\label{deep:density}
+若 $W<0$，则 $3p\le M$，$s<\min\{m,h\}$，且
+\begin{equation*}
+    (d+2)P<4T,\qquad
+    P>\frac{9d^{2}-4}{32},\qquad
+    P\ge d+\max\{v-1,0\}.
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+由 $4p\ge c+p>M$ 知 $I$ 中各点的次数至多为三。
+每个三次点的权重至少为 $c$，故深度为零。
+由 \eqref{eq:round} 知，次数至多为二的点在 \eqref{eq:normal} 中的差额均非负。
+对三次点 $x$ 有
+\begin{equation*}
+    R_x\ge\left\lceil\frac{c-2j_x}{m}\right\rceil
+    \ge\left\lceil\frac{c-j_x}{m}\right\rceil-1.
+\end{equation*}
+因此 $B<T$，且某个三次点的差额为负。
+特别地，$3p\le M$。
+每个坐标每出现一次，给 $R_x$ 的贡献至少为 $k$，在 $j_x<s$ 时至少为 $k+1$。
+故差额为负要求 $j_x\ge s$ 且 $\lceil(c-j_x)/m\rceil>3k$，即 $s\le j_x<\min\{m,h\}$。
+
+三次点的每个二次面 $y$ 均满足 $w(y)\le M-p$，故 $D_y\ge k$。
+从图中 $P$ 条边出发的延伸总重数为 $(d+2)P$。
+按重数计，每个三次点 $x$ 恰好对应 $\sum_i x_i=3$ 次成功的延伸。
+因此
+\begin{equation*}
+    k\bigl((d+2)P-3T\bigr)\le B<T.
+\end{equation*}
+由 $k\ge1$ 得 $(d+2)P<4T$。
+写 $P=x(x+1)/2$，其中 $x\ge0$，由 \eqref{eq:cubic} 得 $x>(3d-2)/4$，故 $P>(9d^{2}-4)/32$。
+
+每条边的端点 $i,\ell$ 满足 $u_i+u_{\ell}\le h+m-1$。
+因此计入 $v$ 的顶点之间没有边，也没有环。
+又由 $s<h$ 知 $a$ 不在其中，故
+\begin{equation*}
+    \frac{v(v+1)}{2}\le\frac{d(d+1)}{2}-P,\qquad v\le d-1.
+\end{equation*}
+当 $d\ge6$ 时，$(9d^{2}-4)/32\ge2d-2$ 已足够。
+当 $d=1,2,3,4,5$ 时，由整数性得 $P$ 的下界依次为 $1,2,3,5,7$。
+由缺边数的上界，在 $d=4$ 时得 $v\le2$，在 $d=5$ 时得 $v\le3$。
+唯一可能不满足结论的情形是 $d=3$，$P=3$，$v=2$。
+此时三条边为 $a$ 上的环以及 $a$ 到其余两个顶点的连边。
+每个三次点中 $a$ 至少出现两次，故 $T\le3$，与 $5P<4T$ 矛盾。
+\end{proof}
+
+\begin{lemma}\label{lem:low}
+设 $W<0$，$0\le f_j\le3$，且 $j\ge s$ 时 $f_j=0$。
+将 $x$ 的缺额记为 $\max\{0,3k+f_{j_x}-R_x\}$。
+若有缺额的零深度二次点含有满足 $i\ne a$ 且 $\delta_i\le1$ 的坐标，就把该点归给其中一个这样的坐标。
+当 $i\ne a$ 且 $\delta_i=0$ 时，还把 $\mathbf{e}_i$ 归给 $i$。
+对每个 $i$，仅用基点 $y$ 为图中边或 $y=\mathbf{e}_a$ 的受阻对 $(y,i)$，即可补齐归给 $i$ 的全部缺额。
+\end{lemma}
+
+\begin{proof}
+固定 $i\ne a$ 且 $\delta_i\le1$。
+有 $R_{\mathbf{e}_i}=3k+\lceil h/m\rceil$。
+由 \eqref{eq:round} 知，二次点 $x$ 满足 $R_x\ge3k$，在 $j_x<s<h$ 时还有 $R_x\ge3k+1$。
+因此上述各点至多缺二，且有缺额的二次点必有 $j_x<s$。
+
+归给 $i$ 的二次点至多有 $d-1$ 个。
+事实上，若 $\delta_i=1$，则 $i$ 的邻居给出一个正深度二次点。
+若 $\delta_i=0$，则 $\mathbf{e}_a+\mathbf{e}_i$ 和 $2\mathbf{e}_i$ 不可能都归给 $i$。
+因为若 $p+p_i\ge c$，则由 $3p\le M$ 得
+\begin{equation}\label{deep:square}
+    2p_i-c\ge c-2p\ge p-m+1>s,
+\end{equation}
+故 $2\mathbf{e}_i$ 即使在截面中也没有缺额。
+计入可能的单位点后，共有至多 $d-\delta_i$ 个点。
+
+若图中边 $y$ 沿方向 $i$ 成功延伸，则 $y$ 中出现的每个坐标都必须是 $i$ 的邻居。
+成功次数至多为 $\delta_i$，因为在 $\delta_i=1$ 时只有唯一邻居的平方可能成功延伸。
+因此从图中边沿方向 $i$ 出发的受阻对至少贡献 $k(P-\delta_i)$。
+当 $k\ge2$ 时，由引理~\ref{deep:density} 知此量至少为 $2(d-\delta_i)$。
+
+只剩下 $k=1$ 的情形，此时由 $c>4m$ 得 $h>m$。
+单位点至多缺一。
+设归给 $i$ 的二次点 $x=\mathbf{e}_i+\mathbf{e}_{\ell}$ 的缺额大于一。
+则 $j=j_x<s$，且由整数性得 $R_x=3k+1$。
+由 $D_x=0$ 和 $k=1$ 得
+\begin{equation*}
+    \left\lceil\frac{u_i-j}{m}\right\rceil+
+    \left\lceil\frac{u_{\ell}-j}{m}\right\rceil=2,\qquad
+    u_i+u_{\ell}=m+h+j.
+\end{equation*}
+两个上取整值均为正，故均为一。
+于是 $u_i,u_{\ell}\ge h$。
+这样的点中满足 $\ell\ne i$ 的至多有 $\max\{v-1,0\}$ 个。
+给归入的每个点预留一份，再给每个这样的异坐标二次点预留一份，总共至多需要
+\begin{equation*}
+    d-\delta_i+\max\{v-1,0\}\le P-\delta_i.
+\end{equation*}
+
+若 $2\mathbf{e}_i$ 还需第二份，则 $2p_i\ge c$ 且 $j_{2\mathbf{e}_i}<s$。
+令 $y=\mathbf{e}_a+\mathbf{e}_i$。
+若 $y\notin I$，则由 $3p\le M$ 得 $D_{\mathbf{e}_a}\ge2k$，可从受阻对 $(\mathbf{e}_a,i)$ 取一份。
+若 $y\in I$，则由 \eqref{deep:square} 必有 $p+p_i<c$，故 $k=1$ 时 $y$ 是图中边。
+因 $p+2p_i>M$，$(y,i)$ 受阻。
+其贡献为 $2D_y\ge2$，除了下界 $P-\delta_i$ 中已计的一份，还可再取一份。
+不同坐标所用的受阻对方向不同，因而互不重计。
+\end{proof}

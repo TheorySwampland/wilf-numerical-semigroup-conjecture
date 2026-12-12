@@ -1,0 +1,126 @@
+\subsection{第四层的删点}\label{sub:deletion}
+
+设 $k=1$ 且 $1\le h\le m$，于是 $c=3m+h$，图的边恰为 $I$ 中权重小于 $c$ 的二次点。
+每次删去一个在当前图中至多有一个邻居的顶点，直到无法再删，环计一个邻居。
+记保留的顶点集为 $C$。
+若某个诱导子图中每个顶点都有至少两个邻居，则删点过程中该子图始终完整保留，故 $C$ 与删除顺序无关。
+记 $I_C$ 为 $I$ 中支撑于 $C$ 的点集，$B_C$ 为受阻对 $(y,i)$ 在 $y\in I_C$ 且 $i\in C$ 时的贡献之和。
+
+\begin{lemma}\label{lem:deletion}
+若 $W<0$，则 $C$ 非空。
+取 $a\in C$ 使 $u_a$ 最小，令 $s=u_a$。
+则 $s<h$，且存在 $i_*\in C$ 满足 $h/2\le u_{i_*}<h$。
+此外，
+\begin{equation*}
+    B-B_C\ge 2|I\setminus I_C|.
+\end{equation*}
+因此，重新分配 \eqref{eq:identity} 中的 $c$ 时，只要每点缺额至多为二，$B_C$ 以外的受阻贡献就足以弥补 $I\setminus I_C$ 中的全部缺额。
+\end{lemma}
+
+\begin{proof}
+记 $Y$ 为 \eqref{eq:normal} 中给出负项的点集。
+当 $j_x<h$ 时从 $R_x$ 中扣去四，否则扣去三。
+当 $|x|\le1$ 时有 $R_x=4$，当 $|x|=2$ 时由 \eqref{eq:round} 知该点没有缺额。
+坐标 $i$ 每出现一次对 $R_x$ 至少贡献一，恰在 $u_i\le j_x$ 时贡献一。
+因此 $Y$ 中每点恰缺一，且 $Y$ 由下列条件刻画
+\begin{equation*}
+    |x|=3,\qquad D_x=0,\qquad j_x<h,\qquad
+    u_i\le j_x\quad (x_i>0).
+\end{equation*}
+按重数计，三项 $u_i$ 之和为 $h+j_x$。
+因此任一二次面 $y$ 上的两项 $u,v$ 满足 $u,v<h$ 且 $h\le u+v<2h\le m+h$。
+于是 $D_y=1$，$j_y=u+v-h<\min\{u,v\}$。
+故 $R_y=5$，每个不同的二次面各有一份盈余。
+
+固定删除顺序，将 $I\setminus I_C$ 中的点按其支撑中最早删除的坐标 $i$ 分组。
+由 $w(x)\le M<5m$ 知 $I$ 中每点的次数至多为四。
+三次点或四次点的任何二次子向量的权重都至多为 $M-(m+1)<c$，因而都是图中的边。
+若 $i$ 所在组中有次数为 $n\ge3$ 的点，则从该点去掉一次 $i$ 后，其余各项都必须是删除 $i$ 时它的邻居。
+此时 $i$ 必有唯一的邻居 $t$，该点只能是
+\begin{equation*}
+    \mathbf{e}_i+(n-1)\mathbf{e}_t,
+\end{equation*}
+其中允许 $t=i$。
+故每组至多有一个三次点和一个四次点。
+若组中有属于 $Y$ 的点，就取它的面 $\mathbf{e}_i+\mathbf{e}_t$。
+不同组所取的面中最早删除的坐标不同，故这些面互异。
+它们的盈余足以弥补 $Y\setminus I_C$ 的缺额。
+
+令 $g=|C|$，$b=d-g$。
+记 $P_C$ 为 $C$ 所诱导的边数，含环，$T_C$ 为 $I_C$ 中的三次点数。
+写 $Y_C=Y\cap I_C$，记 $A$ 为 $Y_C$ 的不同二次面数。
+这些面均属于 $I_C$，其盈余尚未动用。
+由 \eqref{eq:normal} 和对二次面的计数可得
+\begin{equation*}
+    0>W\ge B+A-|Y_C|,\qquad 3|Y_C|\le(g+2)A.
+\end{equation*}
+为证第二式，对 $Y_C$ 中每个三次点，分别删去三个坐标项之一，按重数计入所得的二次面。
+对固定的面 $y$，方向 $i$ 至多计入 $y_i+1$ 次，合计至多 $g+2$ 次。
+特别地，$Y_C$ 非空，$A>0$ 且 $g\ge2$。
+取 $Y_C$ 中任一点的任一二次面，其两项 $u,v$ 均小于 $h$，较大者至少为 $h/2$。
+这就证明了关于 $s$ 和 $i_*$ 的断言。
+由 $A\le P_C$ 和 $|Y_C|\le T_C$ 得
+\begin{equation}\label{del:upper}
+    B<\min\left\{\frac{g-1}{3}P_C,\frac{g-1}{g+2}T_C\right\}.
+\end{equation}
+
+对每个删去的顶点 $i$，记 $N_i$ 为该组的点数，$B_i$ 为以下两类受阻对的总贡献。
+第一类从 $C$ 上的 $P_C$ 条边沿方向 $i$ 延伸。
+若删除 $i$ 时它没有邻居，则所有延伸均受阻。
+若它有邻居 $t$，则由该组三次点的形式可知，只有 $2\mathbf{e}_t$ 可能延伸成功。
+每次受阻至少贡献一。
+
+第二类只在 $t$ 存在时使用，取 $y=\mathbf{e}_i+\mathbf{e}_t$，沿 $C\setminus\{t\}$ 中的每个方向延伸。
+这些延伸均受阻，否则删除 $i$ 时它还有另一个邻居。
+故总贡献至少为 $g-1$。
+若该组含四次点，则 $w(y)\le M-2(m+1)$，于是 $D_y\ge2$，总贡献至少为 $2(g-1)$。
+
+第一类的基点属于 $I_C$，不同删除顶点对应不同的延伸方向。
+第二类的基点不属于 $I_C$，不同删除顶点对应的基点中最早删除的坐标不同。
+因此 $B-B_C\ge\sum_{i\notin C}B_i$。
+每组有一个单位向量和至多 $d$ 个二次点。
+结合三次点和四次点的个数上界，得到
+\begin{equation*}
+    \begin{array}{lcc}
+        \toprule
+        & N_i\text{ 的上界} & B_i\text{ 的下界}\\
+        \midrule
+        \text{无邻居} & d+1 & P_C\\
+        \text{有邻居，无四次点} & d+2 & P_C+g-2\\
+        \text{有四次点} & d+3 & P_C-1+2(g-1)\\
+        \bottomrule
+    \end{array}
+\end{equation*}
+特别地，由 $g\ge2$ 得 $B-B_C\ge bP_C$。
+
+对 $C$ 上的每条边 $y$，各方向的延伸重数之和为 $\sum_{i\in C}(y_i+1)=g+2$。
+成功延伸的总重数恰为 $3T_C$，因为 $I_C$ 中每个三次点都按三个坐标项各计一次。
+受阻延伸的基点满足 $D_y\ge1$，故 $B_C\ge(g+2)P_C-3T_C$。
+将这些下界与 \eqref{del:upper} 合并可得
+\begin{equation}\label{del:density}
+    3b<g-1,\qquad (d+2)P_C<\frac{4g+5}{g+2}T_C.
+\end{equation}
+
+写 $P_C=\xi(\xi+1)/2$，其中 $\xi\ge0$。
+这 $T_C$ 个三次点的二次面都在 $P_C$ 条边中。
+由 \eqref{eq:cubic} 和 \eqref{del:density} 得
+\begin{equation}\label{del:root}
+    \xi+2>\frac{3(d+2)(g+2)}{4g+5}
+    \ge\frac{3(d+2)^2}{4d+5}
+    >\frac{3d}{4}+2.
+\end{equation}
+中间的不等式用了 $g\le d$，最后一个不等式两边之差为 $(d+8)/(4(4d+5))$。
+因此 $P_C>3d(3d+4)/32$。
+
+只需在 $b>0$ 时验证 $B_i\ge2N_i$。
+此时由 \eqref{del:density} 得 $g\ge5$ 且 $d\ge6$。
+当 $d\ge8$ 时，由整数性知 $P_C\ge2(d+3)$，因为
+\begin{equation*}
+    \frac{3d(3d+4)}{32}-\bigl(2(d+3)-1\bigr)
+    =\frac{(d-8)(9d+20)}{32}\ge0.
+\end{equation*}
+当 $d=6,7$ 时必有 $b=1$，$g=d-1$。
+由 \eqref{del:root} 的第一个不等式分别得 $\xi>118/25$ 和 $\xi>158/29$，故分别有 $P_C\ge14$ 和 $P_C\ge18$。
+代入表中三行可知，两种情形均有 $B_i\ge2N_i$。
+对所有删去的顶点求和即得引理。
+\end{proof}

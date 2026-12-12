@@ -1,0 +1,4 @@
+.aux/
+.check/
+.DS_Store
+__pycache__/

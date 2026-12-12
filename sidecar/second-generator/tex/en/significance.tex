@@ -1,0 +1,53 @@
+\section*{A test using the second generator and the conductor}
+
+A numerical semigroup $S$ is a set of nonnegative integers containing zero, closed under addition and missing only finitely many integers. Let $c$ be the least integer from which on every integer belongs to $S$, and let $e$ be the number of minimal generators. Wilf asked in 1978 whether at least one integer in $e$ below $c$ belongs to $S$, on average. Equivalently, with $L=S\cap[0,c)$, he asked whether $W=e|L|-c\ge0$. The case $S=\mathbb{N}$ gives $c=W=0$.
+
+Write $m<p$ for the smallest two members of the full minimal generating set when $S\ne\mathbb{N}$. The main result of the accompanying paper is
+\begin{equation*}
+    \boxed{\quad 3p\ge c\quad\Longrightarrow\quad e|L|\ge c.\quad}
+\end{equation*}
+It places no upper bound on the depth $\lceil c/m\rceil$, on $m$, or on $e$. In particular, the equality allowed in the hypothesis is $3p=c$. The conclusion asserts nonnegativity, with no claim that equality holds in Wilf’s inequality.
+
+\section*{What changes at the endpoint}
+
+Each residue class modulo $m$ has a least element in $S$. These $m$ representatives form the Apéry set, with largest element $M=c+m-1$. Their factorizations use only generators other than $m$. If $3p>M$, no representative can be a sum of three such generators. Spirito’s Theorem 5.2 and Propositions 5.3 and 5.5 use $3p>c+m$ together with further hypotheses. The range $c\le3p\le M$ is different. Three-term sums can now survive in the Apéry set, exactly in the interval where the residue classes reach the conductor.
+
+The equality case is not confined to small examples. Section 7 constructs semigroups with $3p=c$ for which the depth, the embedding dimension and $m/e$ all tend to infinity together. The same construction shows how the inequality can still be proved at depth four when $3p<c$.
+
+\section*{Which generators matter at depth four}
+
+For $3m<c\le4m$, the simpler sufficient condition becomes $4p\ge M$. There is also a local test. Choose one factorization per Apéry element so that all subfactorizations are chosen as well. Use the generators other than $m$ as vertices. Join two if their pair is chosen and their sum is below $c$. A loop counts as one neighbor. Repeatedly remove a vertex with at most one current neighbor. It suffices that every remaining generator $p_i$ satisfy $4p_i\ge M$. One such choice of factorizations suffices, and an empty remaining graph passes the test.
+
+For example, take $\langle24,28,43,44,47\rangle\cup[90,\infty)$. Here $M=113$ but $4p=112$. Removing $47$ leaves $28$ with only its loop, so it is removed next. The surviving generators $43,44$ both pass. All ten generators above $90$ are isolated and still count toward $e=15$. The example illustrates why the test deletes vertices repeatedly while the embedding dimension stays fixed.
+
+\newpage
+\section*{Why the proof works}
+
+Choose factorizations as above. For each representative $w$, write $w+mD=c+j$ with $0\le j<m$. The integer $D$ counts its class below $c$, and the positions $j$ are all distinct. Summing along each generator direction gives an exact expression for $W$. It has a nonnegative contribution from extensions missing in the chosen set, together with a sum over positions from which one must subtract $c$.
+
+The proof uses the freedom to distribute this subtraction twice. The first choice shows that a negative result would require many quadratic faces of cubic factorizations. The second moves the possible deficits to the start of the interval. Adding the smallest retained generator now reaches either a surplus or a missing extension. The paper counts the multiplicity of each extension, including squares. At depth four it maps the remaining cross-group pairs injectively to pairs within groups. When the least surviving generator satisfies $4p_i=M$, one last unit may be lost at position zero. Only one class has that position, and an unused extension supplies the unit.
+
+\section*{How the same count restricts a counterexample}
+
+Summing by degree and then along coordinate lines gives two further bounds. If $4\le e<m$ and $W\le0$, Theorem 1.3 proves
+\begin{equation*}
+    \frac{|L|}{m}+\frac{m-1}{2m}<1000,\qquad
+    \frac{M}{m(e-1)}<\frac{1000e}{e-1}\le\frac{4000}{3}.
+\end{equation*}
+For $18\le e\le20$ it also gives $m>\binom{(3e+7)/4}{3}$. For $e\ge21$ the bound is
+\begin{equation*}
+    m>\frac{36}{343}e^3-\frac{e}{7}>\frac{e^3}{10}.
+\end{equation*}
+The conductor estimate controls a ratio. The multiplicity estimate raises the order of growth from the quadratic obstruction $25m>8e^2+12e$ for a negative Wilf number in Collier’s Theorem 1.1 to a cubic obstruction in the stated dimensions, including $W=0$ when $e<m$.
+
+\section*{Relation to the conjecture}
+
+Eliahou’s depth theorem covers $c\le3m$. Svoray’s preprint gives a finite reduction and proves the inequality when at most four minimal generators lie below the conductor. Its Proposition 5.5 bounds the same ratio $M/[m(e-1)]$ by $10^{10^{30}}$. The present proof develops the count on a downward closed Apéry section and proves the required estimates without invoking global finiteness. A finite list of possible exceptions still needs to be ruled out. The range $3p<c$ beyond the local test remains open in this paper. The proofs are mathematical arguments with no claim of formal verification or of priority.
+
+\section*{Selected references}
+\begingroup\small
+S. Eliahou, \emph{J. Eur. Math. Soc.} \textbf{20} (2018), 2105--2129. \Doi{10.4171/JEMS/807}.\\
+D. Spirito, \emph{J. Algebra Appl.} \textbf{20} (2021), 2150197. \Doi{10.1142/S0219498821501978}.\\
+Y. Svoray, \Arxiv{2612.15621v1} (2026), Theorem A and Proposition 5.5.\\
+J. Collier, \Hexagon{2612.01104v1} (2026), Theorems 1.1 and 1.2.
+\par\endgroup

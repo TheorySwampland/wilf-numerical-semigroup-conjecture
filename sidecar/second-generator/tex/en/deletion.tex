@@ -1,0 +1,126 @@
+\subsection{Vertex deletion at depth four}\label{sub:deletion}
+
+Suppose that $k=1$ and $1\le h\le m$, so that $c=3m+h$ and the edges are precisely the quadratic points in $I$ of weight less than $c$.
+Delete vertices one at a time while some vertex has at most one neighbor in the current graph, counting a loop as one neighbor.
+Write $C$ for the set of surviving vertices.
+Any induced subgraph in which each vertex has at least two neighbors survives every deletion, so $C$ is independent of the order of deletion.
+Let $I_C$ consist of the points of $I$ supported on $C$, and let $B_C$ be the sum of the contributions of all blocked pairs $(y,i)$ with $y\in I_C$ and $i\in C$.
+
+\begin{lemma}\label{lem:deletion}
+If $W<0$, then $C$ is nonempty.
+Choose $a\in C$ minimizing $u_a$ and put $s=u_a$.
+Then $s<h$, and some $i_*\in C$ satisfies $h/2\le u_{i_*}<h$.
+Moreover,
+\begin{equation*}
+    B-B_C\ge 2|I\setminus I_C|.
+\end{equation*}
+Thus, in any redistribution of $c$ in \eqref{eq:identity} with a deficit of at most two per point, the contributions outside $B_C$ cover all deficits on $I\setminus I_C$.
+\end{lemma}
+
+\begin{proof}
+Let $Y$ be the set of points giving a negative summand in \eqref{eq:normal}.
+When $j_x<h$ we subtract four from $R_x$, and otherwise we subtract three.
+For $|x|\le1$ we have $R_x=4$, while for $|x|=2$ inequality \eqref{eq:round} rules out a deficit.
+Each occurrence of $i$ contributes at least one to $R_x$, with equality exactly when $u_i\le j_x$.
+Thus every point of $Y$ has deficit one, and $Y$ consists precisely of the points satisfying
+\begin{equation*}
+    |x|=3,\qquad D_x=0,\qquad j_x<h,\qquad
+    u_i\le j_x\quad (x_i>0).
+\end{equation*}
+The three values of $u_i$, counted with multiplicity, sum to $h+j_x$.
+On any quadratic face $y$, the two values $u,v$ therefore satisfy $u,v<h$ and $h\le u+v<2h\le m+h$.
+It follows that $D_y=1$ and $j_y=u+v-h<\min\{u,v\}$.
+Hence $R_y=5$, so each distinct such face contributes one unit of surplus.
+
+Fix a deletion order and group the points of $I\setminus I_C$ by the first coordinate $i$ of their support to be deleted.
+Since $w(x)\le M<5m$, every point of $I$ has degree at most four.
+Every quadratic subvector of a cubic or quartic point is an edge, since its weight is at most $M-(m+1)<c$.
+Consider a point in the group of $i$ of degree $n\ge3$. After removing one copy of $i$, all remaining entries must be neighbors of $i$ at the time of deletion.
+Thus $i$ has a unique neighbor $t$, and the point is
+\begin{equation*}
+    \mathbf{e}_i+(n-1)\mathbf{e}_t,
+\end{equation*}
+including the case $t=i$.
+Each group thus contains at most one cubic and at most one quartic point.
+For each point of $Y$ in this group take the face $\mathbf{e}_i+\mathbf{e}_t$.
+These faces are distinct across groups, since their first deleted coordinates are distinct.
+Their surpluses cover the deficits of $Y\setminus I_C$.
+
+Put $g=|C|$ and $b=d-g$.
+Let $P_C$ be the number of edges induced by $C$, including loops, and $T_C$ the number of cubic points in $I_C$.
+Put $Y_C=Y\cap I_C$ and let $A$ be the number of distinct quadratic faces of points in $Y_C$.
+All these faces belong to $I_C$, so their surpluses are still available.
+By \eqref{eq:normal},
+\begin{equation*}
+    0>W\ge B+A-|Y_C|,\qquad 3|Y_C|\le(g+2)A.
+\end{equation*}
+For the second inequality, delete each of the three occurrences in a point of $Y_C$ in turn and count the resulting faces with multiplicity.
+At a fixed face $y$, direction $i$ accounts for at most $y_i+1$ occurrences, giving at most $g+2$ in total.
+In particular $Y_C$ is nonempty, $A>0$ and $g\ge2$.
+On any face of a point in $Y_C$, both values $u,v$ are less than $h$ and the larger is at least $h/2$.
+This proves the assertions about $s$ and $i_*$.
+Using $A\le P_C$ and $|Y_C|\le T_C$ gives
+\begin{equation}\label{del:upper}
+    B<\min\left\{\frac{g-1}{3}P_C,\frac{g-1}{g+2}T_C\right\}.
+\end{equation}
+
+For a deleted vertex $i$, let $N_i$ be the size of its group and let $B_i$ be the total contribution of the following two families of blocked pairs.
+For the first family, take the graph on $C$ and extend its $P_C$ edges in direction $i$.
+If $i$ has no neighbor at its deletion, all these extensions are blocked.
+If it has a neighbor $t$, only $2\mathbf{e}_t$ can extend successfully, by the form of the cubic points in the group.
+Each blocked extension contributes at least one.
+
+In the second family, when $t$ exists, take $y=\mathbf{e}_i+\mathbf{e}_t$ and extend in every direction in $C\setminus\{t\}$.
+All these extensions are blocked, since a successful one would give $i$ another neighbor at its deletion.
+They contribute at least $g-1$ in total.
+If the group contains a quartic point, then $w(y)\le M-2(m+1)$, so $D_y\ge2$ and the contribution is at least $2(g-1)$.
+
+The first family has base points in $I_C$ and distinguishes deleted vertices by direction.
+The second has base points outside $I_C$ and distinguishes them by the first deleted coordinate of the base point.
+Thus $B-B_C\ge\sum_{i\notin C}B_i$.
+Each group contains one unit vector and at most $d$ quadratic points.
+Together with the bounds on cubic and quartic points this gives
+\begin{equation*}
+    \begin{array}{lcc}
+        \toprule
+        & \text{Upper bound on }N_i & \text{Lower bound on }B_i\\
+        \midrule
+        \text{No neighbor} & d+1 & P_C\\
+        \text{One neighbor, no quartic point} & d+2 & P_C+g-2\\
+        \text{A quartic point} & d+3 & P_C-1+2(g-1)\\
+        \bottomrule
+    \end{array}
+\end{equation*}
+Since $g\ge2$, the table gives $B-B_C\ge bP_C$.
+
+In the graph on $C$, each edge $y$ has total extension multiplicity $\sum_{i\in C}(y_i+1)=g+2$.
+Successful extensions have total multiplicity $3T_C$, since every cubic point of $I_C$ contributes once for each of its three occurrences.
+The blocked extensions have $D_y\ge1$, giving $B_C\ge(g+2)P_C-3T_C$.
+Combining these lower bounds with \eqref{del:upper} yields
+\begin{equation}\label{del:density}
+    3b<g-1,\qquad (d+2)P_C<\frac{4g+5}{g+2}T_C.
+\end{equation}
+
+Write $P_C=\xi(\xi+1)/2$ with $\xi\ge0$.
+The quadratic faces of the $T_C$ cubic points are among the $P_C$ edges.
+By \eqref{eq:cubic} and \eqref{del:density},
+\begin{equation}\label{del:root}
+    \xi+2>\frac{3(d+2)(g+2)}{4g+5}
+    \ge\frac{3(d+2)^2}{4d+5}
+    >\frac{3d}{4}+2.
+\end{equation}
+Here the middle inequality uses $g\le d$, and the difference in the last inequality is $(d+8)/(4(4d+5))$.
+It follows that $P_C>3d(3d+4)/32$.
+
+When $b>0$, it remains to show $B_i\ge2N_i$.
+In this case \eqref{del:density} gives $g\ge5$ and $d\ge6$.
+For $d\ge8$, integrality gives $P_C\ge2(d+3)$, since
+\begin{equation*}
+    \frac{3d(3d+4)}{32}-\bigl(2(d+3)-1\bigr)
+    =\frac{(d-8)(9d+20)}{32}\ge0.
+\end{equation*}
+For $d=6,7$, we necessarily have $b=1$ and $g=d-1$.
+The first inequality in \eqref{del:root} gives $\xi>118/25$ and $\xi>158/29$, respectively, hence $P_C\ge14$ and $P_C\ge18$, respectively.
+Substitution in the three rows of the table gives $B_i\ge2N_i$ in both cases.
+Summing over all deleted vertices proves the lemma.
+\end{proof}

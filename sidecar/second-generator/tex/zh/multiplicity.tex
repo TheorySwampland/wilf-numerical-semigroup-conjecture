@@ -1,0 +1,164 @@
+\section{重数的三次下界}\label{sec:multiplicity}
+
+在引理~\ref{deep:density} 的证明中，图中 $P=\binom{x+1}{2}$ 条边对 $B$ 的贡献至少为 $(d+2)P-3T$，而 $T$ 个三次点的总缺额至多为 $T$。
+由此推出反例必须满足 $x>(3d-2)/4$。
+现在对每个次数分别计算从下影子出发的延伸。
+在任意导子下，三次点集本身的参数也有同一个临界值。
+
+\subsection{按次数计算受阻贡献}
+
+记 $F_r=\{x\in I:|x|=r\}$，$A_r=|F_r|$，$H_x=\lceil(c-j_x)/m\rceil-R_x$。
+由 \eqref{eq:normal} 得 $W=B-\sum_{x\in I}H_x$。
+对 $x\in F_r$，由 \eqref{eq:round} 得
+\begin{equation}\label{mult:round}
+    H_x\le
+    \left\lceil\frac{c-j_x}{m}\right\rceil
+    -\left\lceil\frac{c-(r-1)j_x}{m}\right\rceil
+    \le\max\{r-2,0\}.
+\end{equation}
+这是因为两个上取整符号内的量之差为 $(r-2)j_x/m$，且 $0\le j_x<m$。
+
+对 $r\ge2$，记 $B_r$ 为从 $y\in\partial F_r$ 出发的受阻延伸总重数，其中每个受阻对 $(y,i)$ 的重数为 $y_i+1$。
+每个 $y\in\partial F_r$ 都有一个权重大于 $w(y)+m$ 的后继，故 $D_y\ge1$。
+不同 $r$ 对应的下影子互不相交。
+从每个 $y$ 出发的各方向重数 $y_i+1$ 之和为 $d+r-1$，到达每个 $x\in F_r$ 的成功延伸总重数为 $\sum_i x_i=r$。
+因此，与 \cite[引理~7.2]{Svoray} 证明中的计数相同，得到
+\begin{equation}\label{mult:boundary}
+    B\ge\sum_{r\ge2}B_r,\qquad
+    B_r=(d+r-1)|\partial F_r|-rA_r.
+\end{equation}
+
+对每个非空的 $F_r$，$r\ge2$，写 $A_r=\binom{r+a_r-1}{r}$，其中 $1\le a_r\le d$。
+对 $0\le j\le r$，反复应用引理~\ref{lem:shadow} 可知，至少有 $\binom{j+a_r-1}{j}$ 个不同的点 $y\in F_j$ 满足 $y\le x$，其中 $x\in F_r$ 可随点而异。
+取 $j=r-1$ 即得 $|\partial F_r|$ 的下界。
+由帕斯卡恒等式，对 $j$ 求和得 $\binom{r+a_r}{r}$，而 $I$ 在一次层包含全部 $d$ 个单位向量。
+因此
+\begin{equation}\label{mult:shadow}
+    B_r\ge\frac{r(d-a_r)}{r+a_r-1}A_r,\qquad
+    m\ge\binom{r+a_r}{r}+d-a_r.
+\end{equation}
+
+\subsection{截断坐标线上的求和}
+
+式 \eqref{mult:round} 的上界随 $r$ 增长，而 \eqref{mult:shadow} 中 $A_r$ 的系数至多为 $d$。
+对高次部分，我们沿用 \cite[引理~2.6]{Svoray} 的坐标线求和方法，保留每条截断坐标线在起点的贡献。
+
+\begin{lemma}\label{mult:tail}
+    记 $s_x=|\{i:x_i>0\}|$。
+    对每个整数 $K\ge3$，有
+    \[
+        \sum_{|x|\ge K}H_x
+        \le (K+1)A_K+\sum_{|x|>K}(s_x+1).
+    \]
+\end{lemma}
+
+\begin{proof}
+    令 $J_x=j_x/m$，$\gamma=c/m$。
+    当 $x_i>0$ 时，将 $j_x$ 与 $j_{x-\mathbf{e}_i}$ 的定义式相减，得到
+    \[
+        J_x-J_{x-\mathbf{e}_i}
+        =\frac{p_i}{m}-\left\lceil\frac{p_i-j_x}{m}\right\rceil.
+    \]
+    由于 $D_x+w(x)/m=\gamma+J_x$，有
+    \[
+        H_x=\lceil\gamma-J_x\rceil-\gamma-J_x
+        +\sum_{i:x_i>0}x_i(J_x-J_{x-\mathbf{e}_i}).
+    \]
+    求和号外的部分至多为一。
+
+    固定一条平行于 $\mathbf{e}_i$ 的直线。
+    由下闭性，若线上存在满足 $x_i>0$ 且 $|x|\ge K$ 的点，则这些点恰好对应 $x_i=u,\ldots,v$，其中 $u\ge1$。
+    在线上，当 $x_i=k$ 时，将 $J_x$ 简记为 $J_k$。
+    由于 $0\le J_k<1$，有
+    \[
+        \sum_{k=u}^{v}k(J_k-J_{k-1})
+        =vJ_v-\sum_{k=u}^{v-1}J_k-uJ_{u-1}
+        \le (v-u+1)+(u-1).
+    \]
+    对各段的点数 $v-u+1$ 求和，相当于对每个点的每个正坐标计一。
+    若 $u>1$，起点的前驱在第 $i$ 个坐标上仍为正，故前驱的次数小于 $K$。
+    因此起点的次数恰为 $K$。
+    对任意 $x\in F_K$，各方向的额外项 $u-1$ 合计至多为 $\sum_{i:x_i>0}(x_i-1)=K-s_x$，结论随之成立。
+\end{proof}
+
+
+\subsection{合计所有导子位置}
+
+三次点至多损失一份，但整个导子区间中允许这种损失的位置至多占一半。为了在存在高次点时也能利用这一事实，令
+\begin{equation*}
+    \eta_j=\left\lceil\frac{c-j}{m}\right\rceil
+            -\left\lceil\frac{c-2j}{m}\right\rceil,\qquad 0\le j<m.
+\end{equation*}
+以 $[z]_a$ 表示模 $a$ 的最小非负余数。取 $g=\gcd(2,m)$，则
+\begin{equation}\label{mult:position}
+    \eta_j\in\{0,1\},\qquad
+    \sum_{j=0}^{m-1}\eta_j=\frac{m+g-2}{2}-[-c]_g\le\frac{m}{2}.
+\end{equation}
+事实上 $m\lceil(c-aj)/m\rceil=c-aj+[aj-c]_m$。当 $a=1$ 时，余数为 $0,\ldots,m-1$ 的一个排列。当 $a=2$ 时，余数为 $[-c]_g+gi$，其中 $0\le i<m/g$，每个出现 $g$ 次。两式相减即得结论。
+
+对 $|x|=r$，由 \eqref{eq:round} 得 $H_x\le\eta_{j_x}+\max\{r-3,0\}$。由于所有位置互异且 $\eta_j\ge0$，对 $K\ge4$ 有
+\begin{equation}\label{mult:average}
+    \sum_{x\in I}H_x\le\frac{m}{2}
+    +\sum_{4\le r<K}(r-3)A_r+\sum_{|x|\ge K}H_x.
+\end{equation}
+这样合计次数小于 $K$ 的所有层时，每个位置只用一次。
+
+\subsection{临界次数}
+
+\begin{proof}[定理~\ref{thm:window} 中重数界的证明]
+    设 $18\le e<m$。当 $r\ge3$ 时，式 \eqref{mult:shadow} 中 $A_r$ 的系数大于 $r-2$ 当且仅当
+    \begin{equation*}
+        a_r<b_r:=\frac{rd}{2(r-1)}-\frac{r-2}{2}.
+    \end{equation*}
+    特别地 $b_3=(3d-2)/4$。令
+    \begin{equation*}
+        (u,K)=
+        \begin{cases}
+            (b_3,\lfloor d/2\rfloor) & 17\le d\le19,\\
+            ((6d-8)/7,\lceil d/2\rceil) & d\ge20.
+        \end{cases}
+    \end{equation*}
+    我们证明 $m\le M_d:=\binom{u+3}{3}$ 时 $W>0$。两种情形中 $M_d$ 分别为 \eqref{eq:smallcube} 和 \eqref{eq:cube} 中的第一个下界。展开即得各式的最后一个不等式。
+
+    先验证
+    \begin{equation}\label{mult:cutoff}
+        M_d<\binom{K+4}{4}<2^{K+1}.
+    \end{equation}
+    当 $d=17,18,19$ 时，$M_d$ 依次为 $61427/128,560,83013/128$，中间项依次为 $495,715,715$。当 $d\ge20$ 时有 $M_d<\binom{d/2+4}{4}$。在 $d=20$ 时这是 $969<1001$。此后 $M_d$ 的对数导数小于 $3/(d-1/6)$，而右端二项式系数的对数导数为
+    \begin{equation*}
+        \sum_{i=1}^{4}\frac{1}{d+2i}\ge\frac{4}{d+5}>\frac{3}{d-1/6}.
+    \end{equation*}
+    对 \eqref{mult:cutoff} 中最后一步，在 $K=8$ 时有 $495<512$，此后只须用相邻项的比 $(K+5)/(K+1)<2$。
+
+    若 $4\le r<K$，则
+    \begin{equation*}
+        r+b_r=\frac{d}{2}+\frac{d}{2(r-1)}+\frac{r+2}{2}\ge K+4.
+    \end{equation*}
+    当 $r=4$ 时直接可得，而 $r\ge5$ 时最后两项之和至少为 $9/2$。由对称性和单峰性，
+    \begin{equation*}
+        \binom{r+b_r}{r}\ge\binom{K+4}{r}\ge\binom{K+4}{4}>m.
+    \end{equation*}
+    故由 \eqref{mult:shadow} 知此范围内每个非空层都满足 $a_r<b_r$。
+
+    当 $r\ge K$ 时，非空的 $F_r$ 必有 $a_r<4$，否则由 \eqref{mult:shadow} 得 $m\ge\binom{r+4}{4}$。因此
+    \begin{equation*}
+        \frac{B_r}{A_r}\ge\frac{r(d-a_r)}{r+a_r-1}
+        \ge\frac{K(d-4)}{K+3}\ge K+1+\epsilon,\qquad
+        \epsilon=\begin{cases}0&d<20,\\1/2&d\ge20.\end{cases}
+    \end{equation*}
+    最后一步用到 $K\ge8$ 和 $d-K\ge9$，在 $d\ge20$ 时两者均至少为十。全部 $2^{s_x}$ 个支撑包含于 $\operatorname{supp}(x)$ 的零一向量都属于 $I$，故 $2^{s_x}\le m<2^{K+1}$。由引理~\ref{mult:tail} 得
+    \begin{equation}\label{mult:paid}
+        \sum_{r\ge K}B_r\ge\sum_{|x|\ge K}H_x+\epsilon\sum_{r\ge K}A_r.
+    \end{equation}
+
+    先设 $F_3$ 为空。下闭性排除了所有更高次点，且 $m>e$ 保证 $A_2>0$。由 \eqref{mult:round} 至 \eqref{mult:shadow} 得 $W\ge B_2>0$，除非 $a_2=d$。此时 $I$ 由所有次数至多为二的点组成，$m=\binom{d+2}{2}$。从 $\{0,p_1,\ldots,p_d\}$ 中无序取两个元素，允许重复，所得的和模 $m$ 两两不同。于是非零有序差也两两不同，因为模 $m$ 若有 $a-b=a'-b'\ne0$，则 $a+b'=a'+b$，故 $a=a'$ 且 $b=b'$。这要求 $d(d+1)\le m-1$，而 $d>1$ 时不可能成立。
+
+    否则令 $a=a_3$。由 \eqref{mult:shadow} 得 $a\le u$，且不能取等，因为取等将推出 $m\ge M_d+d-u>M_d$。若 $a<b_3$，则 $B_3>A_3$，此时对低于 $K$ 的次数用逐点界 \eqref{mult:round}，结合 \eqref{mult:paid} 即得 $W>0$。
+
+    只剩下 $d\ge20$ 且 $b_3\le a<u$ 的情形。此时改用 \eqref{mult:average}。当 $4\le r<K$ 时，由 $B_r\ge(r-2)A_r$ 知扣除 $(r-3)A_r$ 后至少剩下 $A_r$。高次部分由 \eqref{mult:paid} 知总余额至少为各层 $A_r/2$ 之和。这些余额足以抵消 $m/2$ 中相应的部分。次数至多为二的点至多有 $(d+1)(d+2)/2$ 个。于是
+    \begin{align*}
+        2W&\ge 2B_3-A_3-\frac{(d+1)(d+2)}{2}\\
+            &\ge\frac{a(a+1)(6d-7a-2)}{6}-\frac{(d+1)(d+2)}{2}.
+    \end{align*}
+    末行的第一项在 $[b_3,u]$ 上递减，因为 $6d-7a-2\le a+2$ 且 $(2a+1)(a+2)<7a(a+1)$。在 $a=u$ 处其值为 $u(u+1)$。由于 $u\ge4d/5$ 且 $d\ge20$，它大于 $(d+1)(d+2)/2$。所以最后一种情形也有 $W>0$。
+\end{proof}

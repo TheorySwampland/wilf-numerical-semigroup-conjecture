@@ -1,0 +1,62 @@
+\section{Examples and the remaining range}\label{sec:scope}
+
+\subsection{Two endpoints from one construction}
+
+Let $b\ge14$ and $K\ge1$ be integers. Use three digits in base $b$ and put
+\begin{align*}
+    m&=b^3,\qquad A=\{0\}\cup\{ib^j:1\le i<b,\ 0\le j\le2\},\\
+    t&=b^2+b+2,\qquad s=3t-1,\qquad P=Km+s,\qquad Q=P+t.
+\end{align*}
+Consider
+\begin{equation*}
+    S_K=\langle m,Q+A\rangle,\qquad S'_K=\langle m,P,Q+A\rangle.
+\end{equation*}
+Here $Q+A$ stands for all the translates $Q+a$ with $a\in A$. Both displayed generating sets are minimal. Indeed, the listed generators other than $m$ are less than $2P$ and have distinct nonzero residues modulo $m$. For the residue assertion, $0<s<s+t<m$, and neither $m-t$ nor $m-(s+t)$ has just one nonzero digit. It follows that the embedding dimensions are $3b-1$ and $3b$, respectively.
+
+Both conductors equal $3Q$. Each number in $3Q+[0,m-1]$ is a sum of three terms of $Q+A$, one for each digit, and we can then add copies of $m$. In particular the last position $M$ will have such a cubic factorization. To exclude $3Q-1=3P+s$ even in $S'_K$, note that $4P>3P+s$. Use $a\le3$ generators other than $m$, of which $l$ are from $Q+A$. The $l$ chosen digits would have to sum to
+\begin{equation*}
+    (4-a)s-lt\pmod m.
+\end{equation*}
+If $l=0$ this is impossible since $0<4s<m$. If $l=3$ the sum of the generators is already too large. For $l=1,2$ the possible residues are
+\begin{equation*}
+    8t-3,\quad 5t-2,\quad 4t-2,\quad 2t-1,\quad t-1.
+\end{equation*}
+All five have three nonzero digits for $b\ge14$. Two members of $A$ have a sum with at most two nonzero digits even after carrying and reducing modulo $m$.
+
+For $S_K$ we have $p=Q$ and $3p=c$. Taking $K=b$ makes the depth, $e$ and $m/e$ grow without bound together. For $S'_1$ we have $p=P$, $3m<c\le4m$ and
+\begin{equation*}
+    3P<c,\qquad 4P=c+m-1.
+\end{equation*}
+Moreover $2P,P+Q,2Q$ are uniquely factored Apéry elements below $c$. They are less than $3P$. A representation with at most one generator other than $m$ is excluded by residues. For a term of $Q+A$ it would require a digit in $\{s-t,s,s+t\}$, and for $P$ it would require a multiple of $m$ among $P,Q,2Q-P$. None is possible. With two generators other than $m$, their sum is at least $2P$ and $2Q-2P=2t<m$, so no further $m$ can occur. The only possible alternative to the stated pairs would use $P$ and $Q+t$ for $2Q$, but $t\notin A$. Hence the two vertices for $P,Q$ have loops and are adjacent in every section. Both survive deletion. This exhibits the endpoint of the local test itself.
+
+For these two choices, $S_b$ and $S'_1$, all minimal generators are below $c$. We have $m>4e$ and $25m>8e^2+12e$, while both $4p$ and $M$ are below $m(e-2)(m-1)$. The initial Apéry quotient test in \cite[Theorem~1.4]{CMM} also does not apply. Indeed, for $\rho=\lceil m/e\rceil\ge b^2/3$ and nondecreasing positive initial quotients $f_1,\ldots,f_{\rho-1}$, it requires an integer $y$ with
+\begin{equation*}
+    f_1(y-\rho+1)\ge\sum_{i=1}^{\rho-1}f_i+\rho-1,\qquad
+    m-e\ge\binom{y}{2}+1.
+\end{equation*}
+The first inequality gives $y\ge2\rho-1$, whence $\binom{y}{2}>b^3$. These comparisons concern the hypotheses of specific criteria. The examples also fall under the multiplicity estimate proved here.
+
+\subsection{Why successive deletion matters}
+
+Take $S=\langle24,28,43,44,47\rangle\cup[90,\infty)$, where intervals in a semigroup consist of integers. The elements below $90$ are
+\begin{equation*}
+    0,24,28,43,44,47,48,52,56,67,68,71,72,75,76,80,84,86,87,88.
+\end{equation*}
+In particular $c=90$. Testing the interval $[90,113]$ for sums of two positive elements gives ten further minimal generators
+\begin{equation*}
+    93,97,98,101,102,105,106,107,109,113.
+\end{equation*}
+There are no later ones since $n-24\ge c$ for $n\ge114$. Thus $e=15$ and $W=210$. The test on $p=28$ fails, since $4p=112<M=113$.
+
+Label the vertices by their generators. The quadratic Apéry elements below $c$ are
+\begin{equation*}
+    56=28+28,\quad 75=28+47,\quad
+    86=43+43,\quad 87=43+44,\quad 88=44+44.
+\end{equation*}
+These factorizations are unique, as one sees from the list of left elements. The other two pair sums below $c$ are $71$ and $72$, both in $24+S$. After the isolated vertices are removed, $47$ has only the neighbor $28$. Once $47$ is deleted, $28$ has only its loop. The surviving generators are $43$ and $44$, so Theorem~\ref{thm:four} applies. This small example illustrates the rule even though $m\le3e$ already suffices.
+
+\subsection{What remains}
+
+Any counterexample must have $c>3m$ and $3p<c$. At depth four, every section must retain some $i$ with $4p_i<M$. For $e=m$ the multiples of $m$ alone give $e|L|\ge m\lceil c/m\rceil\ge c$. Using \cite[Theorem~A(3)]{Svoray} as well, a counterexample must have at least five minimal generators below $c$, so the bounds of Theorem~\ref{thm:window} apply in their stated dimensions.
+
+When $3p<c$, cubic points can lie below the conductor. Beyond the local bound, the extra interval in \eqref{eq:band} may itself have deficits, and the single exceptional position in \eqref{eq:exceptions} need no longer be unique. The bounds on $m$ and $M$ do not resolve these deficits. We obtain neither a proof for all numerical semigroups nor a classification of equality in Wilf’s inequality.

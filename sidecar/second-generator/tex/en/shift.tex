@@ -1,0 +1,107 @@
+\section{Redistribution along the least retained generator}\label{sec:shift}
+
+We now prove Theorems~\ref{thm:second} and~\ref{thm:four} together. Keep the contradictory assumption $W<0$ and the two cases of Section~\ref{sec:graph}. In both cases $C\ne\varnothing$ and $0<s<\min\{m,h\}$. Set
+\begin{equation*}
+    r=h-3s.
+\end{equation*}
+For $c>4m$ we have $r\le0$. At depth four, $4p_a\ge M$ is equivalent to $r\le s+1$. Only in this latter case can $r$ be positive.
+
+\subsection{Moving the required total}
+
+Index the $h$ units remaining after subtracting $3k$ at every position by $0,\ldots,h-1$. Move a unit to the left by $s$ as long as its index is at least $s$, taking at most two steps. Thus the number arriving at position $j$ is
+\begin{equation}\label{eq:target}
+    f_j=\mathbf{1}_{j<s}+\mathbf{1}_{j<\min\{s,h-s\}}+\mathbf{1}_{j+2s<h}
+    \qquad(0\le j<m).
+\end{equation}
+Indeed $h-2s\le s$ if $r\le0$, and $h\le m$ otherwise. Therefore no unit ends outside the displayed range. We have $\sum_j f_j=h$ and
+\begin{equation}\label{eq:second}
+    W=B+\sum_{x\in I}\Delta_x,\qquad
+    \Delta_x=R_x-3k-f_{j_x}.
+\end{equation}
+We use the numerical conclusions of Section~\ref{sec:graph} and start afresh with \eqref{eq:second}. No surplus or blocked contribution has yet been spent.
+
+For $j<s$, the conditions $f_j\ge2$ and $f_j=3$ are equivalent to $j+s<h$ and $j+2s<h$, respectively. For $j\ge s$ only the third term in \eqref{eq:target} can be positive. This happens just on $[s,s+r)$ when $r>0$. Every integer in that interval satisfies
+\begin{equation}\label{eq:band}
+    2j\le2(s+r-1)\le h-1.
+\end{equation}
+At these positions $k=1$ and $R_x\ge4$ by \eqref{eq:round} for degrees at most three and by counting occurrences for higher degrees. At every position $R_x\ge3k$, by \eqref{eq:round} up to degree two and by $p_i>km$ thereafter. Thus no negative $\Delta_x$ occurs for $j_x\ge s$.
+
+At depth four, even outside $I_C$, a deficit is at most two. Indeed, $f_j=3$ implies $2j<h$, so again $R_x\ge4$. Apply Lemma~\ref{lem:deletion} to cover all deficits outside $I_C$. For $c>4m$, apply Lemma~\ref{lem:low} to the points assigned there. From here on we use only points supported on $C$ and directions in $C$.
+
+At any remaining deficient point, $j=j_x<s$ and every occurrence in $R_x$ contributes at least $k+1$. Thus $|x|\le2$, a quadratic point must have $D_x\le k$, and by \eqref{eq:round} each deficit is at most two. Our goal is to bound the total deficit by the available part of $B$ and the positive differences in \eqref{eq:second}.
+
+\subsection{Quadratic points of depth less than \texorpdfstring{$k$}{k}}
+
+Let $x=\mathbf{e}_i+\mathbf{e}_{\ell}$ be a remaining deficient point of depth zero. Both indices have at least two neighbors in the graph on $C$. To see this in the case $c>4m$, recall Lemma~\ref{lem:low} and observe that if $x$ contains $a$, then the other index has no neighbor, since $p_a+p_{\ell}\ge c$ and $p_a$ is least. Also $2p_a<c$ by $3p_a\le M$ in this case. At depth four every retained index has at least two neighbors, again excluding a pair containing $a$.
+
+For each \emph{distinct} index $i$ in the support of $x$, write $x-\mathbf{e}_i=\mathbf{e}_{\ell}$. From every edge $y$ of the retained graph containing $i$, take $(y_{\ell}+1)/2$ from the pair $(y,\ell)$. This pair is blocked, since $w(y)+p_{\ell}\ge c+p_a>M$. A mixed pair of indices receives at least four half units. A square receives at least one unit from each of at least two neighbors. A fixed $(y,\ell)$ receives at most one request for each distinct index in the support of $y$, since that index and $\ell$ determine $x$. Thus the total taken is at most $y_{\ell}+1\le(y_{\ell}+1)D_y$. All these directions differ from $a$ and have at least two neighbors.
+
+For $0<D_x<k$, every extension is blocked because $M-w(x)<km$. The pairs based at $x$ contribute $(d+2)D_x\ge2$ in total. This case occurs only for $c>4m$ and the base is not an edge.
+
+\subsection{Quadratic points of depth \texorpdfstring{$k$}{k}}
+
+A deficient point $x$ of this kind has $f_j=3$ and lacks exactly one unit. Its two offsets $u,u'$ satisfy
+\begin{equation}\label{eq:sum}
+    u+u'=h+j>2(j+s).
+\end{equation}
+Use $(x,a)$ if blocked. Otherwise $z=x+\mathbf{e}_a$ has weight $c+j+s$, depth zero and position $j+s<m$. At least one of $u,u'$ exceeds $j+s$, so $R_z\ge3k+1$. This suffices unless $j<r$ and, after interchanging the two offsets if necessary, $u\le j+s$. Indeed $f_{j+s}=\mathbf{1}_{j<r}$, and if both offsets exceed $j+s$ the surplus is at least one even then.
+
+The remaining case requires $r>0$, hence $k=1$. Write $t=\min\{r,s\}$. By \eqref{eq:sum},
+\begin{equation*}
+    u=s+\alpha,\qquad u'=h-s+\beta,\qquad
+    \alpha,\beta\ge0,\qquad \alpha+\beta=j<t.
+\end{equation*}
+List in any order the two disjoint sets of indices in $C$
+\begin{equation*}
+    U=\{i:s\le u_i<s+t\},\qquad H=\{i:h-s\le u_i<h-s+t\}.
+\end{equation*}
+Each outstanding point uses one index from each set. Assign its pair $(U_i,H_{\ell})$ to
+\begin{equation}\label{eq:pair}
+    \begin{cases}
+        \{U_i,U_{\ell}\} & i>\ell,\\
+        \{H_i,H_{\ell}\} & i\le\ell.
+    \end{cases}
+\end{equation}
+The braces denote unordered pairs with repetition. The indices on the right exist by the indicated order. This map is injective, since ordering the two subscripts in the prescribed way recovers the source. It never uses a square in $U$.
+
+Each assigned pair supplies a unit. If its quadratic point is absent, take a blocked extension of one of its unit vectors in the other direction. Both offsets are below $h$, so the base has depth three. If present, a pair in $U$ has sum of offsets between $2s+1$ and $2s+2t-2\le h-2$, since the offsets are distinct integers. It has depth two and position at least $2s+1\ge s+r$. In $H$ the sum minus $h$ lies in $[s+r,h-2]$, so the point has depth one and position in that interval. In both cases $f=0$ and $R\ge4$, in the first by depth and in the second by \eqref{eq:round}.
+
+\subsection{Unit vectors and the origin}
+
+Write $q=\lceil h/m\rceil$. For a deficient $x$ of degree at most one the deficit is $\rho=f_j-q>0$, so $q\le2$ and $\rho\le2$. Try $\rho$ steps along $a$. We first check the contributions of these steps and then the two possible exceptions at depth four.
+
+If $x=\mathbf{e}_i$, then $D_x\ge2k$, and if $x+\mathbf{e}_a\in I$ its depth is at least $k$. Indeed a neighbor gives $p_i+p_a\le M-km$ by minimality of $p_a$ in $C$. In the deep case the only remaining index that could be isolated is $a$, for which $3p_a\le M$ gives the same conclusion. Thus a blocked first step supplies at least two units. A blocked second step also supplies at least two, since the base then contains $a$. The same bounds apply at the origin, whose first step always succeeds.
+
+For $z=\mathbf{e}_i+l\mathbf{e}_a\in I$, combining $D_z$ with the contribution from the original occurrence of $i$ gives the exact formula
+\begin{equation}\label{eq:unit}
+    R_z-3k=\left\lceil\frac{h-ls}{m}\right\rceil
+           +l\,\mathbf{1}_{j_z<s}.
+\end{equation}
+This follows from $w(z)+mD_z=c+j_z$ and $s<m$, including $i=a$.
+
+If the first step from a unit vector wraps around, then $j+s\ge m$. Since $j+s<h$, we have $q=2$, $f_j=3$, $\rho=1$ and $j+2s<h\le2m$. The intermediate position $j+s-m$ is below $s$, but $h-s>m$, so \eqref{eq:unit} with $l=1$ gives $R_z-3k\ge3$. The intermediate point has no deficit. Take one more step. If successful its position is $j+2s-m\in[s,m)$, with $f=0$ since $r\le0$. Equation~\eqref{eq:unit} now supplies one unit. A blocked step suffices as well.
+
+At the origin $j=qm-h$ and the first step cannot wrap around. For $q=1$ this follows from $s<h$. For $q=2$ the condition $j+2s<h$ gives $h>m+s$. In all cases without a first wrap, a second step is needed only if $q=1$ and $j+2s<h\le m$. Consequently the successful steps under consideration have positions $j+ls\in[s,m)$ for $1\le l\le\rho$. They have $R\ge3k+1$, by \eqref{eq:unit} for unit vectors. From the origin the first step has $R=3k+q$, and if a second is needed, \eqref{eq:round} with $j+2s<h$ gives the claim.
+
+Each such step supplies a unit except for the following possible deductions
+\begin{equation}\label{eq:exceptions}
+    f_{j+s}=\mathbf{1}_{j<r},\qquad
+    f_{j+2s}=\mathbf{1}_{\{h=4s+1,\ j=0\}},
+\end{equation}
+whenever the corresponding steps are taken without wrapping. Both require $r>0$. We are therefore at depth four, with $q=1$, and $j<r$ implies $\rho=2$.
+
+\subsection{The two exceptions}
+
+For the first loss in \eqref{eq:exceptions}, assume both steps succeeded, since otherwise the blocked contribution suffices. At the origin take a third step in direction $a$. If successful, $3\mathbf{e}_a$ has depth one and position $j+3s=m-r\ge3s\ge s+r$. Hence $f=0$ and $R\ge4$. If blocked, take one unit from $(2\mathbf{e}_a,a)$.
+
+For $x=\mathbf{e}_i$, take $i_*$ from Lemma~\ref{lem:deletion} and put $v=u_{i_*}$. Then $s+r\le\lceil h/2\rceil\le v<h$. Here $D_x=2$ because depth three would give $j=m+u_i-h\ge s$. Thus $u_i=h+j$. If $j+v<m$, take a blocked contribution at $(x,i_*)$ or the surplus at its successor. Indeed the successor has depth one and position $j+v\ge s+r$, where $f=0$ and $u_i>j+v$. If $j+v\ge m$, then $2p_i>p_i+p_{i_*}\ge c$. With $y=\mathbf{e}_i+\mathbf{e}_a$, the blocked pair $(y,i)$ contributes two since $D_y=1$ and $i\ne a$. Only $2\mathbf{e}_i$ could have drawn on this pair in the half-unit allocation, as $y$ itself has positive depth. At least one unit remains.
+
+The second loss in \eqref{eq:exceptions} occurs at most once in the entire section because $j=0$ occurs only once. Here $4p_a=M$. If $3\mathbf{e}_a\in I$, then its depth is one and $(3\mathbf{e}_a,i_*)$ is blocked since $p_{i_*}>p_a$. This supplies the last unit. Otherwise the first blocked pair on the pure $a$-axis is $(\mathbf{e}_a,a)$ or $(2\mathbf{e}_a,a)$. Its contribution is six in either case, of which at most two units have gone to the origin.
+
+\subsection{Disjointness and conclusion}
+
+Every path along $a$ starts at a deficient point. Its successful successors have position at least $s$ except for the intermediate point of a wrap, already proved nondeficient. Two paths on one coordinate line cannot intersect, since the later starting point would then be a successor of the earlier one. In particular no surplus or final blocked pair is used twice. Any quadratic base used for these steps has depth at least $k$. The earlier allocations from edges were in directions other than $a$.
+
+The extra quadratic points in \eqref{eq:pair} have both offsets below $h$ and exclude $2\mathbf{e}_a$. The extra quadratics in direction $i_*$ have exactly one offset at least $h$ and do not contain $a$. A quadratic reached from a deficient unit vector along $a$ in this case contains $a$ and an offset at least $h$. The corresponding blocked extensions of unit vectors are distinguished in the same way. The only overlap with the half-unit rule was accounted for at $(y,i)$ above. The last blocked pair with a cubic base, when needed, has not been used elsewhere.
+
+Thus \eqref{eq:second} gives $W\ge0$, a contradiction. This proves Theorem~\ref{thm:four}. At depth four, $3p\ge c$ implies $3s\ge h$ on every nonempty retained set. With the case $c>4m$ and the shallow case in Section~\ref{sec:section}, this proves Theorem~\ref{thm:second}.
