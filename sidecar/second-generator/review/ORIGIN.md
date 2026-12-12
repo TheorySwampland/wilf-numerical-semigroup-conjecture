@@ -46,14 +46,18 @@ export SOURCE_DATE_EPOCH=1797033600 TZ=UTC
 
 按需替换最后一个入口文件。四份编译后运行 `uv run --no-project python -B check.py --build`。本次检查四份最终日志无警告、缺字、溢出或未解析引用。两版 59 个标签的编译编号逐项相同，按段比较行内公式多重集，逐一比对陈列公式和引用标记。另在无本机定理包的独立副本上以 `-norc -cd -xelatex` 重建中文论文，20 页及 59 个标签编号均一致。未逐页目检长稿。
 
-独立审阅目录由 Git 树导出，不带上级仓库、版本记录、缓存、日志或本目录。在本材料根目录向一个不存在的本地子目录导出，可用以下命令。
+独立审阅目录由 Git 树导出，不带上级仓库、版本记录、缓存、日志或本目录。稿件提交为 `6cc1a016c0c6d01688e36e393126843dac5f73b5`。已验证独立副本共 38 个文件。若要从本材料根目录再导出一个新的本地副本，可运行以下命令。
 
 ```sh
 set -e
 mkdir -p .check
-mkdir .check/standalone
-git archive --format=tar HEAD:sidecar/second-generator | tar -xf - -C .check/standalone
-(cd .check/standalone && uv run --no-project python -B check.py)
+copy_dir=$(mktemp -d .check/standalone.XXXXXXXX)
+revision=$(git -C ../.. log -1 --format=%H -- sidecar/second-generator)
+git -C ../.. archive --format=tar "$revision":sidecar/second-generator | tar -xf - -C "$copy_dir"
+test -f "$copy_dir/README.md"
+test ! -e "$copy_dir/review"
+(cd "$copy_dir" && uv run --no-project python -B check.py)
+printf '%s\n' "$copy_dir/README.md"
 ```
 
 新副本以 `README.md` 为入口。此命令只产生本地目录，无须发布仓库或上传材料。
