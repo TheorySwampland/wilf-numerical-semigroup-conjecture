@@ -1,5 +1,7 @@
 # Wilf 原题与输入
 
+本轮推导、证据状态和精确缺口见[研究与交接](../README.md)。
+
 ## 题目
 
 [研究登记](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/wilf/status.toml) 的量词及端点已写入[入口](../ENTRY.md)。登记所引 [arXiv:2310.07742v1](https://arxiv.org/abs/2310.07742v1) 是 genus 至多 100 的计算验证。登记的本地状态为 Partial。
