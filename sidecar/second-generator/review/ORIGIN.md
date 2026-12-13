@@ -39,9 +39,8 @@
 从本材料根目录读 [README](../README.md) 和 [结论对照](../MAP.md)。以 `git log -1 -- sidecar/second-generator` 在仓根定位本稿提交，勿用可能已移动的全仓最近提交作证据。若后续有更强结论，先核准其独立证明与依赖，再同步两种语言和说明。本机重排单份时，从本材料根目录用下列前缀，不重复获取锁。
 
 ```sh
-root=$(cd ../../../.. && pwd -P)
 export SOURCE_DATE_EPOCH=1797033600 TZ=UTC
-/usr/bin/lockf -k "$root/research-task/.state/lock/tex.lock" /usr/bin/nice -n 12 latexmk -halt-on-error -interaction=nonstopmode -file-line-error tex/paper-zh.tex
+/usr/bin/nice -n 12 latexmk -halt-on-error -interaction=nonstopmode -file-line-error tex/paper-zh.tex
 ```
 
 按需替换最后一个入口文件。四份编译后运行 `uv run --no-project python -B check.py --build`。本次检查四份最终日志无警告、缺字、溢出或未解析引用。两版 59 个标签的编译编号逐项相同，按段比较行内公式多重集，逐一比对陈列公式和引用标记。另在无本机定理包的独立副本上以 `-norc -cd -xelatex` 重建中文论文，20 页及 59 个标签编号均一致。未逐页目检长稿。
