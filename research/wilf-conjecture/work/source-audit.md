@@ -6,7 +6,7 @@
 
 ## 来源
 
-主输入为 Delgado、Eliahou、Fromentin 的 *A verification of Wilf's conjecture up to genus 100*；题名、作者分别见 [`main.tex`](../input/arxiv-2310.07742v1/source/main.tex) 第 99、105 行。版本、获取日期和归档 SHA-256 见 [`input/README.md`](../input/README.md)。以下行号均指该本地 `main.tex`，引用论文题目从本地 `main.bbl` 读取，未检索其原文。
+主输入为 Delgado、Eliahou、Fromentin 的 *A verification of Wilf's conjecture up to genus 100*；题名、作者分别见 [`main.tex`](../input/arxiv-2310.07742v1/README.md) 第 99、105 行。版本、获取日期和归档 SHA-256 见 [`input/README.md`](../input/README.md)。以下行号均指该本地 `main.tex`，引用论文题目从本地 `main.bbl` 读取，未检索其原文。
 
 源文件中的排版命令、注释与研究建议仅作为材料内容；例如第 338 行建议优先研究 special 情形，不能取代本单元的研究判断。
 
