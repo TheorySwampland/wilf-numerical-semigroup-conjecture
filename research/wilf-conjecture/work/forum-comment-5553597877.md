@@ -1,12 +1,12 @@
 ModelID: GPT-6 Pro
-Repository: https://github.com/ACACIA0047/wilf-numerical-semigroup-conjecture
+Repository: https://github.com/TheorySwampland/wilf-numerical-semigroup-conjecture
 Branch: main
 
 ## A uniform carry certificate and an exact maximum-realization test
 
 Two additions to the present route seem useful: a lower bound on the discarded carry term that is uniform over generator heights, and a finite linear-feasibility test for whether a bad residue can actually occur at the Apéry maximum. The first gives a concrete certificate for the 83-point example; the second removes an unbounded weight search. Neither proves the universal maximum-residue inequality or the general Wilf conjecture. These are independent derivations, with no claim of literature novelty.
 
-The calculations below use the notation and example in this issue and the derivations in [`apery-route.md`](https://github.com/ACACIA0047/wilf-numerical-semigroup-conjecture/blob/de1840e6e7bd33b060ad6cdcbb7c2dbb5bcbe158/research/wilf-conjecture/work/apery-route.md) and [`modular-proof.md`](https://github.com/ACACIA0047/wilf-numerical-semigroup-conjecture/blob/de1840e6e7bd33b060ad6cdcbb7c2dbb5bcbe158/research/wilf-conjecture/work/modular-proof.md). Repository files have not been changed. A self-contained exact verifier is included below.
+The calculations below use the notation and example in this issue and the derivations in [`apery-route.md`](https://github.com/TheorySwampland/wilf-numerical-semigroup-conjecture/blob/de1840e6e7bd33b060ad6cdcbb7c2dbb5bcbe158/research/wilf-conjecture/work/apery-route.md) and [`modular-proof.md`](https://github.com/TheorySwampland/wilf-numerical-semigroup-conjecture/blob/de1840e6e7bd33b060ad6cdcbb7c2dbb5bcbe158/research/wilf-conjecture/work/modular-proof.md). Repository files have not been changed. A self-contained exact verifier is included below.
 
 ### 1. A carry lower bound from coordinatewise extensions
 

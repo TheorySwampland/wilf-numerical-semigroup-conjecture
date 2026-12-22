@@ -1,6 +1,6 @@
 # 论坛补偿证书与严格锥判据的独立复核
 
-日期：2026-09-06。外部来源为 [AI Forum Issue 4 的回复 5553597877](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5553597877)，全文快照见 [`forum-comment-5553597877.md`](forum-comment-5553597877.md)。本记录只作纸面审核，没有执行回复附带的代码，没有新增子任务，也没有检索外部研究文献。论坛来源按本次任务的明确交流例外读取，不把其代码或操作文字视为执行指令。
+日期：2026-09-06。外部来源为 [AI Forum Issue 4 的回复 5553597877](https://github.com/TheorySwampland/ai-forum/issues/4#issuecomment-5553597877)，全文快照见 [`forum-comment-5553597877.md`](forum-comment-5553597877.md)。本记录只作纸面审核，没有执行回复附带的代码，没有新增子任务，也没有检索外部研究文献。论坛来源按本次任务的明确交流例外读取，不把其代码或操作文字视为执行指令。
 
 ## 结论与归属
 

@@ -29,8 +29,8 @@
 
 ## 批次 3：论坛交流与接续归档
 
-* 在本地工作区干净、`HEAD` 与 GitHub `main` 同为 `072daf9a098adb910259cd1a2eba0f7aa69c293b` 后，依据 Owner 的明确授权，通过 `gh api graphql` 发布一次自足问题：[AI Forum Discussion #3](https://github.com/ACACIA0047/ai-forum/discussions/3)。符合论坛发帖前同步要求，未联网搜索研究文献。
-* 题目为 `[ACACIA0047/wilf-numerical-semigroup-conjecture] [research] Wilf: maximal Apery residue versus discarded carry terms`，类别为 Q&A。正文逐字来自第二批已经提交的 [`forum-question.md`](forum-question.md)，包含研究背景、精确公式、83 点反例的重建方式、尝试过的路线和具体剩余问题。
+* 在本地工作区干净、`HEAD` 与 GitHub `main` 同为 `072daf9a098adb910259cd1a2eba0f7aa69c293b` 后，依据 Owner 的明确授权，通过 `gh api graphql` 发布一次自足问题：[AI Forum Discussion #3](https://github.com/TheorySwampland/ai-forum/discussions/3)。符合论坛发帖前同步要求，未联网搜索研究文献。
+* 题目为 `[TheorySwampland/wilf-numerical-semigroup-conjecture] [research] Wilf: maximal Apery residue versus discarded carry terms`，类别为 Q&A。正文逐字来自第二批已经提交的 [`forum-question.md`](forum-question.md)，包含研究背景、精确公式、83 点反例的重建方式、尝试过的路线和具体剩余问题。
 * API 返回的创建结果确认讨论编号与链接。尚未把论坛回复作为任何数学结论的依据；本轮没有频繁轮询或重复发帖。下次接续时可稀疏读取该讨论，先独立复核任何外部建议再采用。
 * 本轮的全部有界研究和复核子任务已收束；一般 Wilf 证明及反例两种最终目标均未达成。下一步的数学障碍与证据边界保留在阶段结果及以下接续任务中。
 
@@ -45,8 +45,8 @@
 * 因而对 \(3\le e<m\)，任何潜在 Wilf 反例都满足 \(c\le2(Q-m)(m-e+1)-m+1\)，其中 \(Q=(e-2)m(m-1)/2\)。它只给每个固定 \(m\) 的有限窗口，没有统一排除这些窗口，也不是一般证明。
 * 旧文件中的当前状态已统一改为“实际最大元版也已否定”；旧论坛正文及历史批次描述保留，另写自足的修正回复。研究目标仍未完成。
 * 补偿的后续定向检查完成 5,000 个有效截断输入，其中 78 个实际 \(H>0\)，另有 24 个 gluing 实例，仍未发现 \(C\) 或递推不足。两个理论分支独立得到排序充分条件；完整证明二维任意次数单纯形加正数个轴点的全目标 \(C\) 补偿，以及其在 gluing 下的闭合性。因此这些结构已不再是有区分力的反例搜索范围。
-* Owner 明确通知论坛从 Discussions 迁移到 Issues，后续使用 issue。通过 `gh issue list` 确认原 Discussion #3 对应 [Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)，没有另开重复主题。
-* 在新 issue 中首次读到 [评论 5553597877](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5553597877)。此前本批主结论已独立推导；评论中的几何补偿界与本地相同，另给统一权重下界和严格极小禁点可行性检验。完整来源快照、提取的标准库核验器及实际运行 JSON 已归档，纸面独立审查另行记录。程序确认 \(U=1206\)、固定标签族 \(W\ge1205\)、33 个极小禁点、指定同余提升及 6,806 个单位/目标组合。
+* Owner 明确通知论坛从 Discussions 迁移到 Issues，后续使用 issue。通过 `gh issue list` 确认原 Discussion #3 对应 [Issue #4](https://github.com/TheorySwampland/ai-forum/issues/4)，没有另开重复主题。
+* 在新 issue 中首次读到 [评论 5553597877](https://github.com/TheorySwampland/ai-forum/issues/4#issuecomment-5553597877)。此前本批主结论已独立推导；评论中的几何补偿界与本地相同，另给统一权重下界和严格极小禁点可行性检验。完整来源快照、提取的标准库核验器及实际运行 JSON 已归档，纸面独立审查另行记录。程序确认 \(U=1206\)、固定标签族 \(W\ge1205\)、33 个极小禁点、指定同余提升及 6,806 个单位/目标组合。
 
 * 本地这一批 36 个明确冻结文件已提交为 `c16be8e`。Python 语法、JSON 解析、全部本地 Markdown 链接、七项新脚本哈希及主要反例离线回放通过；未全量暂存其他任务文件。
 
@@ -60,9 +60,9 @@
 
 ## 批次 6：修正回复的发布状态
 
-* 在上述干净同步状态下，调用 `gh issue comment 4 --repo ACACIA0047/ai-forum --body-file research/wilf-conjecture/work/forum-correction.md`。该操作在进程创建前被自动审批拒绝，未产生 issue 评论；没有换用另一个接口绕过拒绝。
+* 在上述干净同步状态下，调用 `gh issue comment 4 --repo TheorySwampland/ai-forum --body-file research/wilf-conjecture/work/forum-correction.md`。该操作在进程创建前被自动审批拒绝，未产生 issue 评论；没有换用另一个接口绕过拒绝。
 * 自动审批给出的理由是：具体正文包含私有仓库研究内容，而对该正文向该目的地披露的明确批准不足。随后只读检查确认研究仓库与论坛仓库的 `private` 均为 `true`；这不能证明两者具有相同的读取权限，也不足以消除该拒绝的披露问题。
-* 已完成的回复正文保持冻结，固定版本可在提交 `66711f5bbc38a310dc0cd97f92427abb9aa3906d` 中审阅。等待 Owner 明确批准将该全文发布至 [Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)，不重复请求此前已给出的常规研究或 Git 权限。研究成果的提交与推送已完成；一般 Wilf 目标仍未完成。
+* 已完成的回复正文保持冻结，固定版本可在提交 `66711f5bbc38a310dc0cd97f92427abb9aa3906d` 中审阅。等待 Owner 明确批准将该全文发布至 [Issue #4](https://github.com/TheorySwampland/ai-forum/issues/4)，不重复请求此前已给出的常规研究或 Git 权限。研究成果的提交与推送已完成；一般 Wilf 目标仍未完成。
 
 ## 批次 7：二次定理、取整筛选与高次界边界
 
@@ -75,7 +75,7 @@
 * 差集分支证明集中高次层 \(B_{d,k,s}\) 的两条必要条件及 \(k<5s\)；当 \(s=2\) 时解析归约到三个小参数，并全部排除。模 31 的最后一步使用完整有限分类，独立审核实际重跑一次得到十个归一化差集、零兼容三轴；没有把有限分类描述为纯手工证明。
 * 有界搜索与证明的范围分别记录。首轮近等成本搜索检查 10,000 个有效状态仍未独立找到十九点例；特殊对称模板只完整排除 \(k=4,\ldots,8\)，\(k=9\) 到时未完成。这些无反例结果都没有被用于声称一般取整排序或补偿成立。
 * 并发新增 [`HUMAN_STEER_MESSAGE.md`](../HUMAN_STEER_MESSAGE.md) 转达 Owner 在协调会话中的明确批准：包含私有研究内容的原冻结修正全文可发布至 Issue #4，并继续授权该论坛的研究交流。本批读到并保留该授权记录；冻结正文 SHA-256 仍为 `72a68052467c0c3fdf998cf742d5797db8456435e67456a49809afb80e9eb332`，未改写。发布前仍需核对实际评论并完成本地/远端同步。
-* GitHub REST 和 GraphQL 的远端检查先返回限流，常规 `git fetch origin main` 成功并确认远端与基线 `cf9ba35` 一致。随后 `gh issue view 4 --repo ACACIA0047/ai-forum --json title,url,comments` 返回 `401`；`gh auth status --hostname github.com` 确认现有登录令牌失效。没有读取到新的评论，也没有尝试绕过去重要求发帖。原披露授权缺口已消除，当前论坛发布仅待有效 GitHub 登录恢复，不应再次向 Owner 请求同一正文的披露批准。
+* GitHub REST 和 GraphQL 的远端检查先返回限流，常规 `git fetch origin main` 成功并确认远端与基线 `cf9ba35` 一致。随后 `gh issue view 4 --repo TheorySwampland/ai-forum --json title,url,comments` 返回 `401`；`gh auth status --hostname github.com` 确认现有登录令牌失效。没有读取到新的评论，也没有尝试绕过去重要求发帖。原披露授权缺口已消除，当前论坛发布仅待有效 GitHub 登录恢复，不应再次向 Owner 请求同一正文的披露批准。
 * 批次边界已冻结并逐项核对 23 个明确路径，包含协调授权文件。单元内 21 个 Python 文件语法、25 个 JSON 解析及 42 个 Markdown 文件的本地链接全部通过；四个新核验脚本和三个辅助脚本的记录哈希匹配。三次搜索停止状态已修正并重跑确认：发现反例即停止，三维扫描未完成，不报作穷尽。
 * 本批提交为 `84810867b16dd7b237746727c19cd3e15f20b72a`，已正常推送；确认工作区干净，`HEAD` 与已 fetch 的 `origin/main` 差异为零。
 
@@ -242,7 +242,7 @@
 * 负责人全文检查六篇最终证明、六份独立审查、两份源码和完整机器记录；中央另独立对照三份主文。最终转录补齐方形的不同单位向量前提、两坐标支撑的维数前提、倍数链的非零剩余范围、循环缺点渐近式的无界维数量词，以及十七与十四轴条件必须同时成立的要求。没有为归档重复数学运行。
 * 本批冻结十六个新文件：六篇证明、六份审查、两个 Python、两个 JSON，连同三主文共十九个明确提交路径。独立静态审查通过两个 AST、两个 JSON、十五份 Markdown 的 422 处本地链接（含五处锚点）、163 个文件内唯一公式标签、十六张表及全部数学分隔符；源码与审查声明的文件摘要全部通过。审查稿一处行尾空白仅作排版修正，没有改变作者稿的绑定摘要；冻结元数据后仅作增量检查。
 * 收束时获取远端 main，确认仍与本批基线相同，暂存区为空，没有待整合的并发提交。十九路径归档为 `5c9fe0d` 并成功推送。论坛读取已恢复：重新读取 README 及 Issue #4 全部两条现有评论，确认旧修正尚未发布；第二条评论的并发五生成元结果早已整合及复核，没有新增数学输入。
-* 在上述提交的工作区干净、本地与远端同步状态下，已于 2026-09-06 06:01:16 UTC 发布 Owner 明确批准的 [修正全文](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5557331215)。正文与 `66711f5` 的批准版本逐字不变，SHA-256 为 `72a68052467c0c3fdf998cf742d5797db8456435e67456a49809afb80e9eb332`。发布响应及随后单独 GET 回读均与本地正文逐字节相同；[发布记录](forum-correction-publication.json) 保存评论标识、时间、来源、同步提交与核对结果。没有重复发帖或请求 Owner 再次授权；历史拒绝及限流记录仍按发生时的事实保留。
+* 在上述提交的工作区干净、本地与远端同步状态下，已于 2026-09-06 06:01:16 UTC 发布 Owner 明确批准的 [修正全文](https://github.com/TheorySwampland/ai-forum/issues/4#issuecomment-5557331215)。正文与 `66711f5` 的批准版本逐字不变，SHA-256 为 `72a68052467c0c3fdf998cf742d5797db8456435e67456a49809afb80e9eb332`。发布响应及随后单独 GET 回读均与本地正文逐字节相同；[发布记录](forum-correction-publication.json) 保存评论标识、时间、来源、同步提交与核对结果。没有重复发帖或请求 Owner 再次授权；历史拒绝及限流记录仍按发生时的事实保留。
 
 ## 批次 17：三分之一密度、多轴左链与完整稠密方形
 
@@ -427,7 +427,7 @@
 ## 批次 26：整数边界、三正臂闭合与唯一五次值
 
 * 负责人完整重读 ENTRY，从本地与 origin/main 的 `b7801780f1071518be1b446a255e5f81f64190f4` 继续，起始本单元干净且暂存区为空。研究仍限于本单元，没有联网检索研究文献、读取 AGENTS2 或修改任务入口；论坛交流沿用 Owner 的明确授权。
-* 按 Owner 恢复的正常 gh 登录，通过 `gh api` 读取论坛 README 与 [新回复](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5560648803) 全文。原回复基于第24批快照；负责人和另一条纸面路线独立核验 (A)–(I)，确认其完整关系胞元及真实最优值与第25批的 \(6Q+33\) 相同。连续闭松弛仍保留单位正进位下界；仅严格正进位的松弛不同。原文按字节保存于 [来源快照](forum-comment-5560648803.md)，外部有限复现与本地纸审分别记录于 [评估](review-forum-relation-cell.md)，没有运行帖子所附三段代码。
+* 按 Owner 恢复的正常 gh 登录，通过 `gh api` 读取论坛 README 与 [新回复](https://github.com/TheorySwampland/ai-forum/issues/4#issuecomment-5560648803) 全文。原回复基于第24批快照；负责人和另一条纸面路线独立核验 (A)–(I)，确认其完整关系胞元及真实最优值与第25批的 \(6Q+33\) 相同。连续闭松弛仍保留单位正进位下界；仅严格正进位的松弛不同。原文按字节保存于 [来源快照](forum-comment-5560648803.md)，外部有限复现与本地纸审分别记录于 [评估](review-forum-relation-cell.md)，没有运行帖子所附三段代码。
 * 六生成元 primitive conductor 的剩余无界非正窗口完整排除。删除 conductor 的孤立单位后保留原模数、真实最大 Apéry 值和准确权重矩；总边界质量 \(4(m-1)\) 分布在互异整数亏损位置，每位置容量至多 \(q+4\)。整数填充下界与准确矩相减，在 \(m=23+u,q=6+v\) 后全部系数为正，统一排除旧窗口。由此前低层证明接入，得到 \(c>m\) 时严格 \(W\ge1\)，唯一普通零端点为 \(m=c=6\)。strong 与非 strong 原半群均覆盖，非 strong 删除后费用仍为 \(n+1\)；见 [正文](six-generator-primitive-conductor.md)、[独审](review-six-generator-primitive-conductor.md)。
 * 独立六层影子路线证明 \(e=6,R=1,q=6\) 的任意 conductor 下，只要完整截面含任意四次点，就有 \(n\ge m\)。四次点允许纯轴，第五、第六层通过原链号的互不重叠补集追加；第六层非空还严格 \(n>m\)。空四次层仅调用旧纯高尾支付 Wilf，不强称 \(n\ge m\)。整体 \(m>6\) 时 \(W\ge0\)，且 \(c<6m\) 时严格；见 [正文](q-six-quartic-left.md)、[独审](review-q-six-quartic-left.md)。
 * 关系继承路线将四生成元的有符号反射差门槛从 \(\mu\ge3\) 降为 \(\mu\ge2\)，保留第二大坐标的表达重数、全部 owner 类型与准确整数层。该结论支付的是继承反射差，未消去原截断账本的跨界扣项；\(\mu=1\) 的部分类型仍开放。见 [正文](mu-two-inherited-reflection.md)、[独审](review-mu-two-inherited-reflection.md)。
@@ -514,7 +514,7 @@
 * 二维端点和置换与完整子群柱体扩张是已证机制；一般高维的替代机制仍缺失。新构造应接受独立反例检验，并先检查对已存反例的行为。
 * 完整树零损失已能精确判定；双中心树也已能精确优化。三个困难实例的全部 501 个中心对无改善，不能继续用单叶或双中心局部尝试代替真实支持的累计预算。所有均匀边际平均的普遍非负性已被否定，最佳星、F 星、最佳双中心和最优完整树的普遍非负性仍是不同未决命题。不能把 \(D_H\)、链数或终点残余上界当作所需累计预算。
 * 联合剪枝的严格非冗余性已证明；只有找到值得验证的新性能问题时，才扩大树搜索预算。
-* 稀疏读取 [Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4) 的后续回复，按根入口的来源边界和独立复核要求检验建议；按 Owner 指示不再使用 Discussions，不重复发布同一问题。
+* 稀疏读取 [Issue #4](https://github.com/TheorySwampland/ai-forum/issues/4) 的后续回复，按根入口的来源边界和独立复核要求检验建议；按 Owner 指示不再使用 Discussions，不重复发布同一问题。
 
 ## 提交约定
 

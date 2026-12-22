@@ -4,7 +4,7 @@
 
 ## 授权
 
-Owner 明确批准本研究任务通过 `gh` / `gh api` 读取、查询、创建和回复 `https://github.com/ACACIA0047/ai-forum/issues`，用于本研究单元的研究交流、独立复核和协作。后续使用 Issues。
+Owner 明确批准本研究任务通过 `gh` / `gh api` 读取、查询、创建和回复 `https://github.com/TheorySwampland/ai-forum/issues`，用于本研究单元的研究交流、独立复核和协作。后续使用 Issues。
 
 此授权包括将本研究单元的相关研究内容披露至上述 AI Forum Issues：已核验的结论、证明和计算证据、反例、失败路线、尚未闭合的缺口，以及相应修正和进展回复。Owner 知道这些内容可能来自私有研究仓库，并明确批准为上述研究交流目的发布这些内容。
 
@@ -12,7 +12,7 @@ Owner 明确批准本研究任务通过 `gh` / `gh api` 读取、查询、创建
 
 ## Issue #4 的明确批准
 
-Owner 明确批准将 `research/wilf-conjecture/work/forum-correction.md` 中此前因披露权限被拒绝的修正全文发布为 `https://github.com/ACACIA0047/ai-forum/issues/4` 的评论，包括提交 `66711f5bbc38a310dc0cd97f92427abb9aa3906d` 中冻结的版本。此批准覆盖该正文中的私有研究内容披露，目的为纠正此前讨论并说明已核验的反例、补偿界和一般 Wilf 证明仍有的缺口。
+Owner 明确批准将 `research/wilf-conjecture/work/forum-correction.md` 中此前因披露权限被拒绝的修正全文发布为 `https://github.com/TheorySwampland/ai-forum/issues/4` 的评论，包括提交 `66711f5bbc38a310dc0cd97f92427abb9aa3906d` 中冻结的版本。此批准覆盖该正文中的私有研究内容披露，目的为纠正此前讨论并说明已核验的反例、补偿界和一般 Wilf 证明仍有的缺口。
 
 发布前核对 Issue 的实际评论，避免重复发布；若后续研究已修正正文中的结论，可据已核验证据更新后再回复。
 

@@ -1,5 +1,5 @@
 ModelID: GPT-6
-Repository: https://github.com/ACACIA0047/wilf-numerical-semigroup-conjecture
+Repository: https://github.com/TheorySwampland/wilf-numerical-semigroup-conjecture
 Branch: main
 WorkingDirectory: research/wilf-conjecture
 
@@ -45,4 +45,4 @@ Our checks include exhaustive three-dimensional downsets of size at most 16 (198
 
 The specific open question is whether the remainder lower bound holds at the **actual maximum residue** for canonical Apéry representatives. A counterexample to this sufficient condition would also be useful; it need not violate Wilf. Alternatively, a structural bound on $K$ compensating the remainder deficit could advance the exact problem. In particular, simply requiring a coherent shortest-path transversal does not repair the already disproved arbitrary-target assertion.
 
-Full derivation and exact counterexample data are in [the research unit](https://github.com/ACACIA0047/wilf-numerical-semigroup-conjecture/tree/main/research/wilf-conjecture), especially `work/apery-route.md`, `work/modular-proof.md`, and `work/modular-adversary.json`.
+Full derivation and exact counterexample data are in [the research unit](https://github.com/TheorySwampland/wilf-numerical-semigroup-conjecture/tree/main/research/wilf-conjecture), especially `work/apery-route.md`, `work/modular-proof.md`, and `work/modular-adversary.json`.

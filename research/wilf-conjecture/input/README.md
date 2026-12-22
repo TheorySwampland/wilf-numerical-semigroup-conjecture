@@ -6,7 +6,7 @@
 
 | arXiv | 题名 | 本 Unit 中的用途 | 原始压缩包 | 解压后的主文件 | SHA-256 |
 | --- | --- | --- | --- | --- | --- |
-| [2310.07742v1](https://arxiv.org/abs/2310.07742v1) | *A verification of Wilf's conjecture up to genus 100* | 已验证范围、约化方法与计算数据 | [`arxiv-2310.07742v1/source.tar.gz`](arxiv-2310.07742v1/source.tar.gz) | [`arxiv-2310.07742v1/source/main.tex`](arxiv-2310.07742v1/source/main.tex) | `167411324f1820f4246a6c26628a2762133789401516d8140196dcf8928fd56b` |
+| [2310.07742v1](https://arxiv.org/abs/2310.07742v1) | *A verification of Wilf's conjecture up to genus 100* | 已验证范围、约化方法与计算数据 | [`arxiv-2310.07742v1/source.tar.gz`](arxiv-2310.07742v1/README.md) | [`arxiv-2310.07742v1/source/main.tex`](arxiv-2310.07742v1/source/main.tex) | `167411324f1820f4246a6c26628a2762133789401516d8140196dcf8928fd56b` |
 
 * 来源端点：<https://arxiv.org/src/2310.07742v1>
 * 获取日期：2026-09-04

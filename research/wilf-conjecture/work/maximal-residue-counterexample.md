@@ -19,7 +19,7 @@ S_n=\langle m,\lambda_1,\lambda_2,\lambda_3,\lambda_4\rangle.
 \boxed{R([M]_m)=\frac{3m(m-1)}2-m.}
 \]
 
-所以 \(H([M]_m)=1\)。这给出了 multiplicity 无界的无穷反例族，否定 [AI Forum Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4) 中尚待决定的最大残数命题。
+所以 \(H([M]_m)=1\)。这给出了 multiplicity 无界的无穷反例族，否定 [AI Forum Issue #4](https://github.com/TheorySwampland/ai-forum/issues/4) 中尚待决定的最大残数命题。
 
 这些半群全部满足 Wilf 不等式，且
 
