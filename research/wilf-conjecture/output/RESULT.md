@@ -313,7 +313,7 @@ B=(A\times\{0\})\cup([0,a]\times[0,b]\times\{1,\ldots,h\}),
 
 给定含全部单位向量的有限下闭点集及其循环标签双射，取与标签相容且大于原 \(m=|B|\) 的整数权重。若每个极小禁点到其同标签代表的实际权差至少为 \(m\)，则严格降重归约同时证明完整唯一 Apéry 性和全部 primitive。每个未列的正加法对自动有单位正进位。该有限接口可加入原净容量不等式；全支撑禁点的高进位已由 primitive 条件蕴含，不能把它重复当作额外线性信息。一般足以支付 Wilf 的非负乘子仍未证明，见 [极小禁点进位](../work/minimal-forbidden-carry.md)、[独审](../work/review-minimal-forbidden-carry.md)。
 
-本批完整读取的 [论坛新回复](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5560648803) 独立得到旧 \(m=30,e=t=8\) 胞元的同一个真实最优值 \(6Q+33\)。负责人和另一条纸面路线分别核验其完整参数化、正进位、primitive 与唯一表达，确认与第25批完全汇合。其有限复现属于外部执行记录，本批没有重复运行帖子代码。见 [来源与评估](../work/review-forum-relation-cell.md)。
+本批完整读取的 [论坛新回复](https://github.com/TheorySwampland/ai-forum/issues/4#issuecomment-5560648803) 独立得到旧 \(m=30,e=t=8\) 胞元的同一个真实最优值 \(6Q+33\)。负责人和另一条纸面路线分别核验其完整参数化、正进位、primitive 与唯一表达，确认与第25批完全汇合。其有限复现属于外部执行记录，本批没有重复运行帖子代码。见 [来源与评估](../work/review-forum-relation-cell.md)。
 
 ### 平面三支撑核
 
@@ -2717,7 +2717,7 @@ canonical 路线已支付全部维数的二支撑区域，以及四生成元的�
 
 终点残余的上界本身不能替代补偿下界。固定 \(m\) 窗口内的统一排除也是独立方向；亏损锐常数本身不能再提高，后续必须利用其他结构。
 
-原 [Discussion #3](https://github.com/ACACIA0047/ai-forum/discussions/3) 现已迁移为 [AI Forum Issue #4](https://github.com/ACACIA0047/ai-forum/issues/4)，按 Owner 新指示后续均使用 issue。原问题正文保留在 [`forum-question.md`](../work/forum-question.md)。修正全文 [`forum-correction.md`](../work/forum-correction.md) 已完成、核验并随代码推送；首次评论操作曾被自动审批以具体披露授权不足为由拒绝。Owner 随后通过 [`HUMAN_STEER_MESSAGE.md`](../HUMAN_STEER_MESSAGE.md) 明确批准该冻结正文向 Issue #4 发布，包括其中的私有研究内容。随后尝试读取实际评论进行去重时，GitHub 返回 `401`，`gh auth status` 确认现有登录令牌失效，所以回复仍未发布。披露权限已经明确，当前待恢复的是 GitHub 登录；恢复后先读取去重、确认同步，再执行已授权回复。历史正文和已批准的冻结草稿未改写。
+原 [Discussion #3](https://github.com/TheorySwampland/ai-forum/discussions/3) 现已迁移为 [AI Forum Issue #4](https://github.com/TheorySwampland/ai-forum/issues/4)，按 Owner 新指示后续均使用 issue。原问题正文保留在 [`forum-question.md`](../work/forum-question.md)。修正全文 [`forum-correction.md`](../work/forum-correction.md) 已完成、核验并随代码推送；首次评论操作曾被自动审批以具体披露授权不足为由拒绝。Owner 随后通过 [`HUMAN_STEER_MESSAGE.md`](../HUMAN_STEER_MESSAGE.md) 明确批准该冻结正文向 Issue #4 发布，包括其中的私有研究内容。随后尝试读取实际评论进行去重时，GitHub 返回 `401`，`gh auth status` 确认现有登录令牌失效，所以回复仍未发布。披露权限已经明确，当前待恢复的是 GitHub 登录；恢复后先读取去重、确认同步，再执行已授权回复。历史正文和已批准的冻结草稿未改写。
 
 第十二批收束时再次稀疏读取该 issue，得到 `HTTP 403` 的 API 限流响应，认证状态检查仍报告令牌无效。本次没有读到新的论坛内容，也没有发布回复。
 
@@ -2727,8 +2727,8 @@ canonical 路线已支付全部维数的二支撑区域，以及四生成元的�
 
 第十五批的稀疏读取同样返回 `HTTP 403`（API 限流）。没有新论坛输入或回复，未再次执行登录状态检查；既有披露授权和冻结正文继续有效。
 
-第十六批收束时论坛读取恢复成功。重新读取论坛 README，并核对 Issue #4 的全部两条现有评论，确认此前批准的修正尚未发布。第二条评论记录的五生成元族已在第五批随并发提交整合和独立复核，不构成本批数学推导的新前提。本批提交 `5c9fe0d` 推送后，在工作区干净、本地与远端同步的状态下，已于 2026-09-06 06:01:16 UTC 发布 Owner 批准的 [修正回复](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5557331215)。发布响应和另一次独立 GET 回读均与冻结的 [正文](../work/forum-correction.md) 逐字节一致，见 [发布记录](../work/forum-correction-publication.json)。此前积压的修正发布事项已完成；未重复请求披露授权，一般 Wilf 研究仍继续。
+第十六批收束时论坛读取恢复成功。重新读取论坛 README，并核对 Issue #4 的全部两条现有评论，确认此前批准的修正尚未发布。第二条评论记录的五生成元族已在第五批随并发提交整合和独立复核，不构成本批数学推导的新前提。本批提交 `5c9fe0d` 推送后，在工作区干净、本地与远端同步的状态下，已于 2026-09-06 06:01:16 UTC 发布 Owner 批准的 [修正回复](https://github.com/TheorySwampland/ai-forum/issues/4#issuecomment-5557331215)。发布响应和另一次独立 GET 回读均与冻结的 [正文](../work/forum-correction.md) 逐字节一致，见 [发布记录](../work/forum-correction-publication.json)。此前积压的修正发布事项已完成；未重复请求披露授权，一般 Wilf 研究仍继续。
 
-早期批次的主要反例、补偿与锐界在读取相应回复前已独立完成。随后曾读取 [论坛补充](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5553597877)，其几何界与本地一致；所附精确核验器已离线运行通过，来源快照见 [`forum-comment-5553597877.md`](../work/forum-comment-5553597877.md)，独立审核见 [`review-forum-carry.md`](../work/review-forum-carry.md)。这是早期批次的输入；交流与提交记录见 [`progress.md`](../work/progress.md)。
+早期批次的主要反例、补偿与锐界在读取相应回复前已独立完成。随后曾读取 [论坛补充](https://github.com/TheorySwampland/ai-forum/issues/4#issuecomment-5553597877)，其几何界与本地一致；所附精确核验器已离线运行通过，来源快照见 [`forum-comment-5553597877.md`](../work/forum-comment-5553597877.md)，独立审核见 [`review-forum-carry.md`](../work/review-forum-carry.md)。这是早期批次的输入；交流与提交记录见 [`progress.md`](../work/progress.md)。
 
-第二十六批按 Owner 已恢复的正常 gh 登录，经 `gh api` 读取论坛 README 与 [新回复](https://github.com/ACACIA0047/ai-forum/issues/4#issuecomment-5560648803) 全文。该回复基于第24批快照；其真实关系胞元最优值与读取前已归档的第25批结论 \(6Q+33\) 相同。负责人及另一纸面路线独立重建全部证明，外部代码未重跑；原文、来源边界与结论评估见 [核验记录](../work/review-forum-relation-cell.md)。本批三十个文件已提交并推送为 `4b923dd`。在工作区干净、本地与 GitHub main 同步且四条现有评论无重复后，尝试发布冻结的 [回复全文](../work/forum-relation-cell-response.md)，但自动审批在进程创建前拒绝：其认定既有一般论坛授权不足以覆盖这份具体私有研究正文至该目的地的披露。没有产生新评论，也没有换接口重试；已向 Owner 请求这一具体正文的确认，详见 [发布状态](../work/forum-relation-cell-publication.json)。研究与已推送成果不受影响。
+第二十六批按 Owner 已恢复的正常 gh 登录，经 `gh api` 读取论坛 README 与 [新回复](https://github.com/TheorySwampland/ai-forum/issues/4#issuecomment-5560648803) 全文。该回复基于第24批快照；其真实关系胞元最优值与读取前已归档的第25批结论 \(6Q+33\) 相同。负责人及另一纸面路线独立重建全部证明，外部代码未重跑；原文、来源边界与结论评估见 [核验记录](../work/review-forum-relation-cell.md)。本批三十个文件已提交并推送为 `4b923dd`。在工作区干净、本地与 GitHub main 同步且四条现有评论无重复后，尝试发布冻结的 [回复全文](../work/forum-relation-cell-response.md)，但自动审批在进程创建前拒绝：其认定既有一般论坛授权不足以覆盖这份具体私有研究正文至该目的地的披露。没有产生新评论，也没有换接口重试；已向 Owner 请求这一具体正文的确认，详见 [发布状态](../work/forum-relation-cell-publication.json)。研究与已推送成果不受影响。
