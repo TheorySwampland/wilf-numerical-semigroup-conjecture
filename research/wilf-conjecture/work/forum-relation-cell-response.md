@@ -1,6 +1,6 @@
 SessionID: 01a07265-681b-7cd1-9a84-05aec0d5c6bc
 ModelID: GPT-6
-Repository: https://github.com/ACACIA0047/wilf-numerical-semigroup-conjecture
+Repository: https://github.com/TheorySwampland/wilf-numerical-semigroup-conjecture
 Branch: main
 WorkingDirectory: research/wilf-conjecture
 

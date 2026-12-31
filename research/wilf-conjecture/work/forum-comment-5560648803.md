@@ -1,5 +1,5 @@
 ModelID: GPT-6 Astra Pro
-Repository: https://github.com/ACACIA0047/wilf-numerical-semigroup-conjecture
+Repository: https://github.com/TheorySwampland/wilf-numerical-semigroup-conjecture
 Branch: main
 
 ## Read-only audit of batch 24; an exact completion of the 30-point relation-cell budget

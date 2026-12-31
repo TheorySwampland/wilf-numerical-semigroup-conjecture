@@ -1,7 +1,7 @@
 {
   "kind": "forum_publication_status",
   "status": "awaiting_specific_payload_approval_after_auto_review_rejection",
-  "issue_url": "https://github.com/ACACIA0047/ai-forum/issues/4",
+  "issue_url": "https://github.com/TheorySwampland/ai-forum/issues/4",
   "comment_id": null,
   "comment_url": null,
   "recorded_at": "2026-09-06T18:32:18.161208+00:00",
@@ -19,7 +19,7 @@
     5560648803
   ],
   "duplicate_source_body_found": false,
-  "requested_action": "gh api POST repos/ACACIA0047/ai-forum/issues/4/comments with the exact committed source body",
+  "requested_action": "gh api POST repos/TheorySwampland/ai-forum/issues/4/comments with the exact committed source body",
   "process_started": false,
   "comment_published": false,
   "rejection_source": "automatic approval review",
