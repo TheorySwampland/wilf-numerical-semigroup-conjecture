@@ -6,7 +6,7 @@
 
 * 题目登记为 `research-task` 的 `04c8d54a0360cb69a1a367f75580c1c4d5343076`，`problem/wilf/status.toml` 的 SHA-256 为 `e4c747cf782d69b83096e7f676c0ae804363436b94bafaae95f19a7f80daf18e`。登记中的 arXiv:2310.07742v1 是按属的历史验证。核对了同仓旧单元的题面、输入、结论与导子通量。本文的 $p$ 在全部最小生成元中排第二，$e$ 包括右侧生成元，$L$ 含零但不含导子，$S=\mathbb N$ 时 $L$ 为空。
 * 新单元以 `3e2ef2e0c23f6cac0a98f07f936c0dd3d81eb1d1` 的 [交接](../../../research/wilf-astra-20261211/README.md) 为范围快照。[来源表](source.tsv) 固定 13 份同仓输入的完整提交、相对仓根路径与 SHA-256，已将原提交的 Git 对象逐一与工作副本比对。
-* 只读查重记录 `research-task/task/research-swarm/lean/screen/discrete.md` 的 SHA-256 为 `81a7a2b77350eb105d808a77473f7dde879183ce0004cea408b259d80d667624`。审读记录 `research-task/task/research-swarm/lean/review/discrete-update.md` 的 SHA-256 为 `f761e75d7861cfbf3be9a16b12494aa91669a8b6dfef7ccc0dd0723ffa8f664e`。二者只作交叉核对。正文可以脱离这些记录独立审查。
+* 只读查重记录 `research-swarm/archive/lean/screen/discrete.md` 的 SHA-256 为 `81a7a2b77350eb105d808a77473f7dde879183ce0004cea408b259d80d667624`。审读记录 `research-swarm/archive/lean/review/discrete-update.md` 的 SHA-256 为 `f761e75d7861cfbf3be9a16b12494aa91669a8b6dfef7ccc0dd0723ffa8f664e`。二者只作交叉核对。正文可以脱离这些记录独立审查。
 * 核过 Spirito 的刊本与作者修订稿，采用刊本的定理 5.2 和命题 5.3、5.5。作者修订稿证明开头所用的不等式在刊本中已改为先分出 $c\le3m$。Svoray v1 的总体有限性和 Collier 的有限证书均未用作证明前提。检索当日未见 Svoray 后继版、Yu 的更新归档或覆盖主结论的勘误。
 * 未新增或运行 Lean。此稿没有本地 Lean 已编译或 Comparator 已接受的结论。已核对公开声明及登记边界，没有重放外部证明。
 

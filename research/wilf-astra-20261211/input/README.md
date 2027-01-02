@@ -10,7 +10,7 @@
 
 * 旧单元最后变动为 `edecdd8ba1250fe7d86b93eca7108d71ad992115`。[原题](../../wilf-conjecture/ENTRY.md)、[汇总](../../wilf-conjecture/output/RESULT.md)和[进度](../../wilf-conjecture/work/progress.md)均未宣称解决一般情形。旧稿包括固定重数的有限约化、低维与密度充分条件以及若干加强命题的反例。
 * [六生成元复核](../../wilf-conjecture/work/review-six-generator-primitive-conductor.md)确认 $e=6$ 且 $c>m$ 为最小生成元时 $W\ge1$。[七生成元复核](../../wilf-conjecture/work/review-seven-generator-ninth-layer.md)与汇总合读，在 $e=7$ 且 $c>m$ 为最小生成元时，非正余量只剩恰有一个不小于 $c$ 的最小生成元且 $5\le\lceil c/m\rceil\le8$ 的必要窗口。两篇被审正文的 SHA-256 已比对复核记录。后续第八层草稿不自动升级为已复核结果。
-* 2026-12-12 UTC 启动时核对 research-task 的 [task/research-swarm/atlas/STATUS.state.md](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/archive/atlas/STATUS.state.md) 及 [task/research-swarm/lean/screen/discrete.md](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/archive/lean/screen/discrete.md)，后者当时 SHA-256 为 `81a7a2b77350eb105d808a77473f7dde879183ce0004cea408b259d80d667624`。筛查放行全称原题。该判断只涉及当时查阅范围，未重建 Lean 或复跑外部证书。
+* 2026-12-12 UTC 启动时核对 [research-swarm/archive/atlas/STATUS.state.md](https://github.com/ACACIA0047/research-swarm/blob/main/archive/atlas/STATUS.state.md) 及 [research-swarm/archive/lean/screen/discrete.md](https://github.com/ACACIA0047/research-swarm/blob/main/archive/lean/screen/discrete.md)，后者当时 SHA-256 为 `81a7a2b77350eb105d808a77473f7dde879183ce0004cea408b259d80d667624`。筛查放行全称原题。该判断只涉及当时查阅范围，未重建 Lean 或复跑外部证书。
 
 ## 公开输入
 
